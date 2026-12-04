@@ -1,0 +1,11 @@
+lint: 0 of 9 checks with findings, 9 clean
+  floating_blocks     clean
+  floor_gaps          clean
+  unsupported_doors   clean
+  unreachable_levels  clean
+  unlit_rooms         clean
+  sealed_rooms        clean
+  off_palette_blocks  clean
+  roof_coverage       clean
+  flat_walls          clean
+raw: 0 of 2288 cells (0.0%), under the 5% ceiling

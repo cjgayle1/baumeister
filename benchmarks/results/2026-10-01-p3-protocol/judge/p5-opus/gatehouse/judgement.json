@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 10,
+  "id": "gatehouse",
+  "prompt": "a gatehouse with a walkway",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "gatehouse",
+    "run": "20261001-175230-gatehouse",
+    "schematic_sha256": "17ece0d87393b6c084c72c5fcb5b7006201635c007823e969357aff247f72af0"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "63da5561448137308dcec16eb6e239e15d175c4d53406a1da500cc2a2c398c03"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "0bda0a6c751171582458b39eb6b99d38d7bbc691281683c18b663cc90f75abfb"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "00c6caf765c2272fa01a682b045c84fd07a543d88db2cfe600dd7c24ece4772d"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "3b857767bd44e7a2cdbc5ac41bf6322481a9f355c81ba0a0ed5b4c9ed7a82930"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "bae982a4abc2d66ebba00d9e8470b30267aec86ac13f5957bef8e6125e924c99"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "0d13c1dd9d08c24bb5a7cd1a725c14b13ab609429d9086419826d6d5e78eb15f"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "9497b35e32f8c60a2afc2e5dc559c479ae904a23752437f1ce1b4faba8c83450"
+    },
+    {
+      "file": "renders/cut_y16.png",
+      "sha256": "6d876feb2064b0073522574f1b269d0b17f84fd0f3bc58bd0373368bd4213df6"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "71032ed8785e048b0d3291e6e08cff734fdca0345902d00e4dbf20e3fadec2e4"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "1a0a8cd87b526e6b37e0126095c336499d01d4403dbbdf3f56e270542428b487"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "2210be4130c25df25dc88f9423624ca8a408f701840a8cb52f2261953b36a7d0"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "121f054e1985701262cac06cb891b585e618ff246e2266a01f2a44c63faf485f"
+    },
+    {
+      "file": "renders/sec_x22_e.png",
+      "sha256": "c663e87a148d3ee76481ad4c2684e3104c86fedf8b52a2b1072906a77a3a86d4"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "671321d633fe534fa972bcbc2f4d02ce1019784a7a658d8f941f3fa22b877696"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and top show two pyramid-roofed towers flanking a lower gabled gate block, with low crenellated wall wings projecting each side; each part has a clear reason, though the symmetry makes every corner read alike."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "The corner views show some stepped buttressing at the tower corners and small ledges, but most of each tower face is one plane of stone brick with mossy and cracked blocks scattered across it, and the level 1 plan walls are a single block thick."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The stats show stone_bricks wall, deepslate_tile roof and spruce trim, which read apart in iso_135, but the mossy (179) and cracked (115) bricks are spread evenly over the faces rather than placed by damp, and the calcite in the gate gallery is a stray accent."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "iso_045 and sec_x22_e show tower pyramids with a one-block overhang that suit the towers, but the slopes are raw stepped tiers of stairs and slabs with no ridge or verge finish, and the central gable just butts into the tower roofs."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The windows in iso_135 stack regularly up the towers but are glass panes punched flush in the wall plane, and the level 1 plan shows the passage at x18-24 left as an open gate with no framed portal marking the entrance."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The plans show stairs in each tower, beds and barrels on level 2, and smithing tables and a grindstone on level 3, all lit and reachable, but the rooms are sparse and the 29 open cells on level 3 are mostly bare floor."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_045 reads at once as a gatehouse: twin towers over a through-passage, a gallery above the gate (level 2 rows 3-9, x18-24), and crenellated wall walkways on both wings (the stone_brick_wall rows in the level 2 plan)."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Overall it is a competent, symmetric gatehouse, but the stepped pyramid roofs, scattered weathering and punched windows repeat mechanically on every face, and nothing in iso_045 draws the eye."
+    }
+  },
+  "cost_usd": 0.156099,
+  "started_at": "2026-10-03T14:30:55-05:00",
+  "finished_at": "2026-10-03T14:31:17-05:00"
+}

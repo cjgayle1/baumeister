@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 8,
+  "id": "well-house",
+  "prompt": "a well house and a small storage shed",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "well-house",
+    "run": "20261001-204622-well-house",
+    "schematic_sha256": "bc946e02e2fcf0ef18b438a28a75268f863332ac4e0c11fbd41d236b3627d6e2"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "d6afd088c7ee788c9bdf7f2c12a65ef2f91c37de53a0e35a2ef69814c1a460a0"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "c6b823e36ad39b1ed43bc9f16b5df6e812450ee554ae8517d7fb694a84996415"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "e61d6e8cc162253880071b6277984b7d8b57db2d48e2cf2fe67a4bd92b8c848a"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "ddba8f69b7554d0d80b52e747154ca56fde6c3108693f3d321959abf88f82efc"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "d9596fdf54c4cefaeb854e7228d3aea9a50b605a28d8b5306fb96bfffd680d5d"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "75f9d79d697ffc64489e97232c0a6157cdc15ec9cecf6e85f15ebd7d248bbf3d"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "f43e0a379edf0401144b00c49626f50f4f7c68cd5e4e3d32fb86128c0877133e"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "47640bd406500a573f641fca95ad8d76012a592cdd5509a4d06232ae63f91512"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "20687fc99085eeeaba99434891ae0240f79a571a0c38e12b2f71a5479fc105d2"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "7305f06a354a82a554e5a62f4e1560687680210c9ff483bed485e23ab6cf0b16"
+    },
+    {
+      "file": "renders/iso_270.png",
+      "sha256": "f0f5ead60f03c2466b20a5fcee117dd90e4f93c5f64adc055c7b36a9cfa8e0bb"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "8d0a4a30dffee20590d555f72a81a12b406e6070df3d9506b32608a0955150d7"
+    },
+    {
+      "file": "renders/sec_x11_e.png",
+      "sha256": "6a5fc982ed02cc8d2a65eb415d9643d7ddd8a56c85e05c58b4435a06e62f3f0d"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "5ba3b4f4eba57706d500498b3f8866d588c557f2b0e49ef9363f383b9336366e"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 3,
+      "reason": "In iso_045 and top there are two steep gabled volumes side by side, and the shed has a small lean-to on its east side; nothing breaks either roofline, so each building reads as a box with a roof."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "In iso_225 and iso_135 the well house has stone-brick piers and cobbled-deepslate plinth blocks, but the gable faces in iso_000 and iso_180 are one flat plane of mixed cobble, stone brick and moss."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Spruce roof, dark oak trim and stone walls read apart in iso_045, but the stats list about nine near-equal stone blocks (cobblestone 87, stone_bricks 62, mossy_cobblestone 46, andesite 40, mossy_stone_bricks 33, tuff 11 and more), so no one block reads as the wall."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The roofs are the right family, gables trimmed with dark oak verges and a ridge in iso_000, but they are near-tent steep and run almost to the ground, and iso_090 shows stone blocks poking out through the bands at the verges."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "In iso_000 the doors have dark oak frames and a path to step on, but the build has only 10 glass_pane, set between doors in iso_180, and the long sides are covered by roof with no windows."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan shows a mossy-wall ring around a water_cauldron (the well) with a cauldron and barrel nearby, and a shed holding barrels, a crafting_table, hay and a composter; stats list 3 lights across 2 rooms."
+    },
+    "fidelity": {
+      "score": 3,
+      "reason": "Both buildings are present, but the well is a single water_cauldron inside a 3x3 ring of mossy_cobblestone_wall in the plan, and from outside (iso_000) the well house reads as a small stone house or chapel."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Across the corner views it is a competent rustic pair, but the near-tent roofs, the noisy stone gables and the well being invisible from outside leave nothing for the eye to settle on."
+    }
+  },
+  "cost_usd": 0.18443799999999996,
+  "started_at": "2026-10-03T14:30:14-05:00",
+  "finished_at": "2026-10-03T14:30:39-05:00"
+}

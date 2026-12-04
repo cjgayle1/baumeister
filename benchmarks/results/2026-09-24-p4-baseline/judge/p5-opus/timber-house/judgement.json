@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 2,
+  "id": "timber-house",
+  "prompt": "a two-story timber-framed house with an attic",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "timber-house",
+    "run": "20260924-140516-timber-house",
+    "schematic_sha256": "3db858cf225ac9ef70c48b37207a6c8dbf131db8d14c367eefd0b77664ff1974"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "099e0a96c3d5b0cd1475f696b8176cd5b3ad12cc75cda5290066140b2f8b25e8"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "b6c1e04ba64ac9693419bea0ff122ad91c77866989c5dd8194bef5ae5dd12d74"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "6f358450c15e8480244b60e62e1f8d118e0d647357bddf7b3252048da2499f67"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "0a38651a8b643ccee5efe0f8b53b9df4f01f1062d6347e703c71969f50563f96"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "e7beed22a1e5146316a445579a430ea00ed393baa1cf982fedcf8c3eabc0a952"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "0decf23c6460f1813958be247b2a87387d61fd27c8b6f22d02fa03401d51b6b1"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "07b75fd511a8aae5d9c643554c36c86b7b956949c9476373a97c55f09d502a0f"
+    },
+    {
+      "file": "renders/cut_y15.png",
+      "sha256": "a9ff0eaeca026edd6ccdb94aa203464992a85c399c4bdef77acc1c0007525981"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "6418126573342223ab00331c5a2cfed24f53236ea17b58537d5db31fee85ecb2"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "c33656fda0aa4c7f81cd43c555ac4fc4cdffa3b024ea242b6db4bdb0cd829794"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "a08aa7587652ba5bd31eed9aa3b353ddfc8c62abceaf69c4b614c8c29692aa26"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "0a195135e8e2939f8297015704aa6d752393925deb914d9868864ce54cb18599"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "3405fc76818670e68364a18db0bc377dc691a254ec4da1690e935cf6e0605a7c"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "9a965417d2d6d04b502e71fa32e2f276306fe56ad3340a74d14481f4d64c5ef8"
+    },
+    {
+      "file": "renders/sec_x13_e.png",
+      "sha256": "cf09f85d861577d4dc80de169e884fdaa0356c9179736de4e64b3f6b8028413e"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "91cb65c82f380234d374311bf0e250de506e6bea2ee272d19e0640df13eac837"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_225 show a jettied gabled body with an external stone chimney stack on the east end that breaks the roofline, a small front dormer gable, and a lean-to porch on the west end, each with a clear reason to be there."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_180 shows a stone plinth, dark oak posts and rails standing proud of the calcite infill, andesite-slab sills and trapdoor shutters, and the sec_x13_e section shows the upper storey jettied out over the ground floor."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Wall, frame and roof read apart (calcite, dark oak, spruce), but in the level 1 plan the ground-floor wall is a near-equal split of mossy_cobblestone 30 and cobbled_deepslate 28 plus cobblestone, tuff and andesite, and top shows dark oak patches scattered through the spruce roof for no clear reason."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "top shows a pitched gable with a dark oak ridge line running its length, iso_090 shows dark-trimmed verges and a real eave overhang, and a dormer sits in the front slope, but there are odd mossy lumps at the eave corners in iso_045."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_180 shows windows at an even spacing that line up between the two storeys, each with trapdoor shutters and a slab sill, and the level 1 plan puts the spruce door at x12 z10 between dark oak posts, with a lantern and a path in front of it in iso_045."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Every level is lit and reachable, and the ground floor in the level 1 plan has furnaces, a crafting table, barrels and a campfire hearth, but level 2 has only two beds and two barrels against the walls across 94 cells, and the attic on level 3 is mostly empty floor."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "query stats shows two full storeys plus a 3-high attic level with a gable window in sec_x13_e, and the upper storey reads as dark oak timber framing over calcite infill in every corner view."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "iso_045 is an attractive jettied house with a strong chimney, but the random dark patches on the roof, the mossy blocks stuck on the eaves and the noisy plinth mix are noticeable, so it sits at competent rather than showable."
+    }
+  },
+  "cost_usd": 0.21543,
+  "started_at": "2026-10-03T14:27:38-05:00",
+  "finished_at": "2026-10-03T14:28:21-05:00"
+}

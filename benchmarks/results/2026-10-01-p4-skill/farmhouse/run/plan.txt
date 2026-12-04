@@ -1,0 +1,95 @@
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/farmhouse/work/runs/20261001-193541-farmhouse
+level 1 of 2, plan_y02
+floor course plan_y01
+plan_y02  26 x 15  x east, z south
+
+    00000000001111111111222222
+    01234567890123456789012345
+00  ..........................
+01  ..............zf.fbbbf.nz.
+02  ..............noynaagzfof.
+03  ....zfbbbfff..ngx.h.ccmnf.
+04  ....nffznnfflrlou...kkknb.
+05  ....zfpjv......lu..k.mmnb.
+06  ...ggl.........qu..tA.mnb.
+07  ...fe..ww......lu...kkkf..
+08  ...gal.kk.....dz.......fb.
+09  ....zn.xx.....dn.......zb.
+10  ....ffignlslggyo.......nb.
+11  ....nnbbb...bbbn.......zf.
+12  ..............nool...loyn.
+13  ..............fff.....fnn.
+14  ..........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                        3
+  b  minecraft:andesite_slab[type=top]                        18
+  c  minecraft:barrel[facing=north]                            2
+  d  minecraft:barrel[facing=west]                             2
+  e  minecraft:campfire[facing=north]                          1
+  f  minecraft:cobbled_deepslate                              25
+  g  minecraft:cobblestone                                     8
+  h  minecraft:composter                                       1
+  i  minecraft:cracked_stone_bricks                            1
+  j  minecraft:crafting_table                                  1
+  k  minecraft:dark_oak_fence                                  9
+  l  minecraft:dark_oak_log[axis=y]                           10
+  m  minecraft:hay_block[axis=y]                               4
+  n  minecraft:mossy_cobblestone                              22
+  o  minecraft:mossy_stone_bricks                              7
+  p  minecraft:smoker[facing=east]                             1
+  q  minecraft:spruce_door[facing=east]                        1
+  r  minecraft:spruce_door[facing=north]                       1
+  s  minecraft:spruce_door[facing=south]                       1
+  t  minecraft:spruce_fence_gate[facing=west]                  1
+  u  minecraft:spruce_planks                                   4
+  v  minecraft:spruce_stairs[facing=east,half=bottom]          1
+  w  minecraft:spruce_stairs[facing=north,half=bottom]         2
+  x  minecraft:spruce_stairs[facing=south,half=bottom]         3
+  y  minecraft:stone_bricks                                    3
+  z  minecraft:tuff                                           10
+  A  minecraft:water_cauldron                                  1
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/farmhouse/work/runs/20261001-193541-farmhouse
+level 2 of 2, plan_y07
+floor course plan_y06
+plan_y07  26 x 15  x east, z south
+
+    00000000001111111111222222
+    01234567890123456789012345
+00  ..........................
+01  ................k.....k...
+02  ...............ihhhhhhhp..
+03  ......bbb...bbbi*******pk.
+04  .....kgggggggggk*******a..
+05  .....g...j**...g*******h..
+06  ...hhh....jjj..g*******a..
+07  ...h*a........eg.******pk.
+08  ...pohnnf.....dg.jjjjjjo..
+09  .....gc.......eg.......o..
+10  .....kgggggggggkm.....mh..
+11  ......bbb...bbbpmm...mmpk.
+12  ...............phhkhkaap..
+13  ..................l.l.....
+14  ..........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 06: 37 cells open
+  a  minecraft:andesite                                            5
+  b  minecraft:andesite_slab[type=top]                            12
+  c  minecraft:barrel[facing=north]                                1
+  d  minecraft:barrel[facing=west]                                 1
+  e  minecraft:bookshelf                                           2
+  f  minecraft:brown_carpet                                        1
+  g  minecraft:calcite                                            25
+  h  minecraft:cobblestone                                        17
+  i  minecraft:cracked_stone_bricks                                2
+  j  minecraft:dark_oak_fence                                     10
+  k  minecraft:dark_oak_log[axis=y]                               11
+  l  minecraft:dark_oak_trapdoor[facing=south,half=bottom]         2
+  m  minecraft:hay_block[axis=y]                                   6
+  n  minecraft:red_bed[facing=west]                                2
+  o  minecraft:stone                                               3
+  p  minecraft:stone_bricks                                        8

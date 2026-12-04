@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "farmhouse",
+    "run": "20261001-171707-farmhouse",
+    "schematic_sha256": "b7895b8134e8b704280d8ddc5f085c68a5aeb426c392fdc62c7759a0d653b5d1"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "3ef40a1bec33c7fb4eedeb2545cc6408a67259168cdf453e618fb264fd99ac37"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "3c6724967f3cd4e6f050207d421d165870e4c674071caec6272e3d5db01d812e"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "26e6538d1e991792066aae6c09057b7d97a6e17f48e0de77677a08ef279d9168"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "293b94a4bb92b16a96c0649bd008a2263fd873bb3daf031657e115af52166bd2"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "45328e2bf44913ca033bf2e6766bba2c2c85c71d12114155d8b6f4b1bd67cb49"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "da5179ab415bb1b860a30b3b9e78950a74e04a76c8dcd9a33d602c84d307729a"
+    },
+    {
+      "file": "renders/cut_y16.png",
+      "sha256": "7da22c4ca69e82243b115a541e99d3705d85002284aea02c5b36ecf58b41856e"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "3fbb95e8f1ee85e5f2c9ddc2f2532900446b5fe5bc34233603e84f68b4b9b72c"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "8ebd6512fdf46a194aea86fe42b2d89c1021db1c7818762a5437dc66d247955a"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "fd3c8800dc943afedf3e535e42178ae6185ed9bd5ffe77035f1c69afb75a14c1"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "387464c53f14a0c0475b69b76a1a8e9c1b31b4daef094b8d5f49044d866387aa"
+    },
+    {
+      "file": "renders/sec_x15_e.png",
+      "sha256": "1d346a8e81bd22d5a76e7412d3a84a6b1be383bc7673b3344f9ca165bd936356"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "978f9a6b340f1f2b18742c1f9c4fc4ce4b022ea94777a09fc2ec123f0fa1489c"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_225 show a two-storey house with an entrance porch, cross gables and a cobblestone gable-end chimney stack, attached to a taller barn volume, and top shows the stepped L-shaped outline of the two parts; each piece has a clear reason to be where it is."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "The barn's dark_oak_log posts and cobblestone plinth stand proud in iso_135, but sec_x15_e shows the gable end as one flat plane of spruce planks with flush stripped-log patches, and lint lists 14 flat roof faces."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The stats give spruce_planks walls (507), a dark_oak_stairs roof (308), dark_oak_log posts and a cobblestone/andesite plinth that read apart in every corner view, with mossy_cobblestone at the foot of the chimney; the white calcite gable infill is the one jarring note."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The barn's dark-oak gable is the right shape with a modest verge overhang, but the house's cross gables in cut_y16 and iso_045 leave bare beam ends sticking out past the slopes and show white calcite patches, and the junctions step raggedly in sec_x15_e."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "Plan row 2/14 puts barn glass_pane windows at a regular spacing (x16, 20, 24) between the posts, spruce_trapdoor shutters frame them in iso_135, and the house's south door has a porch roof, a path and pumpkins marking it in iso_315."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Level 1 has a campfire hearth, a crafting_table, barrels and a ladder, and level 2 has two beds and lanterns, but the barn floor in the level 1 plan is mostly empty air apart from a small fence pen and a few hay blocks."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every corner view reads plainly as a timber farmhouse with a chimney joined to a larger gabled barn with a wide end opening and hay bales, which is exactly what the prompt asks for."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The whole set reads as a competent farmstead, but the cluttered house roof with protruding beams and calcite patches in iso_045 is the first thing the eye catches, and nothing becomes a focal moment."
+    }
+  },
+  "cost_usd": 0.171725,
+  "started_at": "2026-10-03T14:28:46-05:00",
+  "finished_at": "2026-10-03T14:29:24-05:00"
+}

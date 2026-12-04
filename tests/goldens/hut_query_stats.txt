@@ -1,0 +1,19 @@
+dimensions  width 9, height 5, length 10
+origin      build = blueprint + (1, 0, 2)
+blocks      222
+levels      1 storey from 1 room
+  level 1   floor y 0, plan y 1, cut y 4, 25 standing, 0 open
+    room 1  25 cells, ceiling y 4, 3 high, 1 door, 0 lights
+materials   7
+  minecraft:oak_planks              112
+  minecraft:cobblestone              58
+  minecraft:oak_stairs               32
+  minecraft:mossy_cobblestone        11
+  minecraft:oak_fence                 6
+  minecraft:oak_door                  2
+  minecraft:glass_pane                1
+oriented    1 of 7 materials, 4 states
+  minecraft:oak_stairs[facing=north,half=bottom]         9
+  minecraft:oak_stairs[facing=south,half=bottom]         9
+  minecraft:oak_stairs[facing=east,half=bottom]          7
+  minecraft:oak_stairs[facing=west,half=bottom]          7

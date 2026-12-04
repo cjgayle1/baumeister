@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T12:54:06-05:00",
+  "finished_at": "2026-09-24T13:32:29-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/stone-cottage",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a stone cottage with a mossy roof",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 144,
+    "cost_usd": 10.6346834,
+    "duration_ms": 2299479
+  },
+  "delivered": {
+    "run": "20260924-131958-stone-cottage",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/stone-cottage.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-125640-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 7,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-130411-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-130718-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-131154-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-131612-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-131958-stone-cottage",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-132429-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-132839-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    }
+  ]
+}

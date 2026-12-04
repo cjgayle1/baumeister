@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "kind": "pairwise",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "sets": {
+    "first": "2026-10-01-p4-skill",
+    "second": "2026-10-01-p3-protocol"
+  },
+  "index": 9,
+  "id": "mill",
+  "prompt": "a mill by a stream, water excluded",
+  "status": "judged",
+  "error": null,
+  "winner": "first",
+  "builds": {
+    "first": {
+      "set": "2026-10-01-p4-skill",
+      "result_dir": "mill",
+      "run": "20261001-211935-stream-mill",
+      "schematic_sha256": "8433d5d296ba19a096965fed5755655a69a81e132f075292896f6a7c6cc7d0cd"
+    },
+    "second": {
+      "set": "2026-10-01-p3-protocol",
+      "result_dir": "mill",
+      "run": "20261001-174511-mill",
+      "schematic_sha256": "c98bb5e7b7287001cb4c7a123aee15b47dc04082921968b060cc197ff40f8e62"
+    }
+  },
+  "orders": [
+    {
+      "order": 1,
+      "a": "first",
+      "b": "second",
+      "status": "judged",
+      "preferred": "A",
+      "build": "first",
+      "reason": "Build A has the stronger massing: a tall stone chimney breaks the roofline beside the waterwheel and the outshot roofs. Its level 1 plan is fully floored and furnished as a working mill, with a campfire, stonecutter, grindstone, composter and hay, while Build B's level 1 plan shows 58 open floor cells and a sparser layout.",
+      "error": null
+    },
+    {
+      "order": 2,
+      "a": "second",
+      "b": "first",
+      "status": "judged",
+      "preferred": "B",
+      "build": "first",
+      "reason": "B's spoked water wheel in the dry stream channel reads as a mill at a glance. Its tall stone chimney breaks the roofline above the campfire hearth, and its upper storey is split into furnished rooms. A's wheel is a boxy timber frame that is hard to read as a wheel, and its 8-high upper room holds little.",
+      "error": null
+    }
+  ],
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-pairwise.md",
+      "sha256": "868298880a48da016590b17b3499e0eeb5044b308b86e4ed0ef71ddf9afde0b1"
+    },
+    "schema_sha256": "32eab7c52ca5955769ce1b9ccf13cb0c34ba27f2032880ceb26f40dbdbaa558b",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "34bb4eaeff605677ed039735bf016a1b3ad5ec176e3138da984be323be6b0fe2"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "first/stats.txt",
+      "sha256": "af37559cb01768f25bca73f5c58f600077fff5e623b0f105a280084714044334"
+    },
+    {
+      "file": "first/plan-level-1.txt",
+      "sha256": "2105e22bae6ccd30146a6cc7ec81ea78a78b5444b27721ee90fd88c14620b573"
+    },
+    {
+      "file": "first/plan-level-2.txt",
+      "sha256": "413e5288b0945fa05a5b7a4266dff94497bcbaa817832027bd131a02c55f03f5"
+    },
+    {
+      "file": "first/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "first/renders/cut_y08.png",
+      "sha256": "4f93204b373ab4d0c9f33f6858039c608d7611108379beb2d862ec2a520a51e1"
+    },
+    {
+      "file": "first/renders/cut_y17.png",
+      "sha256": "dc7e59a2fbb97ff41609573f9204756210966eff62988df0cdaa8c8fa8314b50"
+    },
+    {
+      "file": "first/renders/iso_045.png",
+      "sha256": "5ea3f6abc1178ea8787c1bd49de61fae7d35553d5536d08bb06fa423760f4077"
+    },
+    {
+      "file": "first/renders/iso_090.png",
+      "sha256": "b65c479bda60018e4fe2700b076b62899077af8e61f9ec5c1cbd712799b6f3bf"
+    },
+    {
+      "file": "first/renders/iso_135.png",
+      "sha256": "01a8ca31b0f896b0d4958753db8c3065db80f7e17907e218a937a89cfd91ce4a"
+    },
+    {
+      "file": "first/renders/iso_180.png",
+      "sha256": "e6b8060b4da4e4a2375bc0b81ffea8050f5a5e134028b6954ddbf7aa3d6379ba"
+    },
+    {
+      "file": "first/renders/iso_225.png",
+      "sha256": "557604f5d21f19b4ea81e4dfe022ae08d70454d0393e844c9fd12aa69b2d84aa"
+    },
+    {
+      "file": "first/renders/iso_315.png",
+      "sha256": "7b6c18c1905687b29fdd28a7b141976c43b70e3d2a690387486ebb399fe727e2"
+    },
+    {
+      "file": "first/renders/sec_x12_e.png",
+      "sha256": "521bc2d6a2e5c4489ec5f750ae3f8405f4fe9bf28e7057301de176c629618685"
+    },
+    {
+      "file": "first/renders/top.png",
+      "sha256": "912c674e191e1d69c5c142a44d77cf4d432469d689f2192ea35c9302ad07e274"
+    },
+    {
+      "file": "second/stats.txt",
+      "sha256": "e12d4cfe7ac8081541b36abe9165acd692f1fd8e753047cacfc0d1448a297e40"
+    },
+    {
+      "file": "second/plan-level-1.txt",
+      "sha256": "b36a3098b63c27aea0084db652e2c1732d325858d631062c1c302311b2c33dfe"
+    },
+    {
+      "file": "second/plan-level-2.txt",
+      "sha256": "b20177a6f760cf7b66fe1bd4985be5f667f3ab7bed6a4c5054ee110cfc7d2274"
+    },
+    {
+      "file": "second/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "second/renders/cut_y10.png",
+      "sha256": "96877dfcfc3188a30d5c6d25679e4f95a4b2a87079d5418fbf9a235c29b865dd"
+    },
+    {
+      "file": "second/renders/cut_y19.png",
+      "sha256": "c16fb46d979bb30288e9c979cb41561cca326afd6c93bb487bc0208550722a0c"
+    },
+    {
+      "file": "second/renders/iso_045.png",
+      "sha256": "413edbf4bbf65bea0400eadce89fd1365fb0b4f987f94d7458253eb216a0e24a"
+    },
+    {
+      "file": "second/renders/iso_135.png",
+      "sha256": "3abc4b47470d1c822499f706cc8252d84e76410d689d9fdbcdd0a8ee91659b19"
+    },
+    {
+      "file": "second/renders/iso_225.png",
+      "sha256": "c6a66cec2ffbb234eea08d081d7229fa4dbce33c4795097d6b2d1d7d8b81de36"
+    },
+    {
+      "file": "second/renders/iso_315.png",
+      "sha256": "2862cead4221418f80bc5be425e11fa54b571d2f9fb07b472e8f28b2b3880bda"
+    },
+    {
+      "file": "second/renders/sec_x13_e.png",
+      "sha256": "8142a85e6043af4fe4c978211c6aa3d47413e26ca33d6c592ebeb7e057a717bd"
+    },
+    {
+      "file": "second/renders/top.png",
+      "sha256": "67335760b0af7d091752ba16b47fb287ab71d64cde2d064a5cb1af733490ee64"
+    }
+  ],
+  "cost_usd": 0.4452014,
+  "started_at": "2026-10-03T14:29:50-05:00",
+  "finished_at": "2026-10-03T14:30:05-05:00"
+}

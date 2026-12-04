@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 6,
+  "id": "watchtower",
+  "prompt": "a watchtower with an interior spiral stair",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "watchtower",
+    "run": "20261001-200518-watchtower",
+    "schematic_sha256": "f8a5703da55ce651eaeae59081799da6fe34038e9b881b9cc8b5ad07c47430ba"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "a2743c726e7ed65d25c83b78b432bf1ad347ee1d83d003677a156259f0e5c83b"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "2accd4db4e97bb852649b87fed47b171613ea47c1641d029c9de083bd373d82c"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "f6df4cfa2ec871d35fa078433eec2552d59701f84a986cc3b29185983c6d065b"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "9bf90df20c928d930ddbbefd3bb5c1cb07398c953ebb6e15bfd37f1ef35cd0ac"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "84da6946330a329b36a6c3f49f5ef0ebeb13e5faf78710a8339b6175ed7617b8"
+    },
+    {
+      "file": "plan-level-4.txt",
+      "sha256": "6b751554bf2bc9d59dba2febba35c494c23fae5593d02d1bb9630007cc9445e3"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "f8fc2f7d6af4494810f16f10e5926c58a266a33934b749ecdeaff8b91b23e78b"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "615f32fce5787141cf45b19e849ffd2216c7d791bde0ff3128f86806ebc8e8ee"
+    },
+    {
+      "file": "renders/cut_y16.png",
+      "sha256": "5049e66d305812630cfe4b06e710aefc61ce4f34339eb4da15096bf24cc0a1a4"
+    },
+    {
+      "file": "renders/cut_y21.png",
+      "sha256": "e810077e14814f08456ea61fe5da41c1203392da46b4cd582d89ff3cb2777bb7"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "8259b49ab77259e3f5c2a7c5288b15c3dd1e35b54b592140134d1550603c4a97"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "2c28c91781a6a85f299a21d6ae658c9f60325cda1a1cdd2b54d393cd22e5048e"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "0f55c08cb193128fdfb2e74b365f5dc8fe6181d75193f5a13b1130d7aa5a362a"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "dbe2cb28d1f14ea127a9ad8c8cfb5aa9e400a12cd964bcc39d7afd3c1353743f"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "9078b32ed9dd592d00a2393ebfdf804f5cfaefa11b2b7aed55585bbb13b48639"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "be4b90ff855c6ac44668958bd2bd34f419074bd77e3e13b9b87957bf86ec6fbd"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "bb4506c23d7e7c2fbcd47d637dcfd9014cd8ff0fcc3500fad468f80337f8edff"
+    },
+    {
+      "file": "renders/sec_x08_e.png",
+      "sha256": "140e69faed61d714ca8aa21bdc5e0f83381d5213e12d71db239104ec06282549"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "c0a2cd54e873f298b86db5476d09e8a5cddbd6141be4c5e4fe063bef1fd602a6"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_225 a stone shaft with proud corner piers carries a wider jettied timber gallery under a hipped roof with a finial, and a lean-to porch sits on the west side, so the outline reads as a watchtower from any corner on a 16x15x30 footprint."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_000 and iso_090 show corner piers standing proud of the wall, andesite-slab string courses between storeys, window panels set back in dark oak, and a cobbled-deepslate plinth with moss at the foot, so every face has relief."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The histogram gives stone_bricks for the wall, dark_oak_log and stairs for the frame and gallery, and spruce_planks and stairs for the roof, and these read apart in iso_135; the square moss_block patches dropped on the roof slope are the one ageing choice that looks arbitrary."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "top shows a hipped roof with dark oak hips meeting at a central finial, and iso_045 shows a real overhang past the gallery with the corners resolved, though the slope is one even pitch."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_090 and iso_180 show paired windows framed in dark oak logs, repeated on each storey and lined up between them, and the level 1 plan puts the south-facing spruce door at (8,11) in a log frame with a stone step in front, as iso_000 shows."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Every level is lit and reachable, and the plans give a bed and barrels on level 2, a lectern and cartography table on level 3 and a bell on level 4, but the rooms are only 28 to 37 cells, mostly taken up by the fenced stairwell, so they hold very little."
+    },
+    "fidelity": {
+      "score": 3,
+      "reason": "The watchtower reads at a glance, but the stair is only a central dark_oak_log newel inside a fence ring with a handful of stair blocks per level (one on level 2, four facing south on level 3), and sec_x08_e shows straight runs, so the spiral does not read as itself."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The exterior has a focal point in the jettied gallery and hipped roof, but the square moss patches on the roof, a porch with no door behind it, and a thin interior with a stair that barely spirals add up to competent rather than something a builder would show."
+    }
+  },
+  "cost_usd": 0.22680299999999998,
+  "started_at": "2026-10-03T14:29:20-05:00",
+  "finished_at": "2026-10-03T14:29:48-05:00"
+}

@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "kind": "pairwise",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "sets": {
+    "first": "2026-10-01-p4-skill",
+    "second": "2026-10-01-p3-protocol"
+  },
+  "index": 3,
+  "id": "chapel",
+  "prompt": "a small chapel with a bell tower",
+  "status": "judged",
+  "error": null,
+  "winner": "tie",
+  "builds": {
+    "first": {
+      "set": "2026-10-01-p4-skill",
+      "result_dir": "chapel",
+      "run": "20261001-182904-chapel",
+      "schematic_sha256": "9b0595073625e257afc1e1b88d613dca9d4e41ea1162471aa63e32da24aa7b63"
+    },
+    "second": {
+      "set": "2026-10-01-p3-protocol",
+      "result_dir": "chapel",
+      "run": "20261001-170155-chapel",
+      "schematic_sha256": "8e7f6357d5b5e8dd1e8e48fa14b06a21a20ce1eb5345a5df56c582c4fbe978e5"
+    }
+  },
+  "orders": [
+    {
+      "order": 1,
+      "a": "first",
+      "b": "second",
+      "status": "judged",
+      "preferred": "A",
+      "build": "first",
+      "reason": "A frames every window in dark oak and puts a timber roof over a stone body, a contrast that reads in iso_090 and the corner views, while B's windows are glass punched into flat grey walls under a stepped spire of full blocks.",
+      "error": null
+    },
+    {
+      "order": 2,
+      "a": "second",
+      "b": "first",
+      "status": "judged",
+      "preferred": "A",
+      "build": "second",
+      "reason": "A reads clearly as a chapel from every corner: a buttressed nave with an apse, a dark deepslate roof set apart from pale stone walls, and a belfry tower with a spire, while B has a lopsided, uneven nave roof (six flat-wall findings on its east face) over walls that mix cobblestone, tuff, cobbled deepslate and andesite into noise.",
+      "error": null
+    }
+  ],
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-pairwise.md",
+      "sha256": "868298880a48da016590b17b3499e0eeb5044b308b86e4ed0ef71ddf9afde0b1"
+    },
+    "schema_sha256": "32eab7c52ca5955769ce1b9ccf13cb0c34ba27f2032880ceb26f40dbdbaa558b",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "b28e1913254bc273059edaa167ed1f545cef8c70779446144529dd3b2653dd0a"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "first/stats.txt",
+      "sha256": "ac9945f605bb51976be80bed919640e8dc74c66419b53a0f5a9b23d0a04ea4f6"
+    },
+    {
+      "file": "first/plan-level-1.txt",
+      "sha256": "e894d18d9f49ca8a05de6ff370c9a013861a16f2ca4cc4463f68abccb7359286"
+    },
+    {
+      "file": "first/plan-level-2.txt",
+      "sha256": "433463b4b3ac95f7b8b9a528121bd8a86efb154c1cde9f9f89be3059ba268f16"
+    },
+    {
+      "file": "first/lint.txt",
+      "sha256": "aea5b9046eed68c67627c800f16820f4d66152ec54c130848506a4165c6582da"
+    },
+    {
+      "file": "first/renders/cut_y13.png",
+      "sha256": "0e6724d8873c7425daaf6c719e10061276290da5fff39d0b07fd42d6e6dca10f"
+    },
+    {
+      "file": "first/renders/cut_y21.png",
+      "sha256": "b0d739ade3f90402fbb440efbb2b91def2ad4b20550aba2d99f196112bbc0860"
+    },
+    {
+      "file": "first/renders/iso_000.png",
+      "sha256": "7b4216e3c823725f84b5bb47a590c58a5da07cc5422cdf6e1feb56aca9383292"
+    },
+    {
+      "file": "first/renders/iso_045.png",
+      "sha256": "e38723ee8a6a8bd2ab2def94a141564668f9aa4cefe0f3f5306b1b9adc756f93"
+    },
+    {
+      "file": "first/renders/iso_090.png",
+      "sha256": "1733fc2d10355933a578c8172ccac61d552121b4847ff07d022bb2636adb08d0"
+    },
+    {
+      "file": "first/renders/iso_135.png",
+      "sha256": "84de152b845c24e6c2f605009b644596bd893f92d0d08327e9825968f7ff8620"
+    },
+    {
+      "file": "first/renders/iso_180.png",
+      "sha256": "1412cca031ff9bbfdfb23b593830714fb4f34364adc030c94bdd09a70bed62c5"
+    },
+    {
+      "file": "first/renders/iso_225.png",
+      "sha256": "ac6620c4d1a1a5379074fb35908a7396754233a3518bd769791bd84d22b5f2c3"
+    },
+    {
+      "file": "first/renders/iso_270.png",
+      "sha256": "1315b4b54daca460c2ffdb9b301d9e05adbac65ef5b0962faea8f43f7d6a3ad7"
+    },
+    {
+      "file": "first/renders/iso_315.png",
+      "sha256": "d7e683bf09aa6ee58d57aa8af9a408594b771bf34d08667941d8ae7ddbdf8477"
+    },
+    {
+      "file": "first/renders/sec_z12_s.png",
+      "sha256": "106f70a7636826feebd7b7a387ae133d311be02b5fd51f59b3598a70d4287017"
+    },
+    {
+      "file": "first/renders/top.png",
+      "sha256": "0a6e1ab5033758baf496d091596c55cfebb932210cddb5a129a5bffeb0e9086b"
+    },
+    {
+      "file": "second/stats.txt",
+      "sha256": "c32f6a630c9a3e4c9c705a5e0bb8fdd34b0b80a57967355d942b958aec4908df"
+    },
+    {
+      "file": "second/plan-level-1.txt",
+      "sha256": "ec4951c421a874df134345cdea4fac3d5219ae1bc26dca6608c03f6bae9178c4"
+    },
+    {
+      "file": "second/lint.txt",
+      "sha256": "3867533f54ce7c38414c2838b8c455ab0fbe6cd018a10ea726bb79ba4c3e9286"
+    },
+    {
+      "file": "second/renders/cut_y12.png",
+      "sha256": "5c4cedd14f8eee9c2e30aa4639f2982654c26430ee3c743964dcb190ffde5314"
+    },
+    {
+      "file": "second/renders/iso_045.png",
+      "sha256": "1a4ec3998732c000d10b214433e7e642b1d5d412ec3f1af133b802454fafc8bf"
+    },
+    {
+      "file": "second/renders/iso_135.png",
+      "sha256": "fd160bf5960ea56de5083568d60818b5bf67260c338a98ce42a43f518a577ff1"
+    },
+    {
+      "file": "second/renders/iso_225.png",
+      "sha256": "f3a4c059a43b6c6fec2ce1bd80e95c092415e3445574a3e5a1c9d3fca4e17b0b"
+    },
+    {
+      "file": "second/renders/iso_315.png",
+      "sha256": "f2d00b42682276795f5b79411703444b926fe6f54bc8b2c967ac9606f6eb4e75"
+    },
+    {
+      "file": "second/renders/sec_x14_e.png",
+      "sha256": "d8294ca3935ccaecbecc7bc78b98cdb3e01b982d6f92932a8723f37cc51bcbce"
+    },
+    {
+      "file": "second/renders/top.png",
+      "sha256": "59e68aa9ef35135cbaf1220da22129630730077362e3cb3c3f8d32b2c5b7b176"
+    }
+  ],
+  "cost_usd": 0.47595240000000005,
+  "started_at": "2026-10-03T14:27:44-05:00",
+  "finished_at": "2026-10-03T14:28:06-05:00"
+}

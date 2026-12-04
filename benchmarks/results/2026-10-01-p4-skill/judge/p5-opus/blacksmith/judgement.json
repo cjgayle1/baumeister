@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 4,
+  "id": "blacksmith",
+  "prompt": "a blacksmith's workshop with a chimney",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "blacksmith",
+    "run": "20261001-185607-blacksmith",
+    "schematic_sha256": "ef50ebfa9d446b9013fd6a563271173f69f3b384cfccb41cb1a863e237e3d8e4"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "11be0a35c51892f3bfdea73141dd20b6c4dc609fbd023655c67b78b70449f451"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "8fa9d64fe8419cc20c737d05f891bdd80f514c379d3897ae8c82fe66364e0aee"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "17e5c65337c26207d66ebb73f353ad9d0193a894a34f8ba0ee093acb91115705"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "bf41297c7155bca22e509fa6d96d47875b5b353e43cccecafe2304849a1e85a3"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "5f2035075b0a3495f3ad5ae08fefd81409b7075ae96209cff4b173d72f0e43dc"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "ca7cb89f0b7c035edf2c31fc4e6ccb258af26ddbb82a94a1c643890482adc642"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "d58ba864022fa8a730dd2e2c526a17beb72c5b0177efe5d1843d4e087987b4ff"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "f2d3ab49ec7d439d4dac2c848f0080b32221ae3920ce4b0682042247063dc411"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "df0ecdb2a5f734cf8325521e5347496ea3a9fcfa542469b5352a17f22ecef97b"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "71b0b85b6ef53abf8b2a8f76e05ddf9906c9006e98aa2d9cb4a04ac7ad3a9bbd"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "3dafaf549daac9ae7eb4fe707c384c8bc5aef5df4b6499dca2530e33f1485675"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "d92268e6f12ccc9f0eb9014fbbe2dada61023e10cc9556b226ff4fcb1bdffcd0"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "8c77ebe93fc95f1b1c4bd0372f2f3a8d847f8284777e1a8e0859c79e5be42a7a"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "9830fbb6e000df2d33e7cd4cf1378a58042557763c49c64c968e1295609bac03"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "b0701ad59955b8f6d7b6a6f8f18cb032da6951355517d96c0fca27dcf6308871"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_315 a gabled main body has a tall stone stack set against its west gable that rises well above the ridge, and a lower timber canopy projects from the east end; in top both the stack and the canopy sit off the main rectangle."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_180 and iso_000 show dark oak posts standing proud of the stone infill, a beam band between storeys, a cobbled deepslate plinth at the foot and projecting beam ends at the eaves, though the cobblestone, andesite and stone patches make the wall busy."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "In the histogram the cobblestone-led stone wall, the spruce_stairs roof and the dark_oak_log frame are each one main block with smaller relatives, and they read apart in iso_135, with mossy_cobblestone at the plinth and moss_carpet on the roof as weathering."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "top shows a pitched gable with a dark oak ridge line and dark oak verges, iso_045 shows a real overhang carried on beam ends at the eaves, and sec_x10_e shows the chimney passing cleanly through the west gable."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "In iso_180 and iso_000 the windows have trapdoor shutters and the door at plan cell (9,11) has a path leading to it, but the windows are small single panes that do not line up between storeys: in iso_000 one sits over the door and one sits lower right."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan shows a working forge (blast furnace, anvil, smithing table, grindstones, water cauldrons, and a campfire hearth under the chimney in sec_x10_e) with clear floor in the middle, and the level 2 loft holds a bed and barrels behind a fence rail, though the loft is sparsely furnished."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "The chimney is the tallest element in every corner view, and the level 1 plan furnishes the workshop with anvil, blast furnace and smithing table, so both nouns in the prompt read at a glance at a smithy's scale."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The chimney is a clear focal point, but its oversized mushroom-shaped cap in iso_090, the beam ends sticking out of the east gable, and the patchy stone mix on the walls in iso_180 are among the first things noticed."
+    }
+  },
+  "cost_usd": 0.197823,
+  "started_at": "2026-10-03T14:28:28-05:00",
+  "finished_at": "2026-10-03T14:28:52-05:00"
+}

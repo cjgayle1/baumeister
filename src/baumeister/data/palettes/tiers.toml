@@ -1,0 +1,100 @@
+# Palette tiers for baumeister. Hand-authored; every name is checked against the
+# pinned drop's registry table when loaded (src/baumeister/palette.py).
+# First cut 2026-09-16 for P1 step 9; contents are refined in P3. Refined again for P4 step 2
+# with the four names the rustic medieval style needs.
+#
+# [render] unrendered names the listed blocks the pinned drop gives no drawable block model,
+# so a render draws a magenta placeholder cube where they sit. It is hand-annotated and read by
+# the generated building reference, which warns an author before they spend a turn on one. The
+# render lane proves it: tests/test_coverage_sheet.py compares this list against what the
+# renderer reports, so the data and the picture cannot drift apart.
+schema = 2
+
+[render]
+unrendered = [
+  "black_banner", "black_wall_banner", "blue_banner", "blue_wall_banner", "chest",
+  "decorated_pot", "green_banner", "green_wall_banner", "red_banner", "red_wall_banner",
+  "white_banner", "white_wall_banner", "yellow_banner", "yellow_wall_banner",
+]
+
+[core]
+masonry = [
+  "stone", "cobblestone", "mossy_cobblestone", "stone_bricks", "mossy_stone_bricks",
+  "cracked_stone_bricks", "chiseled_stone_bricks", "smooth_stone", "andesite", "polished_andesite",
+  "deepslate_bricks", "deepslate_tiles", "cobbled_deepslate", "bricks", "mud_bricks", "sandstone",
+  "smooth_sandstone", "cut_sandstone",
+]
+wood = [
+  "oak_planks", "spruce_planks", "dark_oak_planks", "birch_planks", "oak_log", "spruce_log",
+  "dark_oak_log", "stripped_oak_log", "stripped_spruce_log", "stripped_dark_oak_log",
+]
+plaster = ["white_terracotta", "terracotta", "white_concrete", "calcite"]
+glazing = ["glass", "glass_pane"]
+stairs = [
+  "oak_stairs", "spruce_stairs", "dark_oak_stairs", "cobblestone_stairs", "stone_brick_stairs",
+  "deepslate_tile_stairs", "brick_stairs", "sandstone_stairs",
+]
+slabs = [
+  "oak_slab", "spruce_slab", "dark_oak_slab", "cobblestone_slab", "stone_brick_slab",
+  "smooth_stone_slab", "deepslate_tile_slab", "brick_slab",
+]
+walls = ["cobblestone_wall", "stone_brick_wall", "mossy_cobblestone_wall"]
+fences = ["oak_fence", "spruce_fence", "dark_oak_fence", "oak_fence_gate", "spruce_fence_gate"]
+doors = ["oak_door", "spruce_door", "dark_oak_door"]
+trapdoors = ["oak_trapdoor", "spruce_trapdoor", "dark_oak_trapdoor"]
+ground = ["gravel", "dirt_path", "grass_block", "dirt", "coarse_dirt"]
+light = ["lantern", "torch", "wall_torch"]
+
+[decor]
+light = [
+  "soul_lantern", "copper_lantern", "soul_torch", "soul_wall_torch", "copper_torch",
+  "copper_wall_torch", "candle", "white_candle", "brown_candle", "red_candle", "black_candle",
+  "sea_lantern", "jack_o_lantern", "campfire", "soul_campfire",
+]
+hanging = [
+  "iron_chain", "copper_chain", "oak_hanging_sign", "oak_wall_hanging_sign", "spruce_hanging_sign",
+  "spruce_wall_hanging_sign", "dark_oak_hanging_sign", "dark_oak_wall_hanging_sign",
+]
+signs = [
+  "oak_sign", "oak_wall_sign", "spruce_sign", "spruce_wall_sign", "dark_oak_sign",
+  "dark_oak_wall_sign",
+]
+banners = [
+  "white_banner", "white_wall_banner", "red_banner", "red_wall_banner", "blue_banner",
+  "blue_wall_banner", "black_banner", "black_wall_banner", "yellow_banner", "yellow_wall_banner",
+  "green_banner", "green_wall_banner",
+]
+variants = [
+  "oak_button", "spruce_button", "dark_oak_button", "stone_button", "birch_trapdoor",
+  "iron_trapdoor", "mossy_stone_brick_stairs", "mossy_stone_brick_slab", "mossy_stone_brick_wall",
+  "mossy_cobblestone_stairs", "mossy_cobblestone_slab", "polished_andesite_stairs",
+  "polished_andesite_slab", "andesite_wall", "deepslate_brick_stairs", "deepslate_brick_slab",
+  "deepslate_brick_wall", "deepslate_tile_wall", "cobbled_deepslate_wall", "brick_wall",
+  "mud_brick_stairs", "mud_brick_slab", "mud_brick_wall", "sandstone_slab", "sandstone_wall",
+  "smooth_sandstone_stairs", "smooth_sandstone_slab", "cut_sandstone_slab", "birch_stairs",
+  "birch_slab", "birch_fence", "birch_door", "stone_stairs", "stone_slab", "iron_bars",
+  "andesite_slab", "cobbled_deepslate_slab",
+]
+furniture = [
+  "flower_pot", "decorated_pot", "barrel", "chest", "crafting_table", "furnace", "smoker",
+  "blast_furnace", "bookshelf", "chiseled_bookshelf", "oak_shelf", "spruce_shelf", "lectern",
+  "cartography_table", "fletching_table", "smithing_table", "loom", "stonecutter", "grindstone",
+  "anvil", "cauldron", "water_cauldron", "composter", "bell", "brewing_stand", "enchanting_table",
+  "white_bed", "red_bed", "blue_bed", "white_carpet", "red_carpet", "brown_carpet", "gray_carpet",
+]
+garden = [
+  "potted_poppy", "potted_dandelion", "potted_fern", "potted_oak_sapling", "potted_spruce_sapling",
+  "potted_azalea_bush", "potted_red_tulip", "potted_cornflower", "hay_block", "moss_block",
+  "moss_carpet", "vine", "glow_lichen", "oak_leaves", "spruce_leaves", "azalea_leaves",
+  "flowering_azalea_leaves", "short_grass", "fern", "poppy", "dandelion", "cornflower", "rose_bush",
+  "lilac", "peony", "sweet_berry_bush", "pumpkin", "carved_pumpkin", "melon",
+]
+materials = [
+  "tuff", "tuff_bricks", "polished_tuff", "chiseled_tuff", "packed_mud", "mud", "dark_prismarine",
+  "prismarine_bricks", "quartz_block", "quartz_pillar", "smooth_quartz", "chiseled_sandstone",
+  "white_wool", "light_gray_terracotta", "brown_terracotta", "red_terracotta", "stripped_birch_log",
+  "birch_log", "dark_oak_wood", "oak_wood", "spruce_wood", "stripped_oak_wood",
+  "stripped_spruce_wood", "copper_block", "cut_copper", "exposed_cut_copper",
+  "weathered_cut_copper", "oxidized_cut_copper",
+]
+ground = ["podzol", "rooted_dirt"]

@@ -1,0 +1,164 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p4-skill",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "session_prompt": "a farmhouse with an attached barn",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T18:58:39-05:00",
+  "finished_at": "2026-10-01T19:41:52-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p4-skill/farmhouse",
+  "arm": {
+    "name": "p4-skill",
+    "sha256": "0ef3490e2fbbe4e84f8dcc27baeb379bc051db29dce1afee105ca3cbb69b4733",
+    "protocol": "skill",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "a farmhouse with an attached barn",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 10.716220199999997,
+    "wall_clock_seconds": 2591.051,
+    "build_count": 8
+  },
+  "delivered": {
+    "run": "20261001-193541-farmhouse",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.019507663725034836
+  },
+  "notes": [
+    "blueprints/farmhouse.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-190248-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 30,
+      "lint_clean": 3,
+      "raw_share": 0.0,
+      "carve_share": 0.016288252714708785
+    },
+    {
+      "run": "20261001-190915-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 5,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.019444444444444445
+    },
+    {
+      "run": "20261001-191422-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.019525801952580194
+    },
+    {
+      "run": "20261001-191828-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 1,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0195712954333644
+    },
+    {
+      "run": "20261001-192325-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 3,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.019867549668874173
+    },
+    {
+      "run": "20261001-192749-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.01975540921919097
+    },
+    {
+      "run": "20261001-193146-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 1,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.019644527595884004
+    },
+    {
+      "run": "20261001-193541-farmhouse",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.019507663725034836
+    }
+  ]
+}

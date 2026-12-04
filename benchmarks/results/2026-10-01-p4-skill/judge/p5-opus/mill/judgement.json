@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 9,
+  "id": "mill",
+  "prompt": "a mill by a stream, water excluded",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "mill",
+    "run": "20261001-211935-stream-mill",
+    "schematic_sha256": "8433d5d296ba19a096965fed5755655a69a81e132f075292896f6a7c6cc7d0cd"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "34bb4eaeff605677ed039735bf016a1b3ad5ec176e3138da984be323be6b0fe2"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "af37559cb01768f25bca73f5c58f600077fff5e623b0f105a280084714044334"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "2105e22bae6ccd30146a6cc7ec81ea78a78b5444b27721ee90fd88c14620b573"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "413e5288b0945fa05a5b7a4266dff94497bcbaa817832027bd131a02c55f03f5"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y08.png",
+      "sha256": "4f93204b373ab4d0c9f33f6858039c608d7611108379beb2d862ec2a520a51e1"
+    },
+    {
+      "file": "renders/cut_y17.png",
+      "sha256": "dc7e59a2fbb97ff41609573f9204756210966eff62988df0cdaa8c8fa8314b50"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "5ea3f6abc1178ea8787c1bd49de61fae7d35553d5536d08bb06fa423760f4077"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "b65c479bda60018e4fe2700b076b62899077af8e61f9ec5c1cbd712799b6f3bf"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "01a8ca31b0f896b0d4958753db8c3065db80f7e17907e218a937a89cfd91ce4a"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "e6b8060b4da4e4a2375bc0b81ffea8050f5a5e134028b6954ddbf7aa3d6379ba"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "557604f5d21f19b4ea81e4dfe022ae08d70454d0393e844c9fd12aa69b2d84aa"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "7b6c18c1905687b29fdd28a7b141976c43b70e3d2a690387486ebb399fe727e2"
+    },
+    {
+      "file": "renders/sec_x12_e.png",
+      "sha256": "521bc2d6a2e5c4489ec5f750ae3f8405f4fe9bf28e7057301de176c629618685"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "912c674e191e1d69c5c142a44d77cf4d432469d689f2192ea35c9302ad07e274"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_135 a timber main body has a tall stone chimney stack breaking the roofline, a waterwheel projecting over the stream cut and a cross-gable, and each piece has a clear reason to be there; the moss lumps on the roof and the lean-to keep it short of a ranked composition."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_180 and iso_225 show a cobblestone plinth, a jettied upper storey on a cobbled_deepslate slab band, dark oak posts standing proud of calcite infill, and andesite-slab sills, so every face has a surface, though nowhere reaches three depths."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The histogram puts dark_oak_log framing, calcite infill, spruce_stairs roofing and cobblestone/mossy_cobblestone base in separate roles that read apart in iso_315; the moss_block clumps on the roof slopes are ageing placed for effect rather than where damp would put it."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "top shows a pitched gable with a dark oak ridge running as its own line plus a cross-gable, and iso_045 shows a real eave overhang and dark oak verges with the chimney sitting in the slope; the moss blobs and the stepped cross-gable junction stop it short of a 5."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_180 shows paired windows framed by dark_oak_trapdoor shutters with andesite_slab sills, repeating either side of the chimney and lining up between storeys, and the oriented section lists the spruce_door[facing=west] and [facing=south] entrances, the south one with a step in front of it."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The level 1 plan holds a grindstone, stonecutter, hay, composter and barrels but leaves the middle of a 69-cell room empty, and level 2 has two beds, barrels and a fenced stairwell with 3 open floor cells, so it reads as lit and sparse more than as a working mill."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_045 and iso_135 show a timber mill with a waterwheel set into a gravel-lined channel, and the materials list has no water block, so the stream reads as itself with water excluded; inside, the millwork is only a token grindstone."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Seen as a whole, the waterwheel and chimney make a likeable mill, but the moss lumps stuck on the roof in iso_045, the thin wheel and the sparse rooms in cut_y08 add up to small faults that a builder would fix before showing it."
+    }
+  },
+  "cost_usd": 0.185222,
+  "started_at": "2026-10-03T14:30:39-05:00",
+  "finished_at": "2026-10-03T14:30:59-05:00"
+}

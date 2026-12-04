@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus-repeat-1",
+  "repeat_of": "p5-opus",
+  "set": "2026-10-01-p3-protocol",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "stone-cottage",
+    "run": "20261001-164828-stone-cottage",
+    "schematic_sha256": "b7980e1f92049ff1dd0a764432f1d73429f1c520645f0a7b90ead93bde58087a"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "cf07e869377d1fac284ead29513ec9a3cf49b67d9717f442548381ef30272dee"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "c64eb6cc1722e3e5bc421f8aaec7ab5f8ed5e71bb8cb0d9f920bc7659415156b"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "e025864c0ad73efa05aca019485512207fcddcd161a2619ed8f5e5d34fb76cf2"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "0ab7658c456b53e9f2e06b4e8f54f8c5bf75bbe5f259d02e40393b2f50dda4fc"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "622ff4619b7f7010ecd4b44cc258985aee9e2e063308ef5d1523eb7bb45e7f77"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "c56ecdd99bb7d2822b749fe3ff32d90138691e72b175e8058ef9ef56d538d5d3"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "3fdf724650206b8b50384b8fb9b9cecb94822ffbf0f7e39d0fbf09246aeb937e"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "e4edba2c0b400c0c4adf18e99f4a86312ab5b10c9b119bbbdb4db9c9a3312798"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "0046d80df076515c82aca61fc8bc9555acb1d7208375c5d3de975d6785fcf519"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "629355e42c93e3857790ef7b1e70ca21fdaebe8886404a9e376ca22a39941d60"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "The iso_045 and iso_225 views show a cross-gabled body with gabled porches projecting north and south (plan rows 01 and 14 fence posts) and a stone chimney stack on the east side breaking the roofline above the campfire hearth at plan cell (16,8)."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_315 and iso_225 show proud stone-brick corner piers and slab plinths, stripped-spruce frame panels with trapdoor shutters around the openings, and cobblestone walls with mossy cobblestone as the lesser relative."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "In the histogram the roof (cobblestone_stairs 63, mossy_cobblestone_stairs 47) is the same family as the wall (cobblestone 146, mossy_cobblestone 100), so roof and wall merge in iso_045 and only the spruce trim reads apart."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "top and iso_135 show a correct cross gable with spruce-stair barge boards on the verges, but the moss_block lumps stand proud of the slope unevenly and sec_x10_e shows ragged, stepped eave edges, not a clean overhang."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "sec_x10_e shows windows set symmetrically in stripped-spruce panels with a gable window centred above, and the plan puts the spruce_door at (9,12) facing south between log posts, with a dirt_path step outside it."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan shows a red_bed with carpet in the northwest, a crafting table, furnace and barrels along the south wall, a stair-chair and fence table at the centre, a campfire hearth in the east chimney bay, clear floor between them, and 11 lights in stats."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every view reads as a small one-storey cobblestone cottage (19x16 footprint), with moss_block and mossy cobblestone covering the roof visibly in top and every corner view."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The chimney and porches give it character in iso_225, but the lumpy moss blocks scattered over the roof and the roof merging into the same-toned walls are faults you see straight away, not ones you have to look for."
+    }
+  },
+  "cost_usd": 0.0545592,
+  "started_at": "2026-10-03T14:31:34-05:00",
+  "finished_at": "2026-10-03T14:32:00-05:00"
+}

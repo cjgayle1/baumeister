@@ -1,0 +1,24 @@
+name: baumeister-paste
+services:
+  mc:
+    image: itzg/minecraft-server:java25
+    environment:
+      EULA: "TRUE"
+      UID: "${BAUMEISTER_UID:-1000}"
+      GID: "${BAUMEISTER_GID:-1000}"
+      TYPE: FABRIC
+      VERSION: "26.2"
+      FABRIC_LOADER_VERSION: "0.19.5"
+      MODRINTH_PROJECTS: "fabric-api:0.160.0+26.2,worldedit:7.4.5"
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "baumeister"
+      ONLINE_MODE: "false"
+      LEVEL_TYPE: "minecraft:flat"
+      GENERATE_STRUCTURES: "false"
+      SPAWN_MONSTERS: "false"
+      SPAWN_PROTECTION: "0"
+      MEMORY: "2G"
+    ports:
+      - "127.0.0.1:25575:25575"
+    volumes:
+      - ./data:/data

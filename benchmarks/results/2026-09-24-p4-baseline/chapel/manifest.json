@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 3,
+  "id": "chapel",
+  "prompt": "a small chapel with a bell tower",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T14:10:21-05:00",
+  "finished_at": "2026-09-24T14:45:42-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/chapel",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a small chapel with a bell tower",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 2,
+    "cost_usd": 9.570507600000001,
+    "duration_ms": 28169
+  },
+  "delivered": {
+    "run": "20260924-144237-chapel",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 24,
+    "lint_clean": 7,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/chapel.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-141357-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 80,
+      "lint_clean": 3,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-141821-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 32,
+      "lint_clean": 5,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-142255-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 27,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-142620-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 27,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-142956-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 31,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-143354-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 34,
+      "lint_clean": 6,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-143741-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 29,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-144237-chapel",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 24,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    }
+  ]
+}

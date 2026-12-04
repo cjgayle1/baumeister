@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T15:18:45-05:00",
+  "finished_at": "2026-09-24T15:58:47-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/farmhouse",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a farmhouse with an attached barn",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 139,
+    "cost_usd": 10.642706400000005,
+    "duration_ms": 2398565
+  },
+  "delivered": {
+    "run": "20260924-155423-farmhouse",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 18,
+    "lint_clean": 8,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/farmhouse.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-152336-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 28,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-152844-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 21,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-153319-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 27,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-153701-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 19,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-154048-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 18,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-154436-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 20,
+      "lint_clean": 6,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-154858-farmhouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 19,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-155423-farmhouse",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 18,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    }
+  ]
+}

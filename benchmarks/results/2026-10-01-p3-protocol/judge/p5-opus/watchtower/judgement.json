@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 6,
+  "id": "watchtower",
+  "prompt": "a watchtower with an interior spiral stair",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "watchtower",
+    "run": "20261001-172235-watchtower",
+    "schematic_sha256": "d7ad70e750eaebd2a57235b7eee50a4c1bf69a2c73480c9da882375530afa3fe"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "a2743c726e7ed65d25c83b78b432bf1ad347ee1d83d003677a156259f0e5c83b"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "b95c3f10b2146d93c97fe96825bd8700b725ef33531e23277ff27f77d4aef659"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "d13f9273e6a57ca2cb880b33380aea4fada2a1a00497323381b57c324742ee8e"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "3be1bc1672b822515c2a923eb6aa5a29ecd67739bb186a0a1182e4c177f1f454"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y04.png",
+      "sha256": "0905a74c1d5dcb9800a72a8731b465ca9f0e20416098998797af9ef20ebc21f1"
+    },
+    {
+      "file": "renders/cut_y22.png",
+      "sha256": "1afd940842b2eba5a989a8e97f4af611dad5b114242e73adbe6d002e6edfb5ec"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "bb5d83e20772a028d8a789935543b681ffbd560ee2f241058f6154f6025b4906"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "dd43a7ecf90db546d850a0a8a900a1f1241671b89bced2d829d67945e747bc94"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "ca535209b5871959ff88d0389aa51b75e9538e0e06607df104d4b2b1f46888d8"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "a01f5ecfcdf43dc4d2acd5ed5d09b9163e32f17d2c5c00ad6a2194fb2ca39c98"
+    },
+    {
+      "file": "renders/sec_x06_e.png",
+      "sha256": "ee1be0da70ac44c448fcb66ee26c442b1437d9dd30ee20d86f26d5673d903857"
+    },
+    {
+      "file": "renders/sec_x07_e.png",
+      "sha256": "577efd2d6abf7e12dd07863d9b536293794d7da63431cc161bef1d7b64e7f215"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "81d0ffe7c69a3055bfbe43d35d32254380de848b5d087ff36df95345a4341287"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 3,
+      "reason": "The corner views show a 13x13x31 square shaft with a jettied timber lookout and pyramid cap that reads clearly as a tower, but iso_045 through iso_315 are nearly identical and the only things breaking the roofline are the small base buttresses and the lantern finial."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "Every corner view shows a cobble plinth with stepped buttresses, a projecting stone-brick string course at mid-height, slab hoods over the windows and corbelled brackets under the timber gallery, all on a stone-brick wall with a few related blocks mixed in."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The stats give stone brick and andesite for the wall, spruce for the gallery and deepslate tile for the roof, and these read apart in iso_045, but the mossy and cracked bricks are spread over the whole shaft up to the eaves instead of collecting at the foot."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "The top view and sec_x07_e show a deepslate pyramid hip roof, the right family for a watchtower, with a real overhang past the timber gallery, clean hips meeting at a lantern finial, and no sky showing through in the section."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The level 1 plan shows a south-facing spruce door at row 09 opening onto a gravel path, and the windows are narrow slits with slab hoods, but iso_135 and iso_225 show them staggered up the faces with no regular spacing or alignment between storeys."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Both levels can be reached and are lit, but the level 1 plan is an 18-cell room only 2 high, crowded by the stair and holding just two barrels and a fletching table, and the level 2 lookout is a fenced deck with four lanterns and nothing else."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "The corner views show a tall stone watchtower with a lookout gallery, and sec_x07_e shows a spruce stair winding around a central log post the full height of the shaft, which is the interior spiral stair the prompt asks for."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The timber lookout under its deepslate cap in iso_045 is an attractive focal point, but moss scattered at random, windows that wander and a cramped, thin ground floor add up to a competent tower rather than one a builder would show off."
+    }
+  },
+  "cost_usd": 0.19986399999999999,
+  "started_at": "2026-10-03T14:29:24-05:00",
+  "finished_at": "2026-10-03T14:29:45-05:00"
+}

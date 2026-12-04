@@ -1,0 +1,98 @@
+dimensions  width 20, height 22, length 19
+origin      build = blueprint + (4, 5, 5)
+blocks      2288
+levels      2 storeys from 2 rooms
+  level 1   floor y 5, plan y 6, cut y 10, 34 standing, 0 open
+    room 1  34 cells, ceiling y 10, 4 high, 2 doors, 3 lights
+  level 2   floor y 10, plan y 11, cut y 17, 33 standing, 3 open
+    room 2  33 cells, ceiling y 17, 6 high, 0 doors, 5 lights
+materials   48
+  minecraft:dirt                         775
+  minecraft:cobblestone                  306
+  minecraft:dark_oak_log                 130
+  minecraft:stone_bricks                 105
+  minecraft:spruce_planks                 89
+  minecraft:mossy_cobblestone             87
+  minecraft:andesite                      82
+  minecraft:stone                         80
+  minecraft:grass_block                   68
+  minecraft:spruce_stairs                 68
+  minecraft:dark_oak_stairs               59
+  minecraft:stripped_dark_oak_log         50
+  minecraft:dark_oak_slab                 46
+  minecraft:gravel                        44
+  minecraft:spruce_slab                   40
+  minecraft:dark_oak_trapdoor             32
+  minecraft:cobbled_deepslate             30
+  minecraft:andesite_slab                 27
+  minecraft:cobbled_deepslate_slab        23
+  minecraft:glass_pane                    18
+  minecraft:calcite                       17
+  minecraft:mossy_stone_bricks            17
+  minecraft:moss_block                    11
+  minecraft:barrel                         9
+  minecraft:cracked_stone_bricks           8
+  minecraft:packed_mud                     6
+  minecraft:dark_oak_planks                5
+  minecraft:fern                           5
+  minecraft:tuff                           5
+  minecraft:wall_torch                     5
+  minecraft:dark_oak_fence                 4
+  minecraft:hay_block                      4
+  minecraft:short_grass                    4
+  minecraft:spruce_door                    4
+  minecraft:dirt_path                      3
+  minecraft:lantern                        3
+  minecraft:podzol                         3
+  minecraft:rooted_dirt                    3
+  minecraft:stone_brick_stairs             3
+  minecraft:red_bed                        2
+  minecraft:brown_carpet                   1
+  minecraft:campfire                       1
+  minecraft:dandelion                      1
+  minecraft:grindstone                     1
+  minecraft:iron_chain                     1
+  minecraft:lectern                        1
+  minecraft:poppy                          1
+  minecraft:stonecutter                    1
+top 10
+  minecraft:dirt                    775
+  minecraft:cobblestone             306
+  minecraft:dark_oak_log            130
+  minecraft:stone_bricks            105
+  minecraft:spruce_planks            89
+  minecraft:mossy_cobblestone        87
+  minecraft:andesite                 82
+  minecraft:stone                    80
+  minecraft:grass_block              68
+  minecraft:spruce_stairs            68
+oriented    10 of 48 materials, 29 states
+  minecraft:dark_oak_log[axis=y]                               92
+  minecraft:dark_oak_log[axis=x]                               24
+  minecraft:dark_oak_log[axis=z]                               14
+  minecraft:spruce_stairs[facing=north,half=bottom]            22
+  minecraft:spruce_stairs[facing=south,half=bottom]            20
+  minecraft:spruce_stairs[facing=east,half=bottom]             18
+  minecraft:spruce_stairs[facing=west,half=bottom]              8
+  minecraft:dark_oak_stairs[facing=north,half=bottom]          19
+  minecraft:dark_oak_stairs[facing=south,half=bottom]          19
+  minecraft:dark_oak_stairs[facing=east,half=bottom]           11
+  minecraft:dark_oak_stairs[facing=west,half=bottom]            6
+  minecraft:dark_oak_stairs[facing=south,half=top]              4
+  minecraft:stripped_dark_oak_log[axis=x]                      28
+  minecraft:stripped_dark_oak_log[axis=z]                      16
+  minecraft:stripped_dark_oak_log[axis=y]                       6
+  minecraft:dark_oak_slab[type=bottom]                         43
+  minecraft:dark_oak_slab[type=top]                             3
+  minecraft:spruce_slab[type=top]                              24
+  minecraft:spruce_slab[type=bottom]                           16
+  minecraft:dark_oak_trapdoor[facing=north,half=bottom]        20
+  minecraft:dark_oak_trapdoor[facing=south,half=bottom]         8
+  minecraft:dark_oak_trapdoor[facing=west,half=bottom]          4
+  minecraft:barrel[facing=north]                                6
+  minecraft:barrel[facing=south]                                3
+  minecraft:wall_torch[facing=north]                            2
+  minecraft:wall_torch[facing=south]                            2
+  minecraft:wall_torch[facing=east]                             1
+  minecraft:spruce_door[facing=north]                           2
+  minecraft:spruce_door[facing=west]                            2

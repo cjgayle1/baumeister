@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "farmhouse",
+    "run": "20261001-193541-farmhouse",
+    "schematic_sha256": "57dd7b8febab59635a6238497546a8155ed27f465095867058689e118626d34d"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "3ef40a1bec33c7fb4eedeb2545cc6408a67259168cdf453e618fb264fd99ac37"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "5c17064ea579f4260763826a2b9a33677f96a58f384aebb5a49638c7b3f9d4ac"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "45aab502537cc063926106177278bad07917c0c1ef26434ca49b47b43da30b90"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "a6674a3891bce0c45b03a21e210a92ebb7940caadb5a3958aa24dafb8440f685"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "18d87e9ff17f4b6920c2d7478cce2cfc1aaad0d250c2c665cbb58de2ec218120"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "bbff9bd2c4428e96f7c43973de70731e90ffa0fb6fe6a5e93577708e6ef8cf57"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "95e3ada93badd252bdb61c4ea991880eaa52c672020c0e7baeaa35e2bdfcbe3b"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "cc4d0c9efb9a93f4a02f3746a3834867b3cdf7445c124a4f0222629bc99f89e8"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "5e8776e03daf92bb14038205eff198975b34fa2c26712cf65a3f86b9239847b1"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "b95c200eb0b26629b0f71a31527250adfdc8479e2e38fb648a01e03c6a86de5a"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "78e39adc8e7cfb518ae8ef0d4b23ffba1e3f32b4713fb626abb532458ccb01dc"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "92d996b6ce1c17ad80aa52786cf063e12d221c619f5b5bc3e61ec0afec3dbd7d"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "775cf8dcb3263c304c29e74c77560f0d64be0e962c3ff4f47511e4c9262dc1a4"
+    },
+    {
+      "file": "renders/sec_x13_e.png",
+      "sha256": "c52db5831fd52a20525d9b865e8fad4735069c18f0861137d8fe6f6e197b5e5c"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "bec0a6b6d44d5cf2d47dc3b53400a753f9d483500788035474a9d21ad8f381a5"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_135 show a two-storey house with a jettied upper floor, a taller cross-gabled barn at the east end and an external chimney stack breaking the roofline, though the slab collar on the chimney and the stub beam off the barn gable in iso_000 look stuck on."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "The front in iso_000 has proud dark oak posts and a jettied upper storey over a cobbled deepslate plinth, with trapdoor shutters and andesite-slab sills, so every face has relief."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Dark oak frame, spruce roof and calcite infill read apart, but the stats list cobblestone, stone bricks, andesite, stone, cobbled deepslate, tuff and mossy variants in mixed shares that make the stonework muddy, and the moss blocks sit as patches on the roof in iso_000."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "Both gables are the right family and have dark oak eaves and ridge lines, but in top the house eave line steps irregularly near the chimney and the south side, and the small gablet on the barn roof is left raw."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "In iso_000 the house windows have shutters, line up between storeys and sit on either side of a central door with a path, and the barn has a framed double-height doorway, but the barn opening has no door in it."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The level 1 and 2 plans give each room a readable use (smoker and crafting table, beds and bookshelves, hay, cauldron and fence stalls in the barn), but the house rooms are only a few cells across, the stats count just 2 rooms, and the barn loft has 37 open cells."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_000 reads at a glance as a timber-framed farmhouse with a taller barn joined to it, and the barn has hay blocks and a big cart door, at a scale that suits a farmstead."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "It is a competent farmstead, but the oversized chimney collar, the roof moss stuck on as blobs and the stray beam stubs on the barn in iso_180 are among the first things the eye finds, so no one detail draws it."
+    }
+  },
+  "cost_usd": 0.197094,
+  "started_at": "2026-10-03T14:28:52-05:00",
+  "finished_at": "2026-10-03T14:29:20-05:00"
+}

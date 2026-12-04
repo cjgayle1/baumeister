@@ -1,0 +1,164 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p4-skill",
+  "index": 7,
+  "id": "tavern",
+  "prompt": "a tavern with a ground-floor common room and rooms above",
+  "session_prompt": "a tavern with a ground-floor common room and rooms above",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T20:08:40-05:00",
+  "finished_at": "2026-10-01T20:31:49-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p4-skill/tavern",
+  "arm": {
+    "name": "p4-skill",
+    "sha256": "0ef3490e2fbbe4e84f8dcc27baeb379bc051db29dce1afee105ca3cbb69b4733",
+    "protocol": "skill",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "a tavern with a ground-floor common room and rooms above",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 8.0515352,
+    "wall_clock_seconds": 1388.216,
+    "build_count": 8
+  },
+  "delivered": {
+    "run": "20261001-201753-tavern",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.0
+  },
+  "notes": [
+    "blueprints/tavern.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-201144-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 18,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-201704-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-201739-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 8,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-201753-tavern",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-202110-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-202132-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-202455-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-202801-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "kind": "pairwise",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "sets": {
+    "first": "2026-10-01-p4-skill",
+    "second": "2026-10-01-p3-protocol"
+  },
+  "index": 8,
+  "id": "well-house",
+  "prompt": "a well house and a small storage shed",
+  "status": "judged",
+  "error": null,
+  "winner": "tie",
+  "builds": {
+    "first": {
+      "set": "2026-10-01-p4-skill",
+      "result_dir": "well-house",
+      "run": "20261001-204622-well-house",
+      "schematic_sha256": "bc946e02e2fcf0ef18b438a28a75268f863332ac4e0c11fbd41d236b3627d6e2"
+    },
+    "second": {
+      "set": "2026-10-01-p3-protocol",
+      "result_dir": "well-house",
+      "run": "20261001-173538-well-house",
+      "schematic_sha256": "c015b8e8aba6fc23e784f85448bf8aa374d2718c232eaaeb357b3e9d1f6ae34b"
+    }
+  },
+  "orders": [
+    {
+      "order": 1,
+      "a": "first",
+      "b": "second",
+      "status": "judged",
+      "preferred": "B",
+      "build": "second",
+      "reason": "B's well house is an open timber-posted pavilion over a stone well shaft holding real water, under a deepslate gable that reads apart from the spruce shed, so the prompt reads at a glance; A's well house is a closed stone cottage with a cauldron inside and striped plank roofs with stone showing through the slopes.",
+      "error": null
+    },
+    {
+      "order": 2,
+      "a": "second",
+      "b": "first",
+      "status": "judged",
+      "preferred": "B",
+      "build": "first",
+      "reason": "B's walls have more depth on every face: proud stone-brick quoins, timber-framed gables with mossy cobble infill, and framed doors with a step. Its well house puts a mossy cobblestone wall ring around the water cauldron, and lint is clean. A is a thin open frame with one punched window pair, and lint flags a flat 9-long west roof face.",
+      "error": null
+    }
+  ],
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-pairwise.md",
+      "sha256": "868298880a48da016590b17b3499e0eeb5044b308b86e4ed0ef71ddf9afde0b1"
+    },
+    "schema_sha256": "32eab7c52ca5955769ce1b9ccf13cb0c34ba27f2032880ceb26f40dbdbaa558b",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "d6afd088c7ee788c9bdf7f2c12a65ef2f91c37de53a0e35a2ef69814c1a460a0"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "first/stats.txt",
+      "sha256": "c6b823e36ad39b1ed43bc9f16b5df6e812450ee554ae8517d7fb694a84996415"
+    },
+    {
+      "file": "first/plan-level-1.txt",
+      "sha256": "e61d6e8cc162253880071b6277984b7d8b57db2d48e2cf2fe67a4bd92b8c848a"
+    },
+    {
+      "file": "first/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "first/renders/cut_y06.png",
+      "sha256": "ddba8f69b7554d0d80b52e747154ca56fde6c3108693f3d321959abf88f82efc"
+    },
+    {
+      "file": "first/renders/iso_000.png",
+      "sha256": "d9596fdf54c4cefaeb854e7228d3aea9a50b605a28d8b5306fb96bfffd680d5d"
+    },
+    {
+      "file": "first/renders/iso_045.png",
+      "sha256": "75f9d79d697ffc64489e97232c0a6157cdc15ec9cecf6e85f15ebd7d248bbf3d"
+    },
+    {
+      "file": "first/renders/iso_090.png",
+      "sha256": "f43e0a379edf0401144b00c49626f50f4f7c68cd5e4e3d32fb86128c0877133e"
+    },
+    {
+      "file": "first/renders/iso_135.png",
+      "sha256": "47640bd406500a573f641fca95ad8d76012a592cdd5509a4d06232ae63f91512"
+    },
+    {
+      "file": "first/renders/iso_180.png",
+      "sha256": "20687fc99085eeeaba99434891ae0240f79a571a0c38e12b2f71a5479fc105d2"
+    },
+    {
+      "file": "first/renders/iso_225.png",
+      "sha256": "7305f06a354a82a554e5a62f4e1560687680210c9ff483bed485e23ab6cf0b16"
+    },
+    {
+      "file": "first/renders/iso_270.png",
+      "sha256": "f0f5ead60f03c2466b20a5fcee117dd90e4f93c5f64adc055c7b36a9cfa8e0bb"
+    },
+    {
+      "file": "first/renders/iso_315.png",
+      "sha256": "8d0a4a30dffee20590d555f72a81a12b406e6070df3d9506b32608a0955150d7"
+    },
+    {
+      "file": "first/renders/sec_x11_e.png",
+      "sha256": "6a5fc982ed02cc8d2a65eb415d9643d7ddd8a56c85e05c58b4435a06e62f3f0d"
+    },
+    {
+      "file": "first/renders/top.png",
+      "sha256": "5ba3b4f4eba57706d500498b3f8866d588c557f2b0e49ef9363f383b9336366e"
+    },
+    {
+      "file": "second/stats.txt",
+      "sha256": "e7b5ced02860f7efd33ef0734df664addc483ded9ebfd04c7764f60dfbf263ff"
+    },
+    {
+      "file": "second/plan-level-1.txt",
+      "sha256": "924a99e0dc7405414c7c6f87f4a4a80866e49409138da1ab14946330643b90a3"
+    },
+    {
+      "file": "second/lint.txt",
+      "sha256": "e19d6e6d2cf53a8a8dfbf0767edc67597edefbabe2b0f62bf4ce96ed33a82558"
+    },
+    {
+      "file": "second/renders/cut_y09.png",
+      "sha256": "f39d97d3e04ab83da3f91fca6dab50a508634f972352b729af13de82daf1030c"
+    },
+    {
+      "file": "second/renders/iso_045.png",
+      "sha256": "4f0256e67886d7d3aa5f7e1b26cbed4eb8f844778274c918a23d7af88762a1ea"
+    },
+    {
+      "file": "second/renders/iso_135.png",
+      "sha256": "15e7aa766c1301f1441b54a6d8aed1ad1c9e76ff05066b4e32d4f4179be12a3a"
+    },
+    {
+      "file": "second/renders/iso_225.png",
+      "sha256": "afb7d7be07683996e011e0846354f6ee9272852281f158005df06b1f6bf0cf3f"
+    },
+    {
+      "file": "second/renders/iso_315.png",
+      "sha256": "3ec5809d98a99a3f06a1a0cb58ea0163365db1dc3ebdee025e50b9ce1106e7c4"
+    },
+    {
+      "file": "second/renders/sec_x11_e.png",
+      "sha256": "d1d4357b5cb3c608bfa43f0f2fb3ab739d519dc17639d1992753ea5a265a531d"
+    },
+    {
+      "file": "second/renders/top.png",
+      "sha256": "5993beb207c0de6c64226f5a9e760dfddb94b15962ad949c520dc383ba7d1f92"
+    }
+  ],
+  "cost_usd": 0.40774940000000004,
+  "started_at": "2026-10-03T14:29:28-05:00",
+  "finished_at": "2026-10-03T14:29:50-05:00"
+}

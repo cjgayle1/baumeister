@@ -1,0 +1,10 @@
+name: p4-skill
+description: >-
+  The baumeister skill installed by `baumeister init --claude`, the critic with it, as the P4
+  baseline ran. The session is given the benchmark prompt verbatim.
+ref: HEAD
+protocol: skill
+harness: claude-code
+model: opus
+session_prompt: "{prompt}"
+files: {}

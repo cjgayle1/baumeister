@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "clean": 8,
+  "findings": 2,
+  "checks": {
+    "floating_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "floor_gaps": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "unsupported_doors": {
+      "count": 0,
+      "unit": "doors",
+      "first": []
+    },
+    "unreachable_levels": {
+      "count": 0,
+      "unit": "storeys",
+      "first": []
+    },
+    "unlit_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "sealed_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "off_palette_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "roof_coverage": {
+      "count": 0,
+      "unit": "columns",
+      "first": []
+    },
+    "flat_walls": {
+      "count": 2,
+      "unit": "faces",
+      "first": [
+        {
+          "x": 2,
+          "y": 13,
+          "z": 1,
+          "blueprint": {
+            "x": -1,
+            "y": 12,
+            "z": -2
+          },
+          "detail": "north roof face, 17 long at depth 1"
+        },
+        {
+          "x": 2,
+          "y": 13,
+          "z": 13,
+          "blueprint": {
+            "x": -1,
+            "y": 12,
+            "z": 10
+          },
+          "detail": "south roof face, 17 long at depth 1"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "cells": 2201,
+    "raw": 0,
+    "stray": 0,
+    "share": 0.0,
+    "ceiling": 0.05,
+    "over": false,
+    "by_block": [],
+    "first": []
+  },
+  "carve": {
+    "cells": 2201,
+    "carved": 0,
+    "cut": 49,
+    "share": 0.0,
+    "by_verb": [],
+    "first": []
+  }
+}

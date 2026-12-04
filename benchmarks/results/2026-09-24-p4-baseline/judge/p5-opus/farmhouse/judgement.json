@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "farmhouse",
+    "run": "20260924-155423-farmhouse",
+    "schematic_sha256": "15ea6f93a10cb70b4340f0bdb5e10cf6aa870cdfa270568d5a0c4ae06a046ee5"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "3ef40a1bec33c7fb4eedeb2545cc6408a67259168cdf453e618fb264fd99ac37"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "d6bfe071832d4dfe49b6a777cf9ca5865ef49a834abf9b78aba1706c1c46fb13"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "2660228d7c0d6b76a4dd6532554982ff5427ae81d412aaea04f13adeef3956a1"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "6b080540022c5bf0b864480177ff6ded21ad75282eed48805589062ec3d3bebf"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "c9975cccb8a0ebdcbafbf6e2403d88e035335514a8efa1d6c71359d781d39dfc"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "5bbc978673193d537cfa5ad46d87152e3a7a92f62922da4134fccd78999c923f"
+    },
+    {
+      "file": "renders/cut_y14.png",
+      "sha256": "5c608ed55e03e89afdfbb5a472f66f182c0d1de2c0ccbcdb42ee66558ef3c158"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "4e89da340b06edcdaa050489aaa9beb9449a0f480585cdeb7e9724c079217416"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "6a54d3b8158eb9e13f9d39becda0a3a1b9f4a7bc5e65c3bae73e9c7d399156b4"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "f937e20fa2d92ee32a0277c40de95f3426167d0894a81119692e78e921009881"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "10360dd4113c532e81fdc2b66da55e0f51c9ec07656a034c12b922300e615a97"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "0b1ecb1ef89f8cb079b3b42758a1c3fec57de8b13aae59e0a6ca058aaaca99a8"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "f7d63d6b366841aaf48b9625cbaabd22446ef957df0b2ba557278891f0a2a3e6"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "46449aba16a494c50719a49c86f3536e805247ea4571ad96abe4d857d0d5c396"
+    },
+    {
+      "file": "renders/sec_x14_e.png",
+      "sha256": "df76e0d31c095b6167cc612008441453ff71e96a9c56b3d4d1d37845c4810a7a"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "da0f27f53473a73d95e0f50586e0526b564017be42184d240ecbf023892e3a0b"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and top show a long gabled house with a taller cross-gabled barn at its east end and a stone chimney stack projecting from the west gable, each part with a clear reason to be there."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "iso_180 shows dark oak posts and a beam band standing proud over a deepslate plinth, but the infill is a busy mix of cobblestone, stone bricks, andesite, stone and tuff, and lint reports 18 flat faces."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The histogram's dark oak frame, stone infill and spruce roof suit a farmhouse, but iso_000 shows a muddy multi-stone infill and moss blocks dropped onto the roof in random patches rather than where damp would gather."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "iso_045 shows pitched gables of the right family with a dark oak eave edge, but the slopes are a noisy checker of spruce and dark oak stairs and the cross-gable junction in cut_y14 is patched with moss blocks rather than resolved cleanly."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_180 shows the house windows repeating at even spacing, lined up across both storeys with trapdoor shutters either side, and a door with a path, while the barn front in iso_000 has a wide framed opening."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The level 1 plan has a campfire, crafting tables and barrels, but its house half is mostly air between rows 5 and 11, and level 2 holds only two beds and hay, so the rooms are lit but thinly furnished."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_000 reads at a glance as a timber-framed farmhouse joined to a taller barn with a wide doorway, and the level 2 plan shows a hay loft (hay_block cells k) in the barn."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Across iso_045 and iso_135 the overall composition is competent, but the checkered roof, scattered moss patches and noisy stone infill are visible faults, and nothing stands out enough to draw the eye."
+    }
+  },
+  "cost_usd": 0.185875,
+  "started_at": "2026-10-03T14:29:07-05:00",
+  "finished_at": "2026-10-03T14:29:27-05:00"
+}

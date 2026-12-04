@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-fable",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "stone-cottage",
+    "run": "20260924-131958-stone-cottage",
+    "schematic_sha256": "c3d7ec47bd714d17b1830941001ac214d9933077667d2b27022783abc066c8ce"
+  },
+  "judge": {
+    "model": "claude-fable-5-1",
+    "models_used": [
+      "claude-fable-5-1",
+      "claude-haiku-4-5-20251001"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "cf07e869377d1fac284ead29513ec9a3cf49b67d9717f442548381ef30272dee"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "c1f55978862778a19ef93b99f69ea4531fca0ce942991456f7ca51fcc148f679"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "8fcb8146ada45b32acfb11a919d12aee41ca63f1d31b84ba863a6fa430f29f4a"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "e79ad6579fd1f57200918a25ea11f5f02a1cd65f27b21e1eeb1d37649436a994"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "3a3e2d8104a8731d1cfc74a2670d9be164ad38ccb869682f5158870bd7f89082"
+    },
+    {
+      "file": "renders/cut_y10.png",
+      "sha256": "047516c906419d0e82b4f8ec0e227b8e432c3961e9e183521f705d7028376cf6"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "2eae73ff48a3beade147d75477acb30e2c47d4777ec5fd6178297553bf0d5ccb"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "f658580cc3413ac6e8419c5c2f6dd65a4a4435b32e5b36b461b4bac2e747a0da"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "9bbb263174a980500dd5f61293aea92dc1466dc222be528eb6e74823ca735534"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "b8647ed3128ab4486e6b3c7c786c725ec6a7dc35c7a7395608897b4cac3d5753"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "d65de0489707b64baadb45687baf23b2c94c7b18fcff8b23f7ea70875468aba5"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "26783c45153a27a56fedadb2167596f07ce6cd1ceea6e73a841bb4c4548a7c4f"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "c67b17357f00af18211940756c9d0e66000ed3b1e48ef2ed34085c2cbd5d529a"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "977021765dc4fa65f4cceb6d26f3d5f9d5f1dc619850119cfe6ff5e084ed3179"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "81dda4ceafa0af8db2d1ec0568a2920d988da7c28ebaf8c8a10dec0c07c66c07"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_315 show a gabled porch, a west woodshed lean-to and an east buttress projecting from the main body, with the tall chimney in iso_135 breaking the roofline, though the lesser volumes are not ranked enough to make a full composition."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_000 and iso_180 show a dark deepslate plinth, dark oak corner posts, andesite slab sills, proud lintels and trapdoor shutters on each face, but the layering stops short of three depths on every face."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The stats histogram puts stone_bricks 79, andesite 64 and stone 62 against cobblestone 130, so the wall has no clear main block with relatives at clearly smaller shares, even though stone wall, spruce roof and dark oak trim read apart."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "top and iso_045 show a pitched gable with a cross gable over the porch, a dark oak ridge line, dark oak verges and an eave overhang, with the chimney sitting cleanly in the north slope, but the slope itself is uniform."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_000 shows two windows set symmetrically either side of a porched door with a stone step, each with slab sill, dark oak lintel and trapdoor shutters, and iso_090 lines a gable window over the ground-floor one."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "Plan level 1 has a campfire hearth at row 02-03 under the chimney, a fence table with stair seats at rows 07-08, and a crafting table and barrel, and level 2 has a bed, barrels and a fenced stairwell, though much of each floor is bare."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_045 and top show a cottage-scale stone house (19x15x15 in stats) with moss in several patches along both eaves and the porch gable, though spruce (88 stairs) still outweighs moss (46) on the roof."
+    },
+    "claim": {
+      "score": 4,
+      "reason": "Across iso_045 to iso_315 the same plinth, shutters and mossy eaves appear on every face, with the porch and chimney as focal points, and the flaws (the busy wall mix, blocky moss patches) take looking for."
+    }
+  },
+  "cost_usd": 0.551802,
+  "started_at": "2026-10-03T14:31:33-05:00",
+  "finished_at": "2026-10-03T14:31:57-05:00"
+}

@@ -1,0 +1,92 @@
+[project]
+name = "baumeister"
+dynamic = ["version"]
+description = "Minecraft Java Edition structures from text prompts, exported as .schem files"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "src/baumeister/studio/web/licenses.md"]
+requires-python = ">=3.12"
+authors = [{ name = "Christopher Gayle" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Games/Entertainment",
+]
+dependencies = [
+  "nbtlib>=2",
+  "typer>=0.15",
+]
+
+[project.scripts]
+baumeister = "baumeister.cli:app"
+
+[dependency-groups]
+dev = [
+  "pytest>=8",
+  "playwright==1.63.0",
+  "pyright>=1.1",
+  "ruff>=0.9",
+  "pyyaml>=6.0.3",
+  "types-pyyaml>=6.0.12.20260906",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/baumeister/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["src/baumeister", "skills/baumeister", "agents"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src/baumeister" = "baumeister"
+"skills/baumeister" = "baumeister/data/bundle/skills/baumeister"
+"agents" = "baumeister/data/bundle/agents"
+
+[tool.ruff]
+target-version = "py312"
+# benchmarks/results and the two cottage_p4 fixtures are verbatim agent output, kept as written
+# because the P4 validation records and rubric scores refer to them.
+extend-exclude = [
+  "docs",
+  "skills",
+  "benchmarks/results",
+  "fixtures/cottage_p4.py",
+  "fixtures/cottage_p4_opencode.py",
+]
+line-length = 100
+src = [".", "src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+include = ["src", "tests", "scripts", "fixtures", "benchmarks"]
+exclude = [
+  "**/node_modules",
+  "**/__pycache__",
+  "**/.*",
+  "benchmarks/results",
+  "fixtures/cottage_p4.py",
+  "fixtures/cottage_p4_opencode.py",
+]
+typeCheckingMode = "strict"
+venvPath = "."
+venv = ".venv"
+reportMissingTypeStubs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "paste: brings up the headless server fixture (ADR-022); minutes, run on demand",
+  "assets: needs the downloaded asset cache in ~/.cache/baumeister (ADR-013)",
+  "studio: drives the built Studio page in headless Chromium (Studio D12)",
+  "render: needs Node, renderer/node_modules and the asset cache; runs the deepslate renderer (P2 D13)",
+]

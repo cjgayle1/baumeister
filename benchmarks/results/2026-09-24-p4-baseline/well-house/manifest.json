@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 8,
+  "id": "well-house",
+  "prompt": "a well house and a small storage shed",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T17:00:49-05:00",
+  "finished_at": "2026-09-24T17:23:00-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/well-house",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a well house and a small storage shed",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 3,
+    "cost_usd": 5.604680800000001,
+    "duration_ms": 35883
+  },
+  "delivered": {
+    "run": "20260924-171656-well-house",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0008710801393728223
+  },
+  "notes": [
+    "blueprints/well-house.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-170402-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 3,
+      "lint_clean": 8,
+      "raw_share": 0.002523128679562658
+    },
+    {
+      "run": "20260924-170832-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 9,
+      "lint_clean": 8,
+      "raw_share": 0.0014035087719298245
+    },
+    {
+      "run": "20260924-170926-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 6,
+      "lint_clean": 5,
+      "raw_share": 0.0013831258644536654
+    },
+    {
+      "run": "20260924-170945-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 8,
+      "lint_clean": 5,
+      "raw_share": 0.0013504388926401081
+    },
+    {
+      "run": "20260924-170959-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0013413816230717639
+    },
+    {
+      "run": "20260924-171328-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.001759014951627089
+    },
+    {
+      "run": "20260924-171656-well-house",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0008710801393728223
+    },
+    {
+      "run": "20260924-172005-well-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 1,
+      "lint_clean": 8,
+      "raw_share": 0.0008658008658008658
+    }
+  ]
+}

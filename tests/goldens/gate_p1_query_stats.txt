@@ -1,0 +1,21 @@
+dimensions  width 13, height 2, length 18
+origin      build = blueprint + (0, 0, 0)
+blocks      46
+levels      none detected, threshold 4
+  signal    0 0
+materials   8
+  minecraft:oak_stairs              20
+  minecraft:oak_fence               10
+  minecraft:cobblestone_wall         5
+  minecraft:oak_door                 4
+  minecraft:stone                    3
+  minecraft:glass_pane               2
+  minecraft:iron_bars                1
+  minecraft:oak_fence_gate           1
+oriented    1 of 8 materials, 6 states
+  minecraft:oak_stairs[facing=north,half=bottom]         6
+  minecraft:oak_stairs[facing=north,half=top]            6
+  minecraft:oak_stairs[facing=east,half=bottom]          2
+  minecraft:oak_stairs[facing=east,half=top]             2
+  minecraft:oak_stairs[facing=west,half=bottom]          2
+  minecraft:oak_stairs[facing=west,half=top]             2

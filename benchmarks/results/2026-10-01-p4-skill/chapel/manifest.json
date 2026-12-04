@@ -1,0 +1,164 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p4-skill",
+  "index": 3,
+  "id": "chapel",
+  "prompt": "a small chapel with a bell tower",
+  "session_prompt": "a small chapel with a bell tower",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T17:54:40-05:00",
+  "finished_at": "2026-10-01T18:32:34-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p4-skill/chapel",
+  "arm": {
+    "name": "p4-skill",
+    "sha256": "0ef3490e2fbbe4e84f8dcc27baeb379bc051db29dce1afee105ca3cbb69b4733",
+    "protocol": "skill",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "a small chapel with a bell tower",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 10.577774200000004,
+    "wall_clock_seconds": 2271.919,
+    "build_count": 8
+  },
+  "delivered": {
+    "run": "20261001-182904-chapel",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 26,
+    "lint_clean": 7,
+    "raw_share": 0.0,
+    "carve_share": 0.02437923250564334
+  },
+  "notes": [
+    "blueprints/chapel.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-175848-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 75,
+      "lint_clean": 4,
+      "raw_share": 0.0,
+      "carve_share": 0.023373983739837397
+    },
+    {
+      "run": "20261001-180512-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 23,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.022212729602733874
+    },
+    {
+      "run": "20261001-180947-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 27,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.023968042609853527
+    },
+    {
+      "run": "20261001-181355-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 28,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.024623803009575923
+    },
+    {
+      "run": "20261001-181731-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 26,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.02349869451697128
+    },
+    {
+      "run": "20261001-182204-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 26,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.02349869451697128
+    },
+    {
+      "run": "20261001-182536-chapel",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 26,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.024434389140271493
+    },
+    {
+      "run": "20261001-182904-chapel",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 26,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.02437923250564334
+    }
+  ]
+}

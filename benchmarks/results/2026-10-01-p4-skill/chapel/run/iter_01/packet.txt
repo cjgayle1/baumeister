@@ -1,0 +1,205 @@
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/chapel/work/runs/20261001-182904-chapel
+dimensions  width 17, height 34, length 23
+origin      build = blueprint + (6, 1, 7)
+blocks      2215
+levels      2 storeys from 2 rooms
+  level 1   floor y 1, plan y 2, cut y 13, 76 standing, 0 open
+    room 1  76 cells, ceiling y 13, 11 high, 1 door, 8 lights
+  level 2   floor y 11, plan y 12, cut y 21, 7 standing, 81 open
+    room 2   7 cells, ceiling y 21, 9 high, 0 doors, 1 light
+materials   36
+  minecraft:dirt                         302
+  minecraft:cobblestone                  290
+  minecraft:spruce_planks                214
+  minecraft:stone_bricks                 207
+  minecraft:spruce_stairs                164
+  minecraft:dark_oak_log                 157
+  minecraft:grass_block                  120
+  minecraft:dark_oak_stairs               92
+  minecraft:stone                         86
+  minecraft:andesite                      77
+  minecraft:dark_oak_slab                 75
+  minecraft:mossy_cobblestone             64
+  minecraft:cobbled_deepslate_slab        63
+  minecraft:cobbled_deepslate             61
+  minecraft:andesite_slab                 45
+  minecraft:cracked_stone_bricks          39
+  minecraft:glass_pane                    34
+  minecraft:tuff                          33
+  minecraft:ladder                        20
+  minecraft:mossy_stone_bricks            19
+  minecraft:moss_block                    12
+  minecraft:podzol                         7
+  minecraft:dark_oak_fence                 5
+  minecraft:wall_torch                     5
+  minecraft:stone_brick_stairs             4
+  minecraft:dark_oak_planks                3
+  minecraft:lantern                        3
+  minecraft:stripped_dark_oak_log          3
+  minecraft:candle                         2
+  minecraft:rooted_dirt                    2
+  minecraft:spruce_door                    2
+  minecraft:bell                           1
+  minecraft:coarse_dirt                    1
+  minecraft:dirt_path                      1
+  minecraft:gravel                         1
+  minecraft:lectern                        1
+top 10
+  minecraft:dirt                  302
+  minecraft:cobblestone           290
+  minecraft:spruce_planks         214
+  minecraft:stone_bricks          207
+  minecraft:spruce_stairs         164
+  minecraft:dark_oak_log          157
+  minecraft:grass_block           120
+  minecraft:dark_oak_stairs        92
+  minecraft:stone                  86
+  minecraft:andesite               77
+oriented    5 of 36 materials, 15 states
+  minecraft:spruce_stairs[facing=west,half=bottom]           59
+  minecraft:spruce_stairs[facing=east,half=bottom]           46
+  minecraft:spruce_stairs[facing=south,half=bottom]          35
+  minecraft:spruce_stairs[facing=north,half=bottom]          24
+  minecraft:dark_oak_log[axis=y]                            104
+  minecraft:dark_oak_log[axis=z]                             30
+  minecraft:dark_oak_log[axis=x]                             23
+  minecraft:dark_oak_stairs[facing=east,half=bottom]         47
+  minecraft:dark_oak_stairs[facing=west,half=bottom]         44
+  minecraft:dark_oak_stairs[facing=north,half=bottom]         1
+  minecraft:dark_oak_slab[type=bottom]                       38
+  minecraft:dark_oak_slab[type=top]                          37
+  minecraft:wall_torch[facing=north]                          2
+  minecraft:wall_torch[facing=south]                          2
+  minecraft:wall_torch[facing=east]                           1
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/chapel/work/runs/20261001-182904-chapel
+level 1 of 2, plan_y02
+floor course plan_y01
+plan_y02  17 x 23  x east, z south
+
+    00000000001111111
+    01234567890123456
+00  .................
+01  .......ippbipi...
+02  .......bpiicci...
+03  .......bpoooci...
+04  .......bb...bp...
+05  .......bb...ci...
+06  .....bibb...pipb.
+07  .....inpi...bbjb.
+08  .....bc.....h.cb.
+09  .....ia.......bb.
+10  .ppbbbblll.ll.ib.
+11  .ijjdpi.......pin
+12  .bpf..elll.ll.pp.
+13  .bc...........ib.
+14  .bc..gelll.ll.ip.
+15  .pnncin.......inn
+16  .ibpbbblll.ll.db.
+17  .....pm.......cb.
+18  .....bi.......ib.
+19  .....ijpbekeijnp.
+20  .....pbbp...inbi.
+21  ........e...e....
+22  .................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                        1
+  b  minecraft:cobbled_deepslate                              40
+  c  minecraft:cobblestone                                    10
+  d  minecraft:cracked_stone_bricks                            2
+  e  minecraft:dark_oak_log[axis=y]                            6
+  f  minecraft:ladder[facing=east]                             1
+  g  minecraft:lantern                                         1
+  h  minecraft:lectern[facing=south]                           1
+  i  minecraft:mossy_cobblestone                              28
+  j  minecraft:mossy_stone_bricks                              5
+  k  minecraft:spruce_door[facing=south]                       1
+  l  minecraft:spruce_stairs[facing=south,half=bottom]        20
+  m  minecraft:stone                                           1
+  n  minecraft:stone_bricks                                    9
+  o  minecraft:stripped_dark_oak_log[axis=y]                   3
+  p  minecraft:tuff                                           24
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/chapel/work/runs/20261001-182904-chapel
+level 2 of 2, plan_y12
+floor course plan_y11
+plan_y12  17 x 23  x east, z south
+
+    00000000001111111
+    01234567890123456
+00  .................
+01  .........c.d.....
+02  .........gbh.....
+03  .........g*h.....
+04  .........g*h.....
+05  .........g*h.....
+06  ......c..cbd..d..
+07  ......cbbjjbbbd..
+08  ......c*******d..
+09  ......c*******d..
+10  ......c*******d..
+11  ..jjbjj*******d..
+12  ..be*.j*******d..
+13  ..b...b*******d..
+14  ..a..fb*******d..
+15  ..jjajj*******d..
+16  ......c*******d..
+17  ......c*******d..
+18  ......c*******d..
+19  ......caibbbbbd..
+20  ......c.......d..
+21  .................
+22  .................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 11: 81 cells open
+  a  minecraft:andesite                                         3
+  b  minecraft:cobblestone                                     17
+  c  minecraft:dark_oak_stairs[facing=east,half=bottom]        12
+  d  minecraft:dark_oak_stairs[facing=west,half=bottom]        17
+  e  minecraft:ladder[facing=east]                              1
+  f  minecraft:lantern                                          1
+  g  minecraft:spruce_stairs[facing=east,half=bottom]           4
+  h  minecraft:spruce_stairs[facing=west,half=bottom]           4
+  i  minecraft:stone                                            1
+  j  minecraft:stone_bricks                                    11
+/var/tmp/baumeister-sealed/2026-10-01-p4-skill/chapel/work/runs/20261001-182904-chapel
+lint: 2 of 9 checks with findings, 7 clean
+  floating_blocks     clean
+  floor_gaps          clean
+  unsupported_doors   clean
+  unreachable_levels  clean
+  unlit_rooms         clean
+  sealed_rooms        clean
+  off_palette_blocks  20 cells    blueprint (-3, 1, 5)  build (3, 2, 12)  minecraft:ladder
+                                  blueprint (-3, 2, 5)  build (3, 3, 12)  minecraft:ladder
+                                  blueprint (-3, 3, 5)  build (3, 4, 12)  minecraft:ladder
+                                  blueprint (-3, 4, 5)  build (3, 5, 12)  minecraft:ladder
+                                  blueprint (-3, 5, 5)  build (3, 6, 12)  minecraft:ladder
+                                  blueprint (-3, 6, 5)  build (3, 7, 12)  minecraft:ladder
+                                  blueprint (-3, 7, 5)  build (3, 8, 12)  minecraft:ladder
+                                  blueprint (-3, 8, 5)  build (3, 9, 12)  minecraft:ladder
+                                  blueprint (-3, 9, 5)  build (3, 10, 12)  minecraft:ladder
+                                  blueprint (-3, 10, 5)  build (3, 11, 12)  minecraft:ladder
+  roof_coverage       clean
+  flat_walls          6 faces     blueprint (9, 7, -1)  build (15, 8, 6)  east roof face, 15 long at depth 1
+                                  blueprint (8, 10, -1)  build (14, 11, 6)  east wall face, 15 long at depth 2
+                                  blueprint (7, 12, -1)  build (13, 13, 6)  east fill face, 15 long at depth 3
+                                  blueprint (6, 14, -1)  build (12, 15, 6)  east fill face, 15 long at depth 4
+                                  blueprint (5, 16, -1)  build (11, 17, 6)  east fill face, 15 long at depth 5
+                                  blueprint (4, 18, -1)  build (10, 19, 6)  east roof face, 15 long at depth 6
+carve: 54 of 2215 cells (2.4%) emptied after they were filled; 14 more cut by the cutters
+  box 54
+  blueprint (3, 1, -1)  build (9, 2, 6)  box
+  blueprint (4, 1, -1)  build (10, 2, 6)  box
+  blueprint (5, 1, -1)  build (11, 2, 6)  box
+  blueprint (1, 1, 3)  build (7, 2, 10)  box
+  blueprint (1, 1, 4)  build (7, 2, 11)  box
+  blueprint (-1, 1, 5)  build (5, 2, 12)  box
+  blueprint (1, 1, 5)  build (7, 2, 12)  box
+  blueprint (-1, 1, 6)  build (5, 2, 13)  box
+  blueprint (1, 1, 6)  build (7, 2, 13)  box
+  blueprint (-1, 1, 7)  build (5, 2, 14)  box
+raw: 0 of 2215 cells (0.0%), under the 5% ceiling

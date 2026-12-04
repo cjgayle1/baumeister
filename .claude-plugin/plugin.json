@@ -1,0 +1,7 @@
+{
+  "name": "baumeister",
+  "version": "0.1.0",
+  "description": "Generate a Minecraft Java Edition structure from a text prompt and export it as a WorldEdit .schem file, by writing a Python blueprint and iterating on the renders.",
+  "author": { "name": "Christopher Gayle" },
+  "license": "MIT"
+}

@@ -1,0 +1,115 @@
+~/sealed/2026-09-24-p4-baseline/timber-house/work/runs/20260924-140516-timber-house
+level 1 of 3, plan_y02
+floor course plan_y01
+plan_y02  25 x 13  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  ............j............
+01  ....jdsjjdjdddjddjddd....
+02  ....drkeaeejeeejjjrkj....
+03  ..hddj......n......ej....
+04  ..jmmqb............eara..
+05  ..jmmef............adjj..
+06  ..dmmji........oo...cds..
+07  ..smmdb........gg..eeej..
+08  ..dmmji........pp..qsjd..
+09  ..hdjs.............as....
+10  ....sjdjaqrhlhajeekrd....
+11  ....sdsdddj...djjjdss....
+12  .........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                        7
+  b  minecraft:barrel[facing=east]                             2
+  c  minecraft:campfire[facing=north]                          1
+  d  minecraft:cobbled_deepslate                              28
+  e  minecraft:cobblestone                                    14
+  f  minecraft:crafting_table                                  1
+  g  minecraft:dark_oak_fence                                  2
+  h  minecraft:dark_oak_log[axis=y]                            4
+  i  minecraft:furnace[facing=east]                            2
+  j  minecraft:mossy_cobblestone                              30
+  k  minecraft:mossy_stone_bricks                              3
+  l  minecraft:spruce_door[facing=south]                       1
+  m  minecraft:spruce_log[axis=z]                             10
+  n  minecraft:spruce_stairs[facing=east,half=bottom]          1
+  o  minecraft:spruce_stairs[facing=north,half=bottom]         2
+  p  minecraft:spruce_stairs[facing=south,half=bottom]         2
+  q  minecraft:stone                                           3
+  r  minecraft:stone_bricks                                    5
+  s  minecraft:tuff                                           11
+~/sealed/2026-09-24-p4-baseline/timber-house/work/runs/20260924-140516-timber-house
+level 2 of 3, plan_y07
+floor course plan_y06
+plan_y07  25 x 13  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  .......aaa..g..aaa.......
+01  .....gddddddgddddddg.....
+02  .....d.......kfff..d.....
+03  ....gd.......k**...dg....
+04  .....d.......gfff..d.....
+05  ....ad.............mem...
+06  ....ad.......g.....e*e...
+07  ....ad.......k.....nee...
+08  .....d.......k.....d.....
+09  ....gdjjc....k..ciidg....
+10  .....db.....lh....bd.....
+11  .....gddddddgddddddg.....
+12  .......aaa..g..aaa.......
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 06: 3 cells open
+  a  minecraft:andesite_slab[type=top]                        15
+  b  minecraft:barrel[facing=north]                            2
+  c  minecraft:brown_carpet                                    2
+  d  minecraft:calcite                                        39
+  e  minecraft:cobblestone                                     5
+  f  minecraft:dark_oak_fence                                  6
+  g  minecraft:dark_oak_log[axis=y]                           14
+  h  minecraft:dark_oak_planks                                 1
+  i  minecraft:red_bed[facing=east]                            2
+  j  minecraft:red_bed[facing=west]                            2
+  k  minecraft:spruce_planks                                   5
+  l  minecraft:spruce_stairs[facing=north,half=bottom]         1
+  m  minecraft:stone                                           2
+  n  minecraft:stone_bricks                                    1
+~/sealed/2026-09-24-p4-baseline/timber-house/work/runs/20260924-140516-timber-house
+level 3 of 3, plan_y12
+floor course plan_y11
+plan_y12  25 x 13  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  ............g............
+01  .....gddddddgddddddg.....
+02  .....d.............d.....
+03  ....gd.............dg....
+04  .....db............d.....
+05  .....d..........ciieae...
+06  .....d.....f.f....be*j...
+07  .....d.....f*f.....eje...
+08  .....db..h.f*f.h...d.....
+09  ....gd......f......dg....
+10  .....d.............d.....
+11  .....gddddddgddddddg.....
+12  ............g............
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 11: 3 cells open
+  a  minecraft:andesite                     1
+  b  minecraft:barrel[facing=north]         3
+  c  minecraft:brown_carpet                 1
+  d  minecraft:calcite                     39
+  e  minecraft:cobblestone                  5
+  f  minecraft:dark_oak_fence               7
+  g  minecraft:dark_oak_log[axis=y]        12
+  h  minecraft:lantern                      2
+  i  minecraft:red_bed[facing=east]         2
+  j  minecraft:stone                        2

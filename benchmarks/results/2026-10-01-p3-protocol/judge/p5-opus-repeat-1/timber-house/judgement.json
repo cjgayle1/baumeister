@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus-repeat-1",
+  "repeat_of": "p5-opus",
+  "set": "2026-10-01-p3-protocol",
+  "index": 2,
+  "id": "timber-house",
+  "prompt": "a two-story timber-framed house with an attic",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "timber-house",
+    "run": "20261001-165540-timber-house",
+    "schematic_sha256": "6680ac63691f50eb44d3ed2aa843c5b9cc704b75cead6540c463bf1d761fda6d"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "099e0a96c3d5b0cd1475f696b8176cd5b3ad12cc75cda5290066140b2f8b25e8"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "ed383127ae1e3584c66ce6fad066e056a09c3656982f40cc1d8a441ba1b27fc3"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "a342e7716657e5da543378f7d99d3a54650d2c3d747363d3a33fb4fabd849201"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "9146b22ff8bd4b6366ca7c52e467e447ead5c542a8a1b5deb0aefbcf6df4927b"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "4de0a32824529ca3916ea61f587dce35f1039c910e15109d64eb1736b72d89a0"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "26894e5cbcb679a418047f066f6d9f5f965010207fc56ea6dba888737dd5211f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "62d85ac00aa447fb8682d477c95f1b63e3928775022875cfaebce992b6e0d1cc"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "072cf9a7ff6183cf473a95039aa284035deb9dc6a8a32b9dee02bbfbff4b66dc"
+    },
+    {
+      "file": "renders/cut_y18.png",
+      "sha256": "25328759177ac0856b16511097764dd468a3c120b9f5162b758dc2ca66201615"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "374d311c4793c3594c7e8640e9e27bca1a5a0b1b60de3ad6fd22e3cca5a62c35"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "fa328ea997fa095467090bd2794e5126533dad5dac65f4c22ab02e971bff1243"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "ea3305c5cd4dad44893d6f889eaa48a83fd951210c5155b51d06a57e57e43476"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "a284e09643de42b8c915150e54629a5df39d32f06971fcff860d932701554b83"
+    },
+    {
+      "file": "renders/sec_x11_e.png",
+      "sha256": "8d3fd7181bb7e61e612ac23aa2419d14c0a539e03a4b657bfb3c92a0c58fc476"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "40691d0102c19fa8d8a96b5304db2b30a68f230d64b42084e89bdf8fd1cf0b95"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_135 show a jettied upper storey, an external stone chimney stack on the east face, and cross-gable dormers that break the roofline, though the dormers' flat plank tops jut out oddly past the eaves in top."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "The corner views show dark oak posts and beams standing proud of the calcite infill, plus trapdoor shutters, slab sills, a cobblestone plinth and the jetty, and lint's flat_walls findings are only the north and south roof faces."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The histogram gives calcite walls (413), a dark_oak_log frame (299), a spruce roof and cobblestone base and stack, which read apart in iso_225, with mossy_cobblestone (34) kept to the foot."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The pitched gable has a dark oak ridge line and an eave overhang, but lint flags the north and south roof faces as 17-long flat runs, and in iso_315 the dormer gables end in flat plank caps that overhang awkwardly without resolving into the main slope."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "The level 2 plan places glass panes in regular pairs between posts on rows 02 and 12, the corner views show each window with trapdoor shutters and a slab sill, and the south door at (10,11) opens onto a dirt path."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "Level 1 has a table with fence and stair chairs, smokers and a campfire hearth under the chimney, level 2 holds two bedrooms with beds and barrels, and the level 3 attic has a bed and chest, though most of its 107 cells are bare."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Stats list three levels: two timber-framed storeys, with dark oak framing over calcite visible on every corner view, and a dormered attic under the gable at level 3, so every noun in the prompt is present."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The frame, jetty and chimney read as one competent hand, but the projecting flat-topped dormer caps seen in iso_045 and top are an obvious fault, and the attic is left mostly empty."
+    }
+  },
+  "cost_usd": 0.056761599999999995,
+  "started_at": "2026-10-03T14:32:00-05:00",
+  "finished_at": "2026-10-03T14:32:25-05:00"
+}

@@ -1,0 +1,178 @@
+# The rustic medieval style. Hand-authored from the community guides and the two P3 cottages
+# (docs/research/2026-09-23-p4-s02-rustic-medieval-palette.md); every name is checked against the
+# pinned drop's registry and the tier file when loaded (src/baumeister/style.py). The owner ruled
+# on it 2026-09-25 (docs/work/p4.md, Ledger). P6 replaces the tables with derived ones and keeps
+# the shape.
+#
+# A part is a building part. Inside a part, primary, secondary, trim and accent are the four
+# roles a MaterialSet has, and each comment says which call reads which role. The "trim" role
+# inside a table and the "trim" part are different words: the part is the timber that finishes a
+# roof's edges; the role is whatever the reading call says it is.
+schema = 1
+name = "rustic-medieval"
+
+# Listed blocks that break the look. Off-tier blocks are lint's job and are not repeated here.
+never = [
+  "quartz_block", "quartz_pillar", "smooth_quartz", "white_concrete",
+  "dark_prismarine", "prismarine_bricks", "sea_lantern", "soul_lantern",
+  "copper_block", "cut_copper", "exposed_cut_copper", "weathered_cut_copper",
+  "oxidized_cut_copper", "copper_lantern", "copper_chain", "copper_torch", "copper_wall_torch",
+  "glass",
+  "birch_planks", "birch_log", "stripped_birch_log", "birch_stairs", "birch_slab",
+  "birch_fence", "birch_door", "birch_trapdoor",
+  "sandstone", "smooth_sandstone", "cut_sandstone", "chiseled_sandstone", "sandstone_stairs",
+  "sandstone_slab", "sandstone_wall", "smooth_sandstone_stairs", "smooth_sandstone_slab",
+  "cut_sandstone_slab",
+  "smooth_stone",
+]
+
+[parts.wall]
+# walls() reads primary: the body, a mottled mix that is never one block.
+primary = { cobblestone = 10, mossy_cobblestone = 3, andesite = 3, stone = 2, stone_bricks = 2 }
+# weather(role=SECONDARY) on the lowest two courses: darker and mossier where damp sits.
+secondary = { mossy_cobblestone = 3, cobbled_deepslate = 2, tuff = 1 }
+# quoins(role=TRIM): dressed stone at the corners.
+trim = { stone_bricks = 4, mossy_stone_bricks = 2 }
+# weather(role=ACCENT) sparsely, in the joints and around openings.
+accent = "cracked_stone_bricks"
+
+[parts.roof]
+# The default roof is timber, which is what the sources give a cottage; the stone roof is the
+# alternate below. gable_roof() reads primary for the skin, secondary for the solid course behind
+# each stair at pitch 2, trim for the ridge line over an odd span. Trim is a slab on purpose: a
+# ridge drawn from a stair set is written with no facing.
+primary = { spruce_stairs = 5, dark_oak_stairs = 2 }
+secondary = { spruce_planks = 3, dark_oak_planks = 1 }
+trim = "dark_oak_slab"
+# weather(role=ACCENT, reshape=true) in clumps along the eaves, where water runs off: never an
+# even sprinkle.
+accent = "moss_block"
+
+[alternates.roof.stone]
+# The gate cottage's roof, mossier: a stone roof over stone walls needs heavy moss to read as a
+# separate plane, and the barge boards and ridge cap from [parts.trim] give it a timber edge.
+primary = { mossy_cobblestone_stairs = 5, cobblestone_stairs = 3, mossy_stone_brick_stairs = 2 }
+secondary = { mossy_cobblestone = 2, cobblestone = 1 }
+trim = "mossy_cobblestone"
+accent = "moss_block"
+
+[parts.trim]
+# The timber that finishes a roof's edges. roof_trim() reads primary for the barge board along
+# each verge, secondary for the fascia slab under the eave, trim for the ridge cap.
+primary = "dark_oak_stairs"
+secondary = "dark_oak_slab"
+trim = "dark_oak_slab"
+# Rails, mullions and window boxes, by hand with place() or beam().
+accent = "dark_oak_fence"
+
+[parts.plinth]
+# The base course, darker than the wall and one cell proud. plinth() reads primary for the ring
+# and trim for the drip slab on top of it.
+primary = { cobbled_deepslate = 3, mossy_cobblestone = 2, tuff = 1 }
+trim = "cobbled_deepslate_slab"
+
+[parts.floor]
+# floor() reads primary at grade: flags, mixed. Upper floors are boards, floor(role=SECONDARY).
+primary = { cobblestone = 4, andesite = 3, stone = 3, mossy_cobblestone = 1 }
+secondary = { spruce_planks = 6, dark_oak_planks = 1 }
+# beam(role=TRIM) for joists and a border along a deck's edge.
+trim = "stripped_dark_oak_log"
+# An earth floor in a scullery or an outshot.
+accent = "packed_mud"
+
+[parts.frame]
+# Timber darker than the wall, which is the medieval marker the gate cottage lacked. pillar()
+# and framed_opening() read primary: posts, jambs and lintels. framed_opening() reads secondary
+# for the sill standing proud. beam(role=TRIM) along the floor line between storeys and as
+# corbels under a jetty. Shutters are the accent, passed to window_row(shutters=).
+primary = "dark_oak_log"
+secondary = "andesite_slab"
+trim = "stripped_dark_oak_log"
+accent = "dark_oak_trapdoor"
+
+[parts.ground]
+# apron() reads primary for the turf, secondary for the subsoil, trim for the path. The accent
+# is the damp band at the wall foot and under anything that shades the ground, laid by
+# weather(role=ACCENT, cluster=2) against grass_block, never scattered at random: coarse dirt at
+# one in ten read as measles from above.
+primary = "grass_block"
+secondary = "dirt"
+trim = { dirt_path = 3, gravel = 1, coarse_dirt = 1 }
+accent = { podzol = 2, rooted_dirt = 1, moss_block = 1 }
+
+[proportions]
+# Courses floor to floor. A four-tall room under a deck; three is cramped, five is a hall. An
+# upper storey needs the walls run past the deck: at pitch 1 and overhang 1 the eave lands one
+# course above the wall top and the first roof cell over the wall one above that.
+storey_courses = 5
+# The cottage window: one wide, two tall, framed and recessed, never flush glass.
+window_width = 1
+window_height = 2
+# Wall between windows, and the margin kept at each corner, counted outside the frames.
+window_gap = 2
+window_margin = 1
+# One at the eaves and the gables; two at most. None reads as a box with a hat.
+overhang = 1
+# 1 is 45 degrees. 2 is the steep roof the guides call more medieval, with a usable loft; use it
+# on a span of 9 or less, where it stays inside the free render scale, and it draws the solid
+# course behind each stair from the roof's secondary.
+pitch = 1
+
+[techniques]
+# The technique to reach for, per rubric line (docs/09-evaluation.md), in the order to try them.
+massing = ["lean_to", "chimney", "dormer"]
+depth = ["plinth", "quoins", "wall_relief", "weather"]
+palette = ["weather", "scatter", "replace"]
+roof = ["roof_trim", "dormer", "chimney", "weather"]
+openings = ["framed_opening", "window_row", "door", "doorway"]
+interior = ["stairwell", "hearth", "furnish", "light_rhythm"]
+ground = ["apron", "scatter", "place"]
+
+[prose]
+reads_as = """
+A heavy stone base under a timber or plank upper and a roof that contrasts with the walls; a
+steep roof with a real overhang; texture in every surface, mottled mixes and a gradient from
+dark and mossy at the foot to clean and light going up; weathering where water and damp would
+put it, never sprinkled; depth in every wall, no flat run over five blocks; small framed
+openings; and asymmetry in the massing, an outshot, a stack on one gable, a lean-to, rather than
+a symmetric box. Two timbers at most, dark oak for the frame and spruce for boards and roof.
+Odd-numbered spans, 7 to 13, so a ridge and a door can be centred; the long side about one and a
+half times the short. Prioritise proportion over detail: a box with touches is still a box.
+"""
+palette = """
+Take each part's roles from these tables, the alternate where the prompt asks for it, and write
+them down before designing anything. The wall is a majority base with one or two secondaries
+and accents under a tenth; ageing (mossy and cracked variants) is a tenth to a quarter of the
+stone, concentrated low and in the joints. Furniture, glazing, lights and plants come on top of
+these tables.
+"""
+roof = """
+The roof is the largest surface and must not be the wall's material. Timber stairs over stone
+walls is the cottage default; the stone alternate is for a mossy stone roof and needs the moss
+laid heavily, in clumps at the eaves and along the valleys. Gable ends are built in the wall's
+material (gable_roof(ends=)), never the roof's. Declare a slab or full block as the ridge.
+The steeper pitch 2 reads more medieval and suits a tower, a gatehouse or a chapel, but a
+cottage at pitch 2 loses its dormers until the vocabulary can place a dormer on a steep slope.
+"""
+openings = """
+Doors are spruce_door, glazing is glass_pane, never the glass block. Every opening gets a frame
+in the frame part and a sill; shutters are the frame's accent. Windows are regular along a face
+with the gap and margin above. A lantern hangs on iron_chain or stands on a post; the game has
+no bare chain.
+"""
+ground = """
+Grass with a mixed path that blends into it, the damp accent clustered at the wall foot, moss
+where water drips off the eaves. Dress with short_grass, fern, poppy and dandelion by place();
+tall plants need two halves and are not used. Leaves, if a tree is wanted, are written
+persistent=true or they decay after a paste.
+"""
+weathering = """
+Weather where water runs: the eave line and the lowest two courses. Clumps (cluster of 2), not
+freckles. Moss on the roof at the eaves and in a few whole bays; on the wall from the foot up.
+"""
+never = """
+Nothing bright, polished or industrial: quartz, concrete, glazed colour, prismarine, copper,
+sea and soul lanterns. Birch in any structural role. Sandstone. Smooth stone as a wall body (the
+slab is fine as a sill). The glass block as a window. White wool, white terracotta or calcite
+only as plaster infill in a timber upper storey or gable, never on a stone wall.
+"""

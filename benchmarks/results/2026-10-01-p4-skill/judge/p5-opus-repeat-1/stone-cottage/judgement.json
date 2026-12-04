@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus-repeat-1",
+  "repeat_of": "p5-opus",
+  "set": "2026-10-01-p4-skill",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "stone-cottage",
+    "run": "20261001-170942-stone-cottage",
+    "schematic_sha256": "e9ffeb2def5b9947b1a14270a7169a2db6f10c19721c7a1e0dd5af93814b8a5f"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "cf07e869377d1fac284ead29513ec9a3cf49b67d9717f442548381ef30272dee"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "2d641babed660c153834e5f6e8e5540adf32993f31192ea3e22a3f7353e8c261"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "8013b2be3f48d552e9594dc24ec11d27fa722b9c7d276d0c405a6f89603c7bac"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "f9a7978daeeda85b80a79fcd77bcf0f2998f52f3e7a71624e225eacc3e51acba"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "70cee04001a15d54de63200399c835b66721cef95b97dd04f478a0c1bc01d042"
+    },
+    {
+      "file": "renders/cut_y10.png",
+      "sha256": "ac811d47f52afe48a4d263e5b995e886c9ed65d56ada161b53ba7cbfbea78945"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "8ec31003276d9c8ddd9a0c51ec0c481ffe039b0e60a5bba84b4b6f576762fe28"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "2895b5fdf032b5dbe32ed09ce0621a8e8a1752959e365f876cb7cb3696685821"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "2ee715544cbbfdda8038e11bb7ff7ea1c80204644f1fe978a6e99d5d900d09fd"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "65f33881e6e9fa15770dc9d88d1ca521f06bf987632937cb7d21200282e477eb"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "373310f958de2ded4b4d5904ee4c8aa785aadc3b217b4b5287ab188fee84b1ed"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "8972d88af8def7cb5c88767c1914b12aaf0bdd4d7386370167ba82de510b3d34"
+    },
+    {
+      "file": "renders/iso_270.png",
+      "sha256": "b96cbcab2c562dafc293ef97ec3688e62c499adbf7d627d52e0c60796493a67a"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "5f7464292e2fb06ede366866ecc6cda51d712dc56a042ca52f7f1d13e4922e3e"
+    },
+    {
+      "file": "renders/sec_x09_e.png",
+      "sha256": "f45c5af8321e21dd973feda0fa37bcd19be5baddfb65d25cb21ff6d57d557172"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "21fad9dd2f8eaf216752ffad8dba8205d47b10f8a49e5b87cfac44b32260308d"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "The iso_045 and iso_135 views show a gabled main body, a projecting south porch with its own gable, a west lean-to and a tall stone chimney on the north face that breaks the roofline above the campfire hearth at plan cell (9,2)."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "A proud cobbled-deepslate plinth, log posts and trapdoor shutters give some relief, but sec_x09_e shows the walls as a patchwork of cobblestone, andesite, stone, stone bricks and tuff, so the stonework reads as static rather than as one wall with a few relatives."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "In the corner views the stone walls, spruce and dark-oak roof and dark-oak frame read apart, but the stats give cobblestone 149 against andesite 68, stone bricks 68 and stone 56, near-equal shares that look unchosen."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The gable has dark-oak stair verges and an overhang, but top shows a ragged patchwork of planks and moss, and in iso_045 the porch roof runs into the main slope with raw steps."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "The south face in iso_000 and the north face in iso_180 each set two windows symmetrically with trapdoor shutters and stone sills, and the doors are framed by log jambs with a dirt_path step at the south door."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan places a campfire hearth, a smoker, barrels and a stair-and-fence table setting at x12–14, z7–8, and the level 2 plan holds a red bed, barrels and lanterns, with lint finding no unreachable or unlit rooms."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every corner view shows a cottage-scale stone house (18×16×15, 2 storeys) whose roof carries large moss-block patches that read as a mossy roof at a glance."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The chimney and porch give it character in iso_135, but the noisy wall mix, the patchy roof seen in top and the awkward junction where the porch meets the main roof are visible before any detail."
+    }
+  },
+  "cost_usd": 0.058734999999999996,
+  "started_at": "2026-10-03T14:31:34-05:00",
+  "finished_at": "2026-10-03T14:31:59-05:00"
+}

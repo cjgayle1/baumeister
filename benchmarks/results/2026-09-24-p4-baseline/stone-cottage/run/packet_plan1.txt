@@ -1,0 +1,46 @@
+plan_y02  19 x 15  x east, z south
+
+    0000000000111111111
+    0123456789012345678
+00  ...................
+01  ...................
+02  ...........feu.....
+03  ...welbbbllfdfwl...
+04  ..jlvmlwwaaj.jve...
+05  ..rres........fvo..
+06  ..rrl.........ub...
+07  ..rrltqs......fb...
+08  ..rretqs.....hab...
+09  ..rrw........cfvm..
+10  ..jemewwj.jlgvvl...
+11  ...eebbbf.fbbbee...
+12  ........l.f.....i..
+13  ..n..o..jpj..k.....
+14  ......i............
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                       3
+  b  minecraft:andesite_slab[type=top]                       12
+  c  minecraft:barrel[facing=west]                            1
+  d  minecraft:campfire[facing=north]                         1
+  e  minecraft:cobbled_deepslate                             11
+  f  minecraft:cobblestone                                    9
+  g  minecraft:cracked_stone_bricks                           1
+  h  minecraft:crafting_table                                 1
+  i  minecraft:dandelion                                      2
+  j  minecraft:dark_oak_log[axis=y]                           8
+  k  minecraft:fern                                           1
+  l  minecraft:mossy_cobblestone                             11
+  m  minecraft:mossy_stone_bricks                             3
+  n  minecraft:poppy                                          1
+  o  minecraft:short_grass                                    2
+  p  minecraft:spruce_door[facing=south]                      1
+  q  minecraft:spruce_fence                                   2
+  r  minecraft:spruce_log[axis=x]                            10
+  s  minecraft:spruce_stairs[facing=east,half=bottom]         3
+  t  minecraft:spruce_stairs[facing=west,half=bottom]         2
+  u  minecraft:stone                                          2
+  v  minecraft:stone_bricks                                   6
+  w  minecraft:tuff                                           7

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 9,
+  "id": "mill",
+  "prompt": "a mill by a stream, water excluded",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "mill",
+    "run": "20260924-175709-stream-mill",
+    "schematic_sha256": "008340fece4eceffe9f93761bf5cc37664d11ed76bd5a91b9a6ff7ae4bb7cf69"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "34bb4eaeff605677ed039735bf016a1b3ad5ec176e3138da984be323be6b0fe2"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "d52e5a66a43d9dcefa70057b83eb6ea1da9307ce7886fa9c8d895dc2ba5168c4"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "1546bf0aeabda6b16d89450486f9f76693838b9ccbdba2f3a499afa61c23d4a5"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "8582199a49bec43339c9be161c88024207e48b21ac3c5fe3d76b7df1f0446287"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y10.png",
+      "sha256": "7d6269f4c8a22fea6ed11df954df6c91cd5a72907253c0204600d38fc25f6cae"
+    },
+    {
+      "file": "renders/cut_y17.png",
+      "sha256": "f44cc184af8fdc73baace358e2011e6ce70d31c7866a45c2a0d17f8df743ffd5"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "cd8149dbdc8e83ca18b1626248e71c99d9a2d0ba37986c6aed09e4510b984e2e"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "dc8f39efc9ef101940af0c373ab1de7a09b758c339157724e6eea45e2c171ccd"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "801dd8bcb5338a5bc9e3fe7038deaf7280b629508c195c17f0bd2ea2c47f7252"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "a1a7eeb264edf733b74fc9bdd6055105f6e59691206185205a7ba40b348d5a85"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "ef4a9e5b3ee17fc3cab241b59061b98c44bc63d96b7c75f4d74450f612f3ccba"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "107ff9c2c49c9ca162f68be3c20e2ec5c423f53d317f5cca74d37189e82d408f"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "3fb16d2ca6406130a32c19e3c0bac480ac783f0382cca72e8e3fe4f70163a5fc"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "b79a2d8d8ece29349f635200edf7df1d2073c2a0d5e4390853e63551eefb2272"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "8b3823f319ffee7a68e1f34fecc051fd71b7b0108ba5682c86cb244119fb1f12"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_315 the waterwheel juts out from the north face over the sunken channel, and the stone chimney stack rises above the gabled body, so each extra mass has a clear reason to be there."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_180 shows a stone plinth, dark oak posts and a beam band between the storeys standing proud of the wall, plus trapdoor shutters, and the mossy cobble channel walls add relief at the foot."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The materials histogram splits the stone across cobblestone, stone_bricks, mossy cobble, andesite, stone, cobbled_deepslate, calcite and tuff in muddy shares, and the calcite infill panels in iso_090 read as stray white patches."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The gable family is right and it overhangs, but in top the slopes are a patchwork of spruce and dark oak with cross-gables that meet in ragged steps, and the stepped verge in iso_000 is left bare."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "In iso_180 the shuttered windows are spaced symmetrically and line up between the storeys, and the door is set between log jambs with a step in front; on level 2 the plan's glass panes at x6 and x12 repeat on rows 5 and 11."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Level 1 holds a stonecutter, barrels, hay and a campfire, and level 2 holds a bed, a lectern and barrels, but both rooms are cramped, with the furniture lined against the walls and no real millstone or milling machinery."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "A mill with a large undershot waterwheel sits beside a dry, stone-lined stream channel in iso_045 and sec_x10_e, and the materials histogram has no water, which honours the exclusion."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The waterwheel and chimney give the eye something to land on, but the patchwork roof seen in top and the scattered stone mix are the first faults a builder would notice."
+    }
+  },
+  "cost_usd": 0.20937180000000002,
+  "started_at": "2026-10-03T14:30:39-05:00",
+  "finished_at": "2026-10-03T14:31:10-05:00"
+}

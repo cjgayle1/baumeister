@@ -1,0 +1,137 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p3-protocol",
+  "index": 10,
+  "id": "gatehouse",
+  "prompt": "a gatehouse with a walkway",
+  "session_prompt": "Build a gatehouse with a walkway as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T17:45:38-05:00",
+  "finished_at": "2026-10-01T17:52:49-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p3-protocol/gatehouse",
+  "arm": {
+    "name": "p3-protocol",
+    "sha256": "174bb55eda6ac118c9b2dc7ac854b6989e9be182e4bf65bcd99b35272e4268f6",
+    "protocol": "reference",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "Build a gatehouse with a walkway as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 1.7598868,
+    "wall_clock_seconds": 429.449,
+    "build_count": 5
+  },
+  "delivered": {
+    "run": "20261001-175230-gatehouse",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.0009372071227741331
+  },
+  "notes": [
+    "blueprints/gatehouse.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-175001-gatehouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 225,
+      "lint_clean": 4,
+      "raw_share": 0.0,
+      "carve_share": 0.0012338062924120913
+    },
+    {
+      "run": "20261001-175106-gatehouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 336,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.0010863661053775121
+    },
+    {
+      "run": "20261001-175144-gatehouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0009385265133740028
+    },
+    {
+      "run": "20261001-175153-gatehouse",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0009380863039399625
+    },
+    {
+      "run": "20261001-175230-gatehouse",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0009372071227741331
+    }
+  ]
+}

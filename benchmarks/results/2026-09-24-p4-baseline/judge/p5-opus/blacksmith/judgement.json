@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 4,
+  "id": "blacksmith",
+  "prompt": "a blacksmith's workshop with a chimney",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "blacksmith",
+    "run": "20260924-150805-smithy",
+    "schematic_sha256": "3dd8592a896fdbc1ab3969a071599988b3d8fe3b95c80653bb8555797fbcd84a"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "11be0a35c51892f3bfdea73141dd20b6c4dc609fbd023655c67b78b70449f451"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "00ed34a0c229235e9326b47d05aeddabeb09f520519a62af5d42f89009ab99b0"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "0dbe13626ae3491078dd5dd739dd4eb9f6a00be0f249225b29afc42a4a02107b"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "8fae312d307803c759090f819e500b441cde48316deba83d2855cd11272722a7"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "2dbd0c8b4b3d2246595c1a79b4b3e3184a312cffd1afa413080a06c3aec61a0e"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "a3234f26b4235e457f2a928ec85370442b4d5e0b1a2d93242c4a909704957642"
+    },
+    {
+      "file": "renders/cut_y14.png",
+      "sha256": "74a34bc7a7dfbdaf84767f0d448d371621d8e6e30bc8420b05ed2e0a599bfe78"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "bb9473742639c698840490abdb0d6640ef1c6a3047ef74231a19f92b4ebcadaa"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "f798717df46bbe4772b3a4560ae7717ca0360f0f56c83ddc8ed337cbc9a7b527"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "fa8dd2827cbb42ece4429e0c0a8912ae5ba83d0ce1b4bfdba835304c5f5fb8bb"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "cdfe8ae3cdebbea9bd1eb33a8a0b93b2457251caf435ee672dd5914e1a7ace49"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "8fa26ad88bbf494658ffd146556700e5d0257186101b818cf88b4b0c83aa5e0b"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "24330f324c3f58969602528814e83e18df8dbeef2f5e2465ee629cdca66b7aec"
+    },
+    {
+      "file": "renders/iso_270.png",
+      "sha256": "335103ad02307285188342d897808a7fdf69a7047321c7f6c63860508a797165"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "ec18c92fa236a605f41e96b17476e48f5c6ae794fadd1014140ea312b61a97f7"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "2d801879a4327bdc3a1e026e8213f3ee38959ff75c88b0baba0c0b1801cf1095"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "930ae654bc00aa8e451334083f844bc1fd8066a02216f4788ce357b26612ea89"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_135 a gabled main body has a tall capped stone chimney stack projecting from the east face and above the ridge, plus timber pent awnings on the north and south fronts, so the silhouette reads as a smithy."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "iso_180 shows a proud cobbled-deepslate plinth, trapdoor shutters and awnings, but the wall is a patchy mix of cobblestone (184), stone bricks (65), andesite (64) and stone (59) that reads more like scatter than one main block, and lint flags four 13-long flat roof faces."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The parts read apart in iso_225: stone walls, a spruce-stair roof with dark oak verges and posts, and a dark cobbled-deepslate plinth and chimney cap, with mossy cobblestone (36) kept to the foot."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The pitched gable has a real overhang and dark oak verges, but iso_045 shows grey stone patches set into the slope at the dormer, iso_270 shows a log post and stone squares breaking up the west gable, and top shows an offset ridge, so the junctions are untidy."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "In iso_180 the windows sit as two pairs on each storey, lined up between floors and framed by dark oak trapdoor shutters, and the level 1 plan puts the spruce door at row 10, x9 under a timber awning with an anvil outside."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "Level 1 holds a usable forge (blast furnace, two anvils, grindstone, water cauldrons, crafting table, barrels, and a campfire in the chimney), and level 2 has beds, a fence-and-stair table and a barrel, with three open stair cells and lights in both rooms."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "The chimney named in the prompt is the tallest element in every corner view, and the forge equipment in the level 1 plan and in sec_x10_e makes the workshop plain, at a scale suited to a village smithy."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The chimney gives the build a focal point, but the patchy roof on the dormer and west gable in iso_045 and iso_270 and the mottled stone walls are faults a builder would see before showing it."
+    }
+  },
+  "cost_usd": 0.20598500000000003,
+  "started_at": "2026-10-03T14:28:44-05:00",
+  "finished_at": "2026-10-03T14:29:07-05:00"
+}

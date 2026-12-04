@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "baumeister_version": "0.1.0",
+  "created_at": "2026-09-24T15:54:23-05:00",
+  "prompt": "a farmhouse with an attached barn",
+  "style": "rustic-medieval",
+  "seed": 1,
+  "api_version": 1,
+  "drop": "26.2",
+  "data_version": 4903,
+  "harness": "claude-code",
+  "parent": null,
+  "iterations": [
+    {
+      "index": 1,
+      "directory": "iter_01"
+    }
+  ]
+}

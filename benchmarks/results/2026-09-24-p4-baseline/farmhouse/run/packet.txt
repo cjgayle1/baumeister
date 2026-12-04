@@ -1,0 +1,216 @@
+~/sealed/2026-09-24-p4-baseline/farmhouse/work/runs/20260924-155423-farmhouse
+dimensions  width 28, height 18, length 17
+origin      build = blueprint + (3, 1, 4)
+blocks      2569
+levels      2 storeys from 2 rooms
+  level 1   floor y 1, plan y 2, cut y 6, 62 standing, 0 open
+    room 1  62 cells, ceiling y 6, 4 high, 2 doors, 7 lights
+  level 2   floor y 6, plan y 7, cut y 14, 61 standing, 5 open
+    room 2  61 cells, ceiling y 14, 7 high, 0 doors, 2 lights
+materials   42
+  minecraft:dirt                         411
+  minecraft:cobblestone                  356
+  minecraft:dark_oak_log                 341
+  minecraft:spruce_stairs                164
+  minecraft:stone_bricks                 163
+  minecraft:spruce_planks                124
+  minecraft:dark_oak_stairs              122
+  minecraft:packed_mud                    99
+  minecraft:andesite                      86
+  minecraft:mossy_cobblestone             73
+  minecraft:stone                         66
+  minecraft:stripped_dark_oak_log         66
+  minecraft:grass_block                   64
+  minecraft:cobbled_deepslate             59
+  minecraft:dark_oak_slab                 44
+  minecraft:dark_oak_trapdoor             34
+  minecraft:andesite_slab                 31
+  minecraft:moss_block                    28
+  minecraft:tuff                          28
+  minecraft:dark_oak_planks               26
+  minecraft:cobbled_deepslate_slab        25
+  minecraft:glass_pane                    24
+  minecraft:hay_block                     20
+  minecraft:spruce_fence                  19
+  minecraft:mossy_stone_bricks            17
+  minecraft:lantern                       16
+  minecraft:dirt_path                     11
+  minecraft:spruce_door                   10
+  minecraft:dark_oak_fence                 8
+  minecraft:barrel                         6
+  minecraft:spruce_slab                    6
+  minecraft:spruce_trapdoor                4
+  minecraft:blue_bed                       2
+  minecraft:brown_carpet                   2
+  minecraft:coarse_dirt                    2
+  minecraft:composter                      2
+  minecraft:crafting_table                 2
+  minecraft:gravel                         2
+  minecraft:red_bed                        2
+  minecraft:water_cauldron                 2
+  minecraft:campfire                       1
+  minecraft:spruce_fence_gate              1
+top 10
+  minecraft:dirt                    411
+  minecraft:cobblestone             356
+  minecraft:dark_oak_log            341
+  minecraft:spruce_stairs           164
+  minecraft:stone_bricks            163
+  minecraft:spruce_planks           124
+  minecraft:dark_oak_stairs         122
+  minecraft:packed_mud               99
+  minecraft:andesite                 86
+  minecraft:mossy_cobblestone        73
+oriented    8 of 42 materials, 23 states
+  minecraft:dark_oak_log[axis=y]                              274
+  minecraft:dark_oak_log[axis=x]                               49
+  minecraft:dark_oak_log[axis=z]                               18
+  minecraft:spruce_stairs[facing=west,half=bottom]             52
+  minecraft:spruce_stairs[facing=east,half=bottom]             42
+  minecraft:spruce_stairs[facing=north,half=bottom]            40
+  minecraft:spruce_stairs[facing=south,half=bottom]            30
+  minecraft:dark_oak_stairs[facing=south,half=bottom]          35
+  minecraft:dark_oak_stairs[facing=north,half=bottom]          31
+  minecraft:dark_oak_stairs[facing=west,half=bottom]           31
+  minecraft:dark_oak_stairs[facing=east,half=bottom]           25
+  minecraft:dark_oak_slab[type=bottom]                         29
+  minecraft:dark_oak_slab[type=top]                            15
+  minecraft:dark_oak_trapdoor[facing=north,half=bottom]        14
+  minecraft:dark_oak_trapdoor[facing=south,half=bottom]        12
+  minecraft:dark_oak_trapdoor[facing=east,half=bottom]          8
+  minecraft:spruce_door[facing=south]                           6
+  minecraft:spruce_door[facing=east]                            2
+  minecraft:spruce_door[facing=north]                           2
+  minecraft:barrel[facing=north]                                4
+  minecraft:barrel[facing=west]                                 2
+  minecraft:spruce_slab[type=top]                               4
+  minecraft:spruce_slab[type=bottom]                            2
+~/sealed/2026-09-24-p4-baseline/farmhouse/work/runs/20260924-155423-farmhouse
+level 1 of 2, plan_y02
+floor course plan_y01
+plan_y02  28 x 17  x east, z south
+
+    0000000000111111111122222222
+    0123456789012345678901234567
+00  ............................
+01  ..............gglgggggglggg.
+02  ..............gfnfalqlyhxyg.
+03  ..glbbblbbblbblocmm..s..mog.
+04  ..bnzayanhhnnahfcm......Ahl.
+05  ..bf....u.....dn.....ssssnb.
+06  .hbfn.........jf.....t..inb.
+07  .xhnl.........dz..l..sl.mhb.
+08  .yfe....vv....jf.........nl.
+09  .hafl...kk.....l.........hb.
+10  .nbhx...ww.....p.........hb.
+11  ..by...........l..s...l..hb.
+12  ..byyhhhlrlnfynni.s.....vhl.
+13  ..glbbbl...lbblyAms......yg.
+14  .....vv.......gznlr...rlayg.
+15  ..............gggk......ggg.
+16  ............................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                        6
+  b  minecraft:andesite_slab[type=top]                        25
+  c  minecraft:barrel[facing=north]                            2
+  d  minecraft:barrel[facing=west]                             2
+  e  minecraft:campfire[facing=north]                          1
+  f  minecraft:cobbled_deepslate                              10
+  g  minecraft:cobbled_deepslate_slab[type=bottom]            25
+  h  minecraft:cobblestone                                    17
+  i  minecraft:composter                                       2
+  j  minecraft:crafting_table                                  2
+  k  minecraft:dark_oak_fence                                  3
+  l  minecraft:dark_oak_log[axis=y]                           26
+  m  minecraft:hay_block[axis=y]                               6
+  n  minecraft:mossy_cobblestone                              16
+  o  minecraft:mossy_stone_bricks                              2
+  p  minecraft:spruce_door[facing=east]                        1
+  q  minecraft:spruce_door[facing=north]                       1
+  r  minecraft:spruce_door[facing=south]                       3
+  s  minecraft:spruce_fence                                    9
+  t  minecraft:spruce_fence_gate[facing=west]                  1
+  u  minecraft:spruce_stairs[facing=east,half=bottom]          1
+  v  minecraft:spruce_stairs[facing=north,half=bottom]         5
+  w  minecraft:spruce_stairs[facing=south,half=bottom]         2
+  x  minecraft:stone                                           3
+  y  minecraft:stone_bricks                                   11
+  z  minecraft:tuff                                            3
+  A  minecraft:water_cauldron                                  2
+~/sealed/2026-09-24-p4-baseline/farmhouse/work/runs/20260924-155423-farmhouse
+level 2 of 2, plan_y07
+floor course plan_y06
+plan_y07  28 x 17  x east, z south
+
+    0000000000111111111122222222
+    0123456789012345678901234567
+00  ............................
+01  ................g.gh.hgg....
+02  ...............qqpagngeeqq..
+03  ...g...g...g..ge.kkk...kke..
+04  ...qgjgegjgegjgq.kk......eg.
+05  ...e.....f**...e......l..p..
+06  ...e......fff..e.........e..
+07  ..eee..........e.........p..
+08  ..e*a..........q.......n.eg.
+09  ..epe.d....d...e...l...n*e..
+10  ...e..m....c...e.......n*e..
+11  ...e..mb.l.cb..e........ne..
+12  ...qgjgepaeqgjgq.k...k...eg.
+13  ...gi.ig...gi.ga.kk...k..e..
+14  ...............qqeeg.gqeqq..
+15  ..................go.og.....
+16  ............................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 06: 5 cells open
+  a  minecraft:andesite                                            4
+  b  minecraft:barrel[facing=north]                                2
+  c  minecraft:blue_bed[facing=south]                              2
+  d  minecraft:brown_carpet                                        2
+  e  minecraft:cobblestone                                        35
+  f  minecraft:dark_oak_fence                                      4
+  g  minecraft:dark_oak_log[axis=y]                               31
+  h  minecraft:dark_oak_trapdoor[facing=north,half=bottom]         2
+  i  minecraft:dark_oak_trapdoor[facing=south,half=bottom]         3
+  j  minecraft:glass_pane                                          5
+  k  minecraft:hay_block[axis=y]                                  12
+  l  minecraft:lantern                                             3
+  m  minecraft:red_bed[facing=south]                               2
+  n  minecraft:spruce_fence                                        5
+  o  minecraft:spruce_trapdoor[facing=south,half=bottom]           2
+  p  minecraft:stone                                               5
+  q  minecraft:stone_bricks                                       15
+~/sealed/2026-09-24-p4-baseline/farmhouse/work/runs/20260924-155423-farmhouse
+lint: 1 of 9 checks with findings, 8 clean
+  floating_blocks     clean
+  floor_gaps          clean
+  unsupported_doors   clean
+  unreachable_levels  clean
+  unlit_rooms         clean
+  sealed_rooms        clean
+  off_palette_blocks  clean
+  roof_coverage       clean
+  flat_walls          18 faces    blueprint (11, 1, -3)  build (14, 2, 1)  north roof face, 13 long at depth 1
+                                  blueprint (23, 1, -3)  build (26, 2, 1)  east roof face, 15 long at depth 1
+                                  blueprint (-1, 1, -1)  build (2, 2, 3)  north roof face, 12 long at depth 3
+                                  blueprint (12, 4, -3)  build (15, 5, 1)  north fill face, 11 long at depth 1
+                                  blueprint (12, 8, -3)  build (15, 9, 1)  north fill face, 12 long at depth 1
+                                  blueprint (23, 8, -3)  build (26, 9, 1)  east roof face, 15 long at depth 1
+                                  blueprint (12, 8, 11)  build (15, 9, 15)  south fill face, 12 long at depth 1
+                                  blueprint (-1, 9, -1)  build (2, 10, 3)  north roof face, 12 long at depth 3
+                                  blueprint (-1, 9, 9)  build (2, 10, 13)  south roof face, 12 long at depth 3
+                                  blueprint (22, 10, -3)  build (25, 11, 1)  east roof face, 15 long at depth 2
+                                  blueprint (-1, 10, 0)  build (2, 11, 4)  north roof face, 13 long at depth 4
+                                  blueprint (-1, 10, 8)  build (2, 11, 12)  south roof face, 13 long at depth 4
+                                  blueprint (21, 11, -3)  build (24, 12, 1)  east roof face, 15 long at depth 3
+                                  blueprint (-1, 11, 1)  build (2, 12, 5)  north roof face, 14 long at depth 5
+                                  blueprint (-1, 11, 7)  build (2, 12, 11)  south roof face, 14 long at depth 5
+                                  blueprint (20, 12, -3)  build (23, 13, 1)  east roof face, 15 long at depth 4
+                                  blueprint (-1, 12, 2)  build (2, 13, 6)  north roof face, 15 long at depth 6
+                                  blueprint (-1, 12, 6)  build (2, 13, 10)  south roof face, 15 long at depth 6
+raw: 0 of 2569 cells (0.0%), under the 5% ceiling

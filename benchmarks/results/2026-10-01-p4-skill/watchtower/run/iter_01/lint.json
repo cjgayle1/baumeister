@@ -1,0 +1,186 @@
+{
+  "schema": 2,
+  "clean": 9,
+  "findings": 0,
+  "checks": {
+    "floating_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "floor_gaps": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "unsupported_doors": {
+      "count": 0,
+      "unit": "doors",
+      "first": []
+    },
+    "unreachable_levels": {
+      "count": 0,
+      "unit": "storeys",
+      "first": []
+    },
+    "unlit_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "sealed_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "off_palette_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "roof_coverage": {
+      "count": 0,
+      "unit": "columns",
+      "first": []
+    },
+    "flat_walls": {
+      "count": 0,
+      "unit": "faces",
+      "first": []
+    }
+  },
+  "raw": {
+    "cells": 2142,
+    "raw": 0,
+    "stray": 0,
+    "share": 0.0,
+    "ceiling": 0.05,
+    "over": false,
+    "by_block": [],
+    "first": []
+  },
+  "carve": {
+    "cells": 2142,
+    "carved": 24,
+    "cut": 0,
+    "share": 0.011204481792717087,
+    "by_verb": [
+      {
+        "name": "box",
+        "count": 24
+      }
+    ],
+    "first": [
+      {
+        "x": 7,
+        "y": 6,
+        "z": 6,
+        "blueprint": {
+          "x": 3,
+          "y": 5,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 8,
+        "y": 6,
+        "z": 6,
+        "blueprint": {
+          "x": 4,
+          "y": 5,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 9,
+        "y": 6,
+        "z": 6,
+        "blueprint": {
+          "x": 5,
+          "y": 5,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 7,
+        "y": 6,
+        "z": 7,
+        "blueprint": {
+          "x": 3,
+          "y": 5,
+          "z": 4
+        },
+        "detail": "box"
+      },
+      {
+        "x": 9,
+        "y": 6,
+        "z": 7,
+        "blueprint": {
+          "x": 5,
+          "y": 5,
+          "z": 4
+        },
+        "detail": "box"
+      },
+      {
+        "x": 7,
+        "y": 6,
+        "z": 8,
+        "blueprint": {
+          "x": 3,
+          "y": 5,
+          "z": 5
+        },
+        "detail": "box"
+      },
+      {
+        "x": 8,
+        "y": 6,
+        "z": 8,
+        "blueprint": {
+          "x": 4,
+          "y": 5,
+          "z": 5
+        },
+        "detail": "box"
+      },
+      {
+        "x": 9,
+        "y": 6,
+        "z": 8,
+        "blueprint": {
+          "x": 5,
+          "y": 5,
+          "z": 5
+        },
+        "detail": "box"
+      },
+      {
+        "x": 7,
+        "y": 11,
+        "z": 6,
+        "blueprint": {
+          "x": 3,
+          "y": 10,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 8,
+        "y": 11,
+        "z": 6,
+        "blueprint": {
+          "x": 4,
+          "y": 10,
+          "z": 3
+        },
+        "detail": "box"
+      }
+    ]
+  }
+}

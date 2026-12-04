@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus-repeat-1",
+  "repeat_of": "p5-opus",
+  "set": "2026-10-01-p3-protocol",
+  "index": 3,
+  "id": "chapel",
+  "prompt": "a small chapel with a bell tower",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "chapel",
+    "run": "20261001-170155-chapel",
+    "schematic_sha256": "8e7f6357d5b5e8dd1e8e48fa14b06a21a20ce1eb5345a5df56c582c4fbe978e5"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "b28e1913254bc273059edaa167ed1f545cef8c70779446144529dd3b2653dd0a"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "c32f6a630c9a3e4c9c705a5e0bb8fdd34b0b80a57967355d942b958aec4908df"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "ec4951c421a874df134345cdea4fac3d5219ae1bc26dca6608c03f6bae9178c4"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "3867533f54ce7c38414c2838b8c455ab0fbe6cd018a10ea726bb79ba4c3e9286"
+    },
+    {
+      "file": "renders/cut_y12.png",
+      "sha256": "5c4cedd14f8eee9c2e30aa4639f2982654c26430ee3c743964dcb190ffde5314"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "1a4ec3998732c000d10b214433e7e642b1d5d412ec3f1af133b802454fafc8bf"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "fd160bf5960ea56de5083568d60818b5bf67260c338a98ce42a43f518a577ff1"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "f3a4c059a43b6c6fec2ce1bd80e95c092415e3445574a3e5a1c9d3fca4e17b0b"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "f2d00b42682276795f5b79411703444b926fe6f54bc8b2c967ac9606f6eb4e75"
+    },
+    {
+      "file": "renders/sec_x14_e.png",
+      "sha256": "d8294ca3935ccaecbecc7bc78b98cdb3e01b982d6f92932a8723f37cc51bcbce"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "59e68aa9ef35135cbaf1220da22129630730077362e3cb3c3f8d32b2c5b7b176"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "The corner views show a nave with a lower chancel at the east end, two buttress pairs that project (seen in top as stubs at x≈11 and x≈15), and a west tower and spire that break the roofline, each with a clear reason to be there."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "The buttresses and the projecting slab cornices on the tower give some relief in iso_045 and iso_225, but the nave and chancel walls between them are single planes of andesite and stone brick with scattered moss and no sills, plinth or band."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The stats show a deepslate tile roof that reads apart from the grey walls, but the walls split polished_andesite 548 against stone_bricks 276 in the same grey tone and no trim material stands apart, so wall and trim merge."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The pitched gables and stepped spire are the right family, and top shows a slab ridge line and a small overhang, but the gable verges in iso_045 and iso_135 are raw stair steps with no finished edge."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The tall single-pane windows in iso_135 and sec_x14_e sit in sensible places but are punched flush into the wall with no sill, lintel or jambs, and the west door at plan cell (2,7) has no frame."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan shows two blocks of spruce_stairs pews on either side of a clear aisle along row 7 that leads to a lectern at (22,8), and the room has 7 lights and a ladder up the tower, so it reads as a chapel, though the ladder is flagged off-palette."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every view reads as a small chapel 28 by 15 with a 34-high bell tower that holds a bell (bell 1 in the stats), and nothing the prompt excludes is present."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The tower and spire in iso_315 give the build a focal point, but the punched windows, raw gable steps and flat walls between the buttresses are seen soon after, so it is competent rather than something a builder would show off."
+    }
+  },
+  "cost_usd": 0.044664600000000006,
+  "started_at": "2026-10-03T14:32:25-05:00",
+  "finished_at": "2026-10-03T14:32:47-05:00"
+}

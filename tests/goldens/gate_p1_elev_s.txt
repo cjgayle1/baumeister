@@ -1,0 +1,18 @@
+elev_s  13 x 2  x east, y down
+
+    0000000000111
+    0123456789012
+01  cc...........
+00  ccbgdiga.hedf
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  a  minecraft:cobblestone_wall                          1
+  b  minecraft:glass_pane                                1
+  c  minecraft:oak_door[facing=south]                    4
+  d  minecraft:oak_fence                                 2
+  e  minecraft:oak_fence_gate[facing=north]              1
+  f  minecraft:oak_stairs[facing=east,half=top]          1
+  g  minecraft:oak_stairs[facing=north,half=top]         2
+  h  minecraft:oak_stairs[facing=west,half=top]          1
+  i  minecraft:stone                                     1

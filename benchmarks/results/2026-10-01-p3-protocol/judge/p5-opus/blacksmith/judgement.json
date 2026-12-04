@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 4,
+  "id": "blacksmith",
+  "prompt": "a blacksmith's workshop with a chimney",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "blacksmith",
+    "run": "20261001-170930-smithy",
+    "schematic_sha256": "57c7a82b690b170b34014255908d183eec6e455eeb75450054727c7988d06d9d"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "11be0a35c51892f3bfdea73141dd20b6c4dc609fbd023655c67b78b70449f451"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "aab15d0466734627de61c401cd35c71a89b19a66bb76264bbbc0c268ca4cdc7c"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "9b8b03fda2f2228befb516ded72a2cddff7ceee11e90780119890cccdfddebe8"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "7d7c80f760fbfba8e0455466b351abd5e2ea3bbccabe3821d90b2f9486a2226b"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "8691be0356cf4630efff03621c7cae012fd0bda3fc6227f26f0bd8a312d33fbd"
+    },
+    {
+      "file": "renders/cut_y12.png",
+      "sha256": "7c5a62f05d4386bd6dc37ccb83f4f700b69601fe710ce91a7b6bca3dee8af3e0"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "c4537c3d34f54e00a549134bfe2ce9ff976c590cb8e3d2747d36f8da2ad2de5a"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "147e8b217de8edeb01126f551f796bc5deeb7b6ab79c5f50c5a96716444ff7ee"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "56298d4bf2458d29522411f901d2dec955a0bb7c2c1d6c71996b8e32f9a023c6"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "bbeb4197e1da902a97d970759cabe9482e610f306d0b9618714a1e1bdbad614e"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "8321b6417edc38c728176624b36d274759a5ee966a854b5a49dc2e106bf0ca6b"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "854dd9cf63ce19abdd9f36563b5842e051521322880fe94805de91218de8c9ac"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_135 and iso_225 a buttressed brick stack projects from the north face and rises well above the deepslate ridge, and an open shed with an anvil projects to the south in iso_315, so each corner reads differently."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "Every face in the corner views has proud spruce-log posts, spruce-slab sills (the 's' rows on plan level 1), trapdoor shutters and stone-brick quoins against cobble infill, and the gables in iso_045 have timber framing."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Roof, timber and chimney read apart, but the stats show the wall split between stone_bricks 86, cobblestone 81, stone 47, polished_andesite 43 and andesite 32 with none leading, and mossy cobblestone sits on level 2 as well as at the foot."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The deepslate cross-gable in top has spruce-stair verges and a slab ridge, but sec_x10_e shows sky through open cells in the gable under the slope, and the dormer in iso_045 is a cramped spruce box set awkwardly in the slope."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The gable windows in iso_135 and iso_315 are framed with sills and shutters and stack in line, but the single spruce door (level 1 cell p at x9, z12) is tucked under the shed with nothing to step on and nothing marking it as the way in."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "Plan level 1 is a working forge, with a blast furnace, grindstone, smithing table, furnace, cauldrons and an anvil, plus a campfire hearth (h) under the chimney and a stair along the west wall, while level 2 is a thinly stocked loft of barrels and hay with a fenced stairwell."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "The brick chimney is the first thing seen in iso_135 and iso_225, and the forge, anvils and smithing gear in cut_y06 make this plainly a blacksmith's workshop at a believable two-storey scale."
+    },
+    "claim": {
+      "score": 4,
+      "reason": "Taken as a whole it is a coherent smithy with the chimney stack as its focal point, and its flaws (the dormer, the gaps in the gable in sec_x10_e, the muddy wall mix) take looking for."
+    }
+  },
+  "cost_usd": 0.160305,
+  "started_at": "2026-10-03T14:28:21-05:00",
+  "finished_at": "2026-10-03T14:28:45-05:00"
+}

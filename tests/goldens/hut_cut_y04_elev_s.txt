@@ -1,0 +1,15 @@
+elev_s  9 x 5  x east, y down
+
+    000000000
+    012345678
+04  .........
+03  .aaaaaaa.
+02  .aaaaaaa.
+01  .aabaaba.
+00  .ccccccc.
+
+legend
+  .  air
+  a  minecraft:cobblestone              19
+  b  minecraft:mossy_cobblestone         2
+  c  minecraft:oak_planks                7

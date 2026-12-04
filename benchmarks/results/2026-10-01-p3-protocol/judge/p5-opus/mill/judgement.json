@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 9,
+  "id": "mill",
+  "prompt": "a mill by a stream, water excluded",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "mill",
+    "run": "20261001-174511-mill",
+    "schematic_sha256": "c98bb5e7b7287001cb4c7a123aee15b47dc04082921968b060cc197ff40f8e62"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "34bb4eaeff605677ed039735bf016a1b3ad5ec176e3138da984be323be6b0fe2"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "e12d4cfe7ac8081541b36abe9165acd692f1fd8e753047cacfc0d1448a297e40"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "b36a3098b63c27aea0084db652e2c1732d325858d631062c1c302311b2c33dfe"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "b20177a6f760cf7b66fe1bd4985be5f667f3ab7bed6a4c5054ee110cfc7d2274"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y10.png",
+      "sha256": "96877dfcfc3188a30d5c6d25679e4f95a4b2a87079d5418fbf9a235c29b865dd"
+    },
+    {
+      "file": "renders/cut_y19.png",
+      "sha256": "c16fb46d979bb30288e9c979cb41561cca326afd6c93bb487bc0208550722a0c"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "413edbf4bbf65bea0400eadce89fd1365fb0b4f987f94d7458253eb216a0e24a"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "3abc4b47470d1c822499f706cc8252d84e76410d689d9fdbcdd0a8ee91659b19"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "c6a66cec2ffbb234eea08d081d7229fa4dbce33c4795097d6b2d1d7d8b81de36"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "2862cead4221418f80bc5be425e11fa54b571d2f9fb07b472e8f28b2b3880bda"
+    },
+    {
+      "file": "renders/sec_x13_e.png",
+      "sha256": "8142a85e6043af4fe4c978211c6aa3d47413e26ca33d6c592ebeb7e057a717bd"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "67335760b0af7d091752ba16b47fb287ab71d64cde2d064a5cb1af733490ee64"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_225 a stone-and-timber main body has a cross gable breaking the ridge, a west lean-to and an eastern wheel frame over the channel, and each of these lesser volumes has a visible reason to be there."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_315 and iso_135 show a cobblestone and stone-brick plinth, a jettied upper storey with proud dark-oak posts and beams over calcite infill, and spruce trapdoor shutters, so every face has relief."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The stats give a chosen family: cobblestone, stone bricks and mossy cobblestone (94) at the foot, calcite infill, dark-oak frame and spruce roof, and in the corner views wall, frame and roof read apart."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The cross-gable family is right and has dark-oak verges and an overhang, but in iso_045 the ridge beams stick out past the slopes as loose sticks, and sec_x13_e shows small sky-coloured gaps in the gable planking."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The upper glass panes sit between posts in iso_225, but the level 1 plan has only the single south door at (10,14) and almost no ground-floor windows, and the spacing follows no repeating pattern."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The level 1 plan holds only a grindstone, hay, barrels and a plank block along the walls, and the level 2 plan has two beds, crafting tables and barrels in an 8-high room with one spruce stair as the only link, so the rooms are lit but thinly furnished."
+    },
+    "fidelity": {
+      "score": 3,
+      "reason": "In top and iso_135 the dry, stone-lined channel with a sluice and a timber wheel frame says mill by a stream with no water, but the wheel reads as a blocky frame rather than a wheel at a glance."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Across the corner views it is a competent stone-and-timber mill, but the stray ridge beams, the unreadable wheel and the sparse interior add up, and there is no clear focal moment."
+    }
+  },
+  "cost_usd": 0.149507,
+  "started_at": "2026-10-03T14:30:29-05:00",
+  "finished_at": "2026-10-03T14:30:55-05:00"
+}

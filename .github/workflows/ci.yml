@@ -1,0 +1,118 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      NO_COLOR: "1"
+      TERM: dumb
+      COLUMNS: "200"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pyright
+      - run: uv run baumeister reference --check
+      - run: uv run pytest -m "not paste and not assets and not render and not studio"
+
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NO_COLOR: "1"
+      TERM: dumb
+      COLUMNS: "200"
+      BAUMEISTER_REQUIRE_ASSETS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install
+      - run: uv sync --locked
+      - run: uv run baumeister assets fetch
+      - run: uv run pytest -m assets -v
+
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NO_COLOR: "1"
+      TERM: dumb
+      COLUMNS: "200"
+      BAUMEISTER_REQUIRE_ASSETS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install
+      - run: uv sync --locked
+      - run: uv run baumeister assets fetch
+      - name: Install a virtual X display for headless-gl
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: renderer/.nvmrc
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+      - run: npm ci
+        working-directory: renderer
+      - run: npm run check
+        working-directory: renderer
+      - run: npm test
+        working-directory: renderer
+      - run: npm run render -- fixtures/hut_iso_045.job.json
+        working-directory: renderer
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iso_045
+          path: renderer/out/iso_045.png
+          if-no-files-found: error
+      - run: uv run pytest -m render -v
+        env:
+          BAUMEISTER_REQUIRE_RENDERER: "1"
+      - name: Render the D8 view set of the hut for inspection
+        run: uv run python scripts/render_views.py fixtures/hut.py renderer/out/views --seed 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: views
+          path: renderer/out/views
+          if-no-files-found: error
+
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BAUMEISTER_REQUIRE_STUDIO: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install
+      - run: uv sync --locked
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: renderer/.nvmrc
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+      - run: npm ci && npm run build
+        working-directory: studio
+      - run: uv run playwright install --with-deps chromium
+      - run: uv run pytest -m studio

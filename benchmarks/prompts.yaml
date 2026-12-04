@@ -1,0 +1,23 @@
+# The benchmark set of docs/09-evaluation.md, frozen. New prompts are appended as new entries
+# with new ids and are never edited, reordered or removed, so results stay comparable across
+# phases. An id names the prompt's result directory and never changes.
+- id: stone-cottage
+  prompt: a stone cottage with a mossy roof
+- id: timber-house
+  prompt: a two-story timber-framed house with an attic
+- id: chapel
+  prompt: a small chapel with a bell tower
+- id: blacksmith
+  prompt: a blacksmith's workshop with a chimney
+- id: farmhouse
+  prompt: a farmhouse with an attached barn
+- id: watchtower
+  prompt: a watchtower with an interior spiral stair
+- id: tavern
+  prompt: a tavern with a ground-floor common room and rooms above
+- id: well-house
+  prompt: a well house and a small storage shed
+- id: mill
+  prompt: a mill by a stream, water excluded
+- id: gatehouse
+  prompt: a gatehouse with a walkway

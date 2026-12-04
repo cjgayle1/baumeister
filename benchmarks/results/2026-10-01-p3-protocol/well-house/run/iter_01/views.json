@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "drop": "26.2",
+  "renderer": "0.2.0",
+  "deepslate": "0.27.1",
+  "dimensions": {
+    "width": 21,
+    "height": 13,
+    "length": 11
+  },
+  "blocks": 1127,
+  "materials": {
+    "minecraft:dirt": 444,
+    "minecraft:grass_block": 127,
+    "minecraft:stripped_spruce_log": 94,
+    "minecraft:stone_bricks": 82,
+    "minecraft:deepslate_tile_stairs": 56,
+    "minecraft:spruce_stairs": 56,
+    "minecraft:spruce_planks": 49,
+    "minecraft:spruce_slab": 49,
+    "minecraft:cobblestone": 23,
+    "minecraft:coarse_dirt": 19,
+    "minecraft:spruce_log": 16,
+    "minecraft:stone_brick_slab": 14,
+    "minecraft:dark_oak_stairs": 12,
+    "minecraft:andesite": 10,
+    "minecraft:spruce_fence": 10,
+    "minecraft:deepslate_tiles": 9,
+    "minecraft:mossy_cobblestone": 8,
+    "minecraft:dark_oak_slab": 7,
+    "minecraft:mossy_stone_bricks": 7,
+    "minecraft:dirt_path": 6,
+    "minecraft:oak_log": 6,
+    "minecraft:cracked_stone_bricks": 5,
+    "minecraft:barrel": 4,
+    "minecraft:lantern": 3,
+    "minecraft:glass_pane": 2,
+    "minecraft:gravel": 2,
+    "minecraft:spruce_door": 2,
+    "minecraft:water": 2,
+    "minecraft:composter": 1,
+    "minecraft:iron_chain": 1,
+    "minecraft:water_cauldron": 1
+  },
+  "top_materials": [
+    {
+      "name": "minecraft:dirt",
+      "count": 444
+    },
+    {
+      "name": "minecraft:grass_block",
+      "count": 127
+    },
+    {
+      "name": "minecraft:stripped_spruce_log",
+      "count": 94
+    },
+    {
+      "name": "minecraft:stone_bricks",
+      "count": 82
+    },
+    {
+      "name": "minecraft:deepslate_tile_stairs",
+      "count": 56
+    },
+    {
+      "name": "minecraft:spruce_stairs",
+      "count": 56
+    },
+    {
+      "name": "minecraft:spruce_planks",
+      "count": 49
+    },
+    {
+      "name": "minecraft:spruce_slab",
+      "count": 49
+    },
+    {
+      "name": "minecraft:cobblestone",
+      "count": 23
+    },
+    {
+      "name": "minecraft:coarse_dirt",
+      "count": 19
+    }
+  ],
+  "levels": {
+    "threshold": 0,
+    "derived": true,
+    "signal": [],
+    "levels": [
+      {
+        "floor_y": 2,
+        "plan_y": 3,
+        "cut_y": 9,
+        "standing": 6
+      }
+    ]
+  },
+  "unrendered": [
+    {
+      "name": "minecraft:water",
+      "count": 2
+    }
+  ],
+  "untextured": [],
+  "render": {
+    "atlas_ms": 33,
+    "views_ms": 1254,
+    "total_ms": 1289,
+    "wall_ms": 1666,
+    "retries": [],
+    "drawn": [
+      "iso_045",
+      "iso_135",
+      "iso_225",
+      "iso_315",
+      "top",
+      "cut_y09",
+      "sec_x11_e"
+    ]
+  },
+  "views": {
+    "iso_045": {
+      "file": "renders/iso_045.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 300056,
+      "ms": 323,
+      "cells": 1127
+    },
+    "iso_135": {
+      "file": "renders/iso_135.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 135,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 301554,
+      "ms": 198,
+      "cells": 1127
+    },
+    "iso_225": {
+      "file": "renders/iso_225.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 225,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 296838,
+      "ms": 189,
+      "cells": 1127
+    },
+    "iso_315": {
+      "file": "renders/iso_315.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 315,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 294908,
+      "ms": 189,
+      "cells": 1127
+    },
+    "top": {
+      "file": "renders/top.png",
+      "camera": {
+        "kind": "top",
+        "azimuth": 0,
+        "elevation": 90
+      },
+      "clip": null,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 156882,
+      "ms": 128,
+      "cells": 1127
+    },
+    "cut_y09": {
+      "file": "renders/cut_y09.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 9,
+        "side": null
+      },
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 278259,
+      "ms": 166,
+      "cells": 1023
+    },
+    "sec_x11_e": {
+      "file": "renders/sec_x11_e.png",
+      "camera": {
+        "kind": "section",
+        "azimuth": 90,
+        "elevation": 0
+      },
+      "clip": {
+        "axis": "x",
+        "coordinate": 11,
+        "side": "e"
+      },
+      "pixels": [
+        672,
+        672
+      ],
+      "bytes": 58036,
+      "ms": 61,
+      "cells": 610
+    }
+  }
+}

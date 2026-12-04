@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "drop": "26.2",
+  "renderer": "0.2.0",
+  "deepslate": "0.27.1",
+  "dimensions": {
+    "width": 16,
+    "height": 31,
+    "length": 15
+  },
+  "blocks": 2186,
+  "materials": {
+    "minecraft:cobblestone": 301,
+    "minecraft:spruce_planks": 267,
+    "minecraft:dirt": 225,
+    "minecraft:stone_bricks": 189,
+    "minecraft:spruce_stairs": 179,
+    "minecraft:dark_oak_log": 130,
+    "minecraft:mossy_cobblestone": 124,
+    "minecraft:andesite": 118,
+    "minecraft:cobbled_deepslate": 91,
+    "minecraft:dark_oak_stairs": 68,
+    "minecraft:stone": 67,
+    "minecraft:dark_oak_slab": 65,
+    "minecraft:dark_oak_planks": 55,
+    "minecraft:grass_block": 51,
+    "minecraft:stripped_dark_oak_log": 44,
+    "minecraft:dark_oak_fence": 37,
+    "minecraft:tuff": 35,
+    "minecraft:andesite_slab": 30,
+    "minecraft:cobbled_deepslate_slab": 26,
+    "minecraft:glass_pane": 26,
+    "minecraft:spruce_slab": 17,
+    "minecraft:mossy_stone_bricks": 14,
+    "minecraft:lantern": 12,
+    "minecraft:barrel": 4,
+    "minecraft:wall_torch": 4,
+    "minecraft:fletching_table": 2,
+    "minecraft:red_bed": 2,
+    "minecraft:spruce_door": 2,
+    "minecraft:bell": 1
+  },
+  "top_materials": [
+    {
+      "name": "minecraft:cobblestone",
+      "count": 301
+    },
+    {
+      "name": "minecraft:spruce_planks",
+      "count": 267
+    },
+    {
+      "name": "minecraft:dirt",
+      "count": 225
+    },
+    {
+      "name": "minecraft:stone_bricks",
+      "count": 189
+    },
+    {
+      "name": "minecraft:spruce_stairs",
+      "count": 179
+    },
+    {
+      "name": "minecraft:dark_oak_log",
+      "count": 130
+    },
+    {
+      "name": "minecraft:mossy_cobblestone",
+      "count": 124
+    },
+    {
+      "name": "minecraft:andesite",
+      "count": 118
+    },
+    {
+      "name": "minecraft:cobbled_deepslate",
+      "count": 91
+    },
+    {
+      "name": "minecraft:dark_oak_stairs",
+      "count": 68
+    }
+  ],
+  "levels": {
+    "threshold": 0,
+    "derived": true,
+    "signal": [],
+    "levels": [
+      {
+        "floor_y": 1,
+        "plan_y": 2,
+        "cut_y": 8,
+        "standing": 29
+      },
+      {
+        "floor_y": 13,
+        "plan_y": 14,
+        "cut_y": 19,
+        "standing": 29
+      },
+      {
+        "floor_y": 19,
+        "plan_y": 20,
+        "cut_y": 26,
+        "standing": 41
+      }
+    ]
+  },
+  "unrendered": [],
+  "untextured": [],
+  "render": {
+    "atlas_ms": 37,
+    "views_ms": 1170,
+    "total_ms": 1210,
+    "wall_ms": 1616,
+    "retries": [],
+    "drawn": [
+      "iso_090",
+      "iso_180",
+      "iso_000",
+      "cut_y05",
+      "cut_y11",
+      "sec_x05_e",
+      "sec_x06_e"
+    ]
+  },
+  "views": {
+    "iso_045": {
+      "file": "renders/iso_045.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 200909,
+      "ms": 367,
+      "cells": 2186
+    },
+    "iso_135": {
+      "file": "renders/iso_135.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 135,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 200994,
+      "ms": 243,
+      "cells": 2186
+    },
+    "iso_225": {
+      "file": "renders/iso_225.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 225,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 203532,
+      "ms": 234,
+      "cells": 2186
+    },
+    "iso_315": {
+      "file": "renders/iso_315.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 315,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 204024,
+      "ms": 219,
+      "cells": 2186
+    },
+    "top": {
+      "file": "renders/top.png",
+      "camera": {
+        "kind": "top",
+        "azimuth": 0,
+        "elevation": 90
+      },
+      "clip": null,
+      "pixels": [
+        561,
+        561
+      ],
+      "bytes": 144752,
+      "ms": 118,
+      "cells": 2186
+    },
+    "cut_y08": {
+      "file": "renders/cut_y08.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 8,
+        "side": null
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 325752,
+      "ms": 102,
+      "cells": 890
+    },
+    "cut_y19": {
+      "file": "renders/cut_y19.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 19,
+        "side": null
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 506178,
+      "ms": 133,
+      "cells": 1559
+    },
+    "cut_y26": {
+      "file": "renders/cut_y26.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 26,
+        "side": null
+      },
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 190324,
+      "ms": 207,
+      "cells": 1992
+    },
+    "sec_x08_e": {
+      "file": "renders/sec_x08_e.png",
+      "camera": {
+        "kind": "section",
+        "azimuth": 90,
+        "elevation": 0
+      },
+      "clip": {
+        "axis": "x",
+        "coordinate": 8,
+        "side": "e"
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 201222,
+      "ms": 124,
+      "cells": 1158
+    },
+    "iso_090": {
+      "file": "renders/iso_090.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 90,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 337882,
+      "ms": 329,
+      "cells": 2186
+    },
+    "iso_180": {
+      "file": "renders/iso_180.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 180,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 348157,
+      "ms": 209,
+      "cells": 2186
+    },
+    "iso_000": {
+      "file": "renders/iso_000.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 0,
+        "elevation": 30
+      },
+      "clip": null,
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 348570,
+      "ms": 191,
+      "cells": 2186
+    },
+    "cut_y05": {
+      "file": "renders/cut_y05.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 5,
+        "side": null
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 268036,
+      "ms": 109,
+      "cells": 694
+    },
+    "cut_y11": {
+      "file": "renders/cut_y11.png",
+      "camera": {
+        "kind": "iso",
+        "azimuth": 45,
+        "elevation": 30
+      },
+      "clip": {
+        "axis": "y",
+        "coordinate": 11,
+        "side": null
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 373742,
+      "ms": 115,
+      "cells": 1060
+    },
+    "sec_x05_e": {
+      "file": "renders/sec_x05_e.png",
+      "camera": {
+        "kind": "section",
+        "azimuth": 90,
+        "elevation": 0
+      },
+      "clip": {
+        "axis": "x",
+        "coordinate": 5,
+        "side": "e"
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 184324,
+      "ms": 109,
+      "cells": 647
+    },
+    "sec_x06_e": {
+      "file": "renders/sec_x06_e.png",
+      "camera": {
+        "kind": "section",
+        "azimuth": 90,
+        "elevation": 0
+      },
+      "clip": {
+        "axis": "x",
+        "coordinate": 6,
+        "side": "e"
+      },
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 190765,
+      "ms": 108,
+      "cells": 770
+    }
+  }
+}

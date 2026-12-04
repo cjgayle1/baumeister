@@ -1,0 +1,45 @@
+name: paste
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/baumeister/registry/**"
+      - "src/baumeister/finalize/**"
+      - "src/baumeister/schematic/**"
+      - "src/baumeister/delivery.py"
+      - "fixtures/**"
+      - "tests/test_paste*.py"
+      - ".github/workflows/paste.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  paste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv python install
+      - run: uv sync --locked
+      - run: uv run baumeister assets fetch
+      - name: Install a virtual X display for headless-gl
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: renderer/.nvmrc
+          cache: npm
+          cache-dependency-path: renderer/package-lock.json
+      - run: npm ci
+        working-directory: renderer
+      - run: echo "BAUMEISTER_UID=$(id -u)" >> "$GITHUB_ENV" && echo "BAUMEISTER_GID=$(id -g)" >> "$GITHUB_ENV"
+      - run: uv run pytest -m paste -v
+      - if: always()
+        run: docker compose -f fixtures/server/compose.yaml down

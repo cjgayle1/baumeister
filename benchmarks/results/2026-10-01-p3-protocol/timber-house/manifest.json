@@ -1,0 +1,128 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p3-protocol",
+  "index": 2,
+  "id": "timber-house",
+  "prompt": "a two-story timber-framed house with an attic",
+  "session_prompt": "Build a two-story timber-framed house with an attic as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T16:48:48-05:00",
+  "finished_at": "2026-10-01T16:56:06-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p3-protocol/timber-house",
+  "arm": {
+    "name": "p3-protocol",
+    "sha256": "174bb55eda6ac118c9b2dc7ac854b6989e9be182e4bf65bcd99b35272e4268f6",
+    "protocol": "reference",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "Build a two-story timber-framed house with an attic as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 2.0713779999999997,
+    "wall_clock_seconds": 436.723,
+    "build_count": 4
+  },
+  "delivered": {
+    "run": "20261001-165540-timber-house",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 2,
+    "lint_clean": 8,
+    "raw_share": 0.0,
+    "carve_share": 0.0
+  },
+  "notes": [
+    "blueprints/timber_house.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-165156-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 15,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-165436-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-165512-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-165540-timber-house",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    }
+  ]
+}

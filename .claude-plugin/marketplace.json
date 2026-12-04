@@ -1,0 +1,14 @@
+{
+  "name": "baumeister",
+  "owner": { "name": "Christopher Gayle" },
+  "metadata": {
+    "description": "Minecraft Java Edition structures from text prompts, exported as .schem files"
+  },
+  "plugins": [
+    {
+      "name": "baumeister",
+      "source": "./",
+      "description": "The baumeister skill and its fresh-eyes critic agent for building Minecraft structures; the baumeister CLI itself comes from a checkout, not the plugin."
+    }
+  ]
+}

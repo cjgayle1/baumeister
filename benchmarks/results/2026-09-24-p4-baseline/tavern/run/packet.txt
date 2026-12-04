@@ -1,0 +1,236 @@
+=== query stats
+~/sealed/2026-09-24-p4-baseline/tavern/work/runs/20260924-165650-tavern
+dimensions  width 20, height 20, length 13
+origin      build = blueprint + (3, 1, 2)
+blocks      1722
+levels      3 storeys from 6 rooms
+  level 1   floor y 1, plan y 2, cut y 6, 56 standing, 0 open
+    room 1  56 cells, ceiling y 6, 4 high, 1 door, 7 lights
+  level 2   floor y 6, plan y 7, cut y 11, 41 standing, 3 open
+    room 2  16 cells, ceiling y 11, 4 high, 3 doors, 1 light
+    room 3   5 cells, ceiling y 11, 4 high, 1 door, 2 lights
+    room 4  10 cells, ceiling y 11, 4 high, 1 door, 2 lights
+    room 5  10 cells, ceiling y 11, 4 high, 1 door, 2 lights
+  level 3   floor y 11, plan y 12, cut y 15, 64 standing, 3 open
+    room 6  64 cells, ceiling y 15, 3 high, 0 doors, 2 lights
+materials   40
+  minecraft:dirt                           221
+  minecraft:spruce_planks                  213
+  minecraft:cobblestone                    168
+  minecraft:spruce_stairs                  119
+  minecraft:dark_oak_log                   116
+  minecraft:calcite                        106
+  minecraft:dark_oak_stairs                 73
+  minecraft:stone_bricks                    73
+  minecraft:andesite                        71
+  minecraft:grass_block                     66
+  minecraft:stone                           56
+  minecraft:stripped_dark_oak_log           40
+  minecraft:dark_oak_slab                   39
+  minecraft:cobbled_deepslate               36
+  minecraft:dark_oak_trapdoor               36
+  minecraft:mossy_cobblestone               35
+  minecraft:andesite_slab                   33
+  minecraft:dark_oak_planks                 33
+  minecraft:cobbled_deepslate_slab          31
+  minecraft:glass_pane                      23
+  minecraft:packed_mud                      15
+  minecraft:barrel                          14
+  minecraft:tuff                            13
+  minecraft:lantern                         12
+  minecraft:spruce_slab                     11
+  minecraft:spruce_fence                    10
+  minecraft:mossy_stone_bricks               9
+  minecraft:spruce_door                      8
+  minecraft:moss_block                       7
+  minecraft:podzol                           6
+  minecraft:red_bed                          6
+  minecraft:rooted_dirt                      6
+  minecraft:dark_oak_fence                   4
+  minecraft:candle                           3
+  minecraft:dirt_path                        3
+  minecraft:hay_block                        2
+  minecraft:smoker                           2
+  minecraft:campfire                         1
+  minecraft:spruce_wall_hanging_sign         1
+  minecraft:wall_torch                       1
+top 10
+  minecraft:dirt                  221
+  minecraft:spruce_planks         213
+  minecraft:cobblestone           168
+  minecraft:spruce_stairs         119
+  minecraft:dark_oak_log          116
+  minecraft:calcite               106
+  minecraft:dark_oak_stairs        73
+  minecraft:stone_bricks           73
+  minecraft:andesite               71
+  minecraft:grass_block            66
+oriented    9 of 40 materials, 27 states
+  minecraft:spruce_stairs[facing=north,half=bottom]            45
+  minecraft:spruce_stairs[facing=south,half=bottom]            43
+  minecraft:spruce_stairs[facing=east,half=bottom]             17
+  minecraft:spruce_stairs[facing=west,half=bottom]             14
+  minecraft:dark_oak_log[axis=y]                               80
+  minecraft:dark_oak_log[axis=x]                               27
+  minecraft:dark_oak_log[axis=z]                                9
+  minecraft:dark_oak_stairs[facing=south,half=bottom]          27
+  minecraft:dark_oak_stairs[facing=north,half=bottom]          26
+  minecraft:dark_oak_stairs[facing=north,half=top]              6
+  minecraft:dark_oak_stairs[facing=south,half=top]              6
+  minecraft:dark_oak_stairs[facing=west,half=bottom]            3
+  minecraft:dark_oak_stairs[facing=west,half=top]               3
+  minecraft:dark_oak_stairs[facing=east,half=top]               2
+  minecraft:dark_oak_slab[type=bottom]                         31
+  minecraft:dark_oak_slab[type=top]                             8
+  minecraft:dark_oak_trapdoor[facing=north,half=bottom]        16
+  minecraft:dark_oak_trapdoor[facing=south,half=bottom]        14
+  minecraft:dark_oak_trapdoor[facing=east,half=bottom]          6
+  minecraft:barrel[facing=north]                               11
+  minecraft:barrel[facing=west]                                 3
+  minecraft:spruce_slab[type=bottom]                            8
+  minecraft:spruce_slab[type=top]                               3
+  minecraft:spruce_door[facing=south]                           6
+  minecraft:spruce_door[facing=west]                            2
+  minecraft:red_bed[facing=south]                               4
+  minecraft:red_bed[facing=north]                               2
+=== plan level 1
+~/sealed/2026-09-24-p4-baseline/tavern/work/runs/20260924-165650-tavern
+level 1 of 3, plan_y02
+floor course plan_y01
+plan_y02  20 x 13  x east, z south
+
+    00000000001111111111
+    01234567890123456789
+00  .......f.....f......
+01  ..ffbbbfftbbbjfjf...
+02  ..fffjfqagggagrkf...
+03  ..tf.oo..n.....gj...
+04  ..fj.hh........jf.i.
+05  .fji.pp.......lgc...
+06  .fe.........s.dgc...
+07  .jji.oo.....s.dtt...
+08  ..ft.hh.....s.lfj.i.
+09  ..tg.pp.....s.dtf...
+10  ..jrrjgfimigagrft...
+11  ..jjfbbb...bbbfff...
+12  ....................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                        3
+  b  minecraft:andesite_slab[type=top]                        12
+  c  minecraft:barrel[facing=north]                            2
+  d  minecraft:barrel[facing=west]                             3
+  e  minecraft:campfire[facing=north]                          1
+  f  minecraft:cobbled_deepslate                              27
+  g  minecraft:cobblestone                                    11
+  h  minecraft:dark_oak_fence                                  4
+  i  minecraft:dark_oak_log[axis=y]                            6
+  j  minecraft:mossy_cobblestone                              14
+  k  minecraft:mossy_stone_bricks                              1
+  l  minecraft:smoker[facing=west]                             2
+  m  minecraft:spruce_door[facing=south]                       1
+  n  minecraft:spruce_stairs[facing=east,half=bottom]          1
+  o  minecraft:spruce_stairs[facing=north,half=bottom]         4
+  p  minecraft:spruce_stairs[facing=south,half=bottom]         4
+  q  minecraft:stone                                           1
+  r  minecraft:stone_bricks                                    4
+  s  minecraft:stripped_dark_oak_log[axis=y]                   4
+  t  minecraft:tuff                                            8
+=== plan level 2
+~/sealed/2026-09-24-p4-baseline/tavern/work/runs/20260924-165650-tavern
+level 2 of 3, plan_y07
+floor course plan_y06
+plan_y07  20 x 13  x east, z south
+
+    00000000001111111111
+    01234567890123456789
+00  ....................
+01  ....aaa...aaa.......
+02  ...eccceccccccce....
+03  ...cfblk..j**..c....
+04  ...cf..k...jjj.c....
+05  .pdd...i.m.....c....
+06  .d*okkkkhkkkhkke....
+07  .ddd.....k.....ca...
+08  ...cg....k...g.ca...
+09  ...cgblm.k.nlgbca...
+10  ...eccccceccccce....
+11  .....aaa...aaa......
+12  ....................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 06: 3 cells open
+  a  minecraft:andesite_slab[type=top]                       15
+  b  minecraft:barrel[facing=north]                           3
+  c  minecraft:calcite                                       30
+  d  minecraft:cobblestone                                    6
+  e  minecraft:dark_oak_log[axis=y]                           7
+  f  minecraft:red_bed[facing=north]                          2
+  g  minecraft:red_bed[facing=south]                          4
+  h  minecraft:spruce_door[facing=south]                      2
+  i  minecraft:spruce_door[facing=west]                       1
+  j  minecraft:spruce_fence                                   4
+  k  minecraft:spruce_planks                                 14
+  l  minecraft:spruce_slab[type=top]                          3
+  m  minecraft:spruce_stairs[facing=east,half=bottom]         2
+  n  minecraft:spruce_stairs[facing=west,half=bottom]         1
+  o  minecraft:stone                                          1
+  p  minecraft:stone_bricks                                   1
+=== plan level 3
+~/sealed/2026-09-24-p4-baseline/tavern/work/runs/20260924-165650-tavern
+level 3 of 3, plan_y12
+floor course plan_y11
+plan_y12  20 x 13  x east, z south
+
+    00000000001111111111
+    01234567890123456789
+00  ....................
+01  ..........fjf.......
+02  ..hhpppppmmlppphh...
+03  ...c...........c....
+04  ...c.......nnn.c....
+05  .dda......n**..ei...
+06  .d*q.......nnb.j....
+07  .ddd.........kbei...
+08  ...c........kbbc....
+09  ...c.....l.....c....
+10  ..ggooooo.ooooogm...
+11  ........fjf.........
+12  ....................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 11: 3 cells open
+  a  minecraft:andesite                                           1
+  b  minecraft:barrel[facing=north]                               4
+  c  minecraft:calcite                                            8
+  d  minecraft:cobblestone                                        6
+  e  minecraft:dark_oak_log[axis=y]                               2
+  f  minecraft:dark_oak_planks                                    4
+  g  minecraft:dark_oak_stairs[facing=north,half=bottom]          3
+  h  minecraft:dark_oak_stairs[facing=south,half=bottom]          4
+  i  minecraft:dark_oak_trapdoor[facing=east,half=bottom]         2
+  j  minecraft:glass_pane                                         3
+  k  minecraft:hay_block[axis=y]                                  2
+  l  minecraft:lantern                                            2
+  m  minecraft:moss_block                                         3
+  n  minecraft:spruce_fence                                       6
+  o  minecraft:spruce_stairs[facing=north,half=bottom]           10
+  p  minecraft:spruce_stairs[facing=south,half=bottom]            8
+  q  minecraft:stone                                              1
+=== lint
+~/sealed/2026-09-24-p4-baseline/tavern/work/runs/20260924-165650-tavern
+lint: 0 of 9 checks with findings, 9 clean
+  floating_blocks     clean
+  floor_gaps          clean
+  unsupported_doors   clean
+  unreachable_levels  clean
+  unlit_rooms         clean
+  sealed_rooms        clean
+  off_palette_blocks  clean
+  roof_coverage       clean
+  flat_walls          clean
+raw: 0 of 1722 cells (0.0%), under the 5% ceiling

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 7,
+  "id": "tavern",
+  "prompt": "a tavern with a ground-floor common room and rooms above",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T16:27:46-05:00",
+  "finished_at": "2026-09-24T17:00:49-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/tavern",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a tavern with a ground-floor common room and rooms above",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 120,
+    "cost_usd": 9.5668566,
+    "duration_ms": 1978831
+  },
+  "delivered": {
+    "run": "20260924-165650-tavern",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/tavern.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-163132-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 28,
+      "lint_clean": 6,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-163854-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 7,
+      "lint_clean": 6,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-164325-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-164346-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-164820-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-165219-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 1,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-165247-tavern",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-165650-tavern",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    }
+  ]
+}

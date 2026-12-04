@@ -1,0 +1,297 @@
+{
+  "schema": 2,
+  "clean": 8,
+  "findings": 16,
+  "checks": {
+    "floating_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "floor_gaps": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "unsupported_doors": {
+      "count": 0,
+      "unit": "doors",
+      "first": []
+    },
+    "unreachable_levels": {
+      "count": 0,
+      "unit": "storeys",
+      "first": []
+    },
+    "unlit_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "sealed_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "off_palette_blocks": {
+      "count": 16,
+      "unit": "cells",
+      "first": [
+        {
+          "x": 3,
+          "y": 2,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 1,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 2,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 3,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 4,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 5,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 6,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 7,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 9,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 8,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 10,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 9,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        },
+        {
+          "x": 3,
+          "y": 11,
+          "z": 6,
+          "blueprint": {
+            "x": -3,
+            "y": 10,
+            "z": 3
+          },
+          "detail": "minecraft:ladder"
+        }
+      ]
+    },
+    "roof_coverage": {
+      "count": 0,
+      "unit": "columns",
+      "first": []
+    },
+    "flat_walls": {
+      "count": 0,
+      "unit": "faces",
+      "first": []
+    }
+  },
+  "raw": {
+    "cells": 2251,
+    "raw": 0,
+    "stray": 0,
+    "share": 0.0,
+    "ceiling": 0.05,
+    "over": false,
+    "by_block": [],
+    "first": []
+  },
+  "carve": {
+    "cells": 2251,
+    "carved": 30,
+    "cut": 20,
+    "share": 0.01332741003998223,
+    "by_verb": [
+      {
+        "name": "box",
+        "count": 30
+      }
+    ],
+    "first": [
+      {
+        "x": 5,
+        "y": 16,
+        "z": 6,
+        "blueprint": {
+          "x": -1,
+          "y": 15,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 5,
+        "y": 16,
+        "z": 8,
+        "blueprint": {
+          "x": -1,
+          "y": 15,
+          "z": 5
+        },
+        "detail": "box"
+      },
+      {
+        "x": 3,
+        "y": 17,
+        "z": 6,
+        "blueprint": {
+          "x": -3,
+          "y": 16,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 5,
+        "y": 17,
+        "z": 6,
+        "blueprint": {
+          "x": -1,
+          "y": 16,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 5,
+        "y": 17,
+        "z": 8,
+        "blueprint": {
+          "x": -1,
+          "y": 16,
+          "z": 5
+        },
+        "detail": "box"
+      },
+      {
+        "x": 3,
+        "y": 18,
+        "z": 5,
+        "blueprint": {
+          "x": -3,
+          "y": 17,
+          "z": 2
+        },
+        "detail": "box"
+      },
+      {
+        "x": 5,
+        "y": 18,
+        "z": 5,
+        "blueprint": {
+          "x": -1,
+          "y": 17,
+          "z": 2
+        },
+        "detail": "box"
+      },
+      {
+        "x": 2,
+        "y": 18,
+        "z": 6,
+        "blueprint": {
+          "x": -4,
+          "y": 17,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 6,
+        "y": 18,
+        "z": 6,
+        "blueprint": {
+          "x": 0,
+          "y": 17,
+          "z": 3
+        },
+        "detail": "box"
+      },
+      {
+        "x": 5,
+        "y": 18,
+        "z": 7,
+        "blueprint": {
+          "x": -1,
+          "y": 17,
+          "z": 4
+        },
+        "detail": "box"
+      }
+    ]
+  }
+}

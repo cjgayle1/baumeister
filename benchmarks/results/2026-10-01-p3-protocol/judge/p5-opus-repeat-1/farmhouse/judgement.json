@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus-repeat-1",
+  "repeat_of": "p5-opus",
+  "set": "2026-10-01-p3-protocol",
+  "index": 5,
+  "id": "farmhouse",
+  "prompt": "a farmhouse with an attached barn",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "farmhouse",
+    "run": "20261001-171707-farmhouse",
+    "schematic_sha256": "b7895b8134e8b704280d8ddc5f085c68a5aeb426c392fdc62c7759a0d653b5d1"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "3ef40a1bec33c7fb4eedeb2545cc6408a67259168cdf453e618fb264fd99ac37"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "3c6724967f3cd4e6f050207d421d165870e4c674071caec6272e3d5db01d812e"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "26e6538d1e991792066aae6c09057b7d97a6e17f48e0de77677a08ef279d9168"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "293b94a4bb92b16a96c0649bd008a2263fd873bb3daf031657e115af52166bd2"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "45328e2bf44913ca033bf2e6766bba2c2c85c71d12114155d8b6f4b1bd67cb49"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "da5179ab415bb1b860a30b3b9e78950a74e04a76c8dcd9a33d602c84d307729a"
+    },
+    {
+      "file": "renders/cut_y16.png",
+      "sha256": "7da22c4ca69e82243b115a541e99d3705d85002284aea02c5b36ecf58b41856e"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "3fbb95e8f1ee85e5f2c9ddc2f2532900446b5fe5bc34233603e84f68b4b9b72c"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "8ebd6512fdf46a194aea86fe42b2d89c1021db1c7818762a5437dc66d247955a"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "fd3c8800dc943afedf3e535e42178ae6185ed9bd5ffe77035f1c69afb75a14c1"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "387464c53f14a0c0475b69b76a1a8e9c1b31b4daef094b8d5f49044d866387aa"
+    },
+    {
+      "file": "renders/sec_x15_e.png",
+      "sha256": "1d346a8e81bd22d5a76e7412d3a84a6b1be383bc7673b3344f9ca165bd936356"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "978f9a6b340f1f2b18742c1f9c4fc4ce4b022ea94777a09fc2ec123f0fa1489c"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_315 show a smaller cross-gabled farmhouse with a front porch and a tall external stone chimney set against a longer, taller barn gable. Top confirms the two volumes in a stepped L-free outline across the 29 x 17 footprint."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "The barn's long sides in iso_135 have proud dark oak posts over a cobblestone plinth. However, sec_x15_e shows the barn's gable end as one flat plane of spruce planks with scattered stripped-log patches and nothing standing proud."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The stats show spruce planks for the walls, dark oak stairs for the roof, dark oak log posts and a cobblestone/andesite plinth. Each part reads apart in iso_225, and mossy cobblestone sits at the foot. The calcite gable infill is the one odd note."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The barn's gable has a real overhang at its verges in iso_045. The farmhouse's cross gables in iso_225 and cut_y16 end in raw stepped beams with calcite patches showing between them. Lint lists ten flat runs on the roof faces."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "iso_135 shows the barn's glass_pane windows repeating between posts with trapdoor shutters, and the porch marks the house door. The house's windows in iso_225 are irregularly spaced, and in sec_x15_e the door sits mid-wall on the gable."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "In the level 1 plan the house has a campfire and brick hearth, a crafting table and barrels, and in level 2 it has beds, all reached by ladder. The barn's level 2 is 69 open '*' cells and its ground floor holds only a few fences, hay and a cauldron."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every corner view reads as a timber farmhouse with a chimney and porch, joined to a larger barn with hay bales at its east doorway. That matches the prompt's two nouns at a farm scale."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Across the set it is a competent farm group: the barn is the stronger half, while the farmhouse's cluttered cross-gable roof with exposed calcite in iso_225 is the first fault the eye finds."
+    }
+  },
+  "cost_usd": 0.050769800000000004,
+  "started_at": "2026-10-03T14:32:47-05:00",
+  "finished_at": "2026-10-03T14:33:08-05:00"
+}

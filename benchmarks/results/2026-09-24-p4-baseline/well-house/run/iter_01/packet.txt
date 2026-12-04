@@ -1,0 +1,143 @@
+~/sealed/2026-09-24-p4-baseline/well-house/work/runs/20260924-171656-well-house
+dimensions  width 25, height 16, length 13
+origin      build = blueprint + (2, 5, 2)
+blocks      2296
+levels      1 storey from 1 room
+  level 1   floor y 5, plan y 6, cut y 9, 7 standing, 0 open
+    room 1  7 cells, ceiling y 9, 3 high, 1 door, 1 light
+materials   41
+  minecraft:dirt                        1293
+  minecraft:grass_block                  105
+  minecraft:spruce_stairs                 99
+  minecraft:cobblestone                   93
+  minecraft:dark_oak_log                  70
+  minecraft:dark_oak_stairs               62
+  minecraft:dark_oak_slab                 55
+  minecraft:cobbled_deepslate             49
+  minecraft:stone_bricks                  49
+  minecraft:spruce_planks                 43
+  minecraft:andesite                      41
+  minecraft:mossy_cobblestone             40
+  minecraft:packed_mud                    35
+  minecraft:stripped_dark_oak_log         34
+  minecraft:stone                         29
+  minecraft:cobbled_deepslate_slab        26
+  minecraft:moss_block                    25
+  minecraft:andesite_slab                 18
+  minecraft:dark_oak_trapdoor             18
+  minecraft:mossy_stone_bricks            15
+  minecraft:dirt_path                     14
+  minecraft:spruce_log                    10
+  minecraft:podzol                         8
+  minecraft:tuff                           8
+  minecraft:dark_oak_planks                7
+  minecraft:stone_brick_slab               7
+  minecraft:barrel                         6
+  minecraft:rooted_dirt                    5
+  minecraft:spruce_slab                    5
+  minecraft:coarse_dirt                    4
+  minecraft:hay_block                      3
+  minecraft:iron_chain                     3
+  minecraft:lantern                        3
+  minecraft:wall_torch                     3
+  minecraft:chest                          2
+  minecraft:gravel                         2
+  minecraft:spruce_door                    2
+  minecraft:water_cauldron                 2
+  minecraft:cauldron                       1
+  minecraft:glass_pane                     1
+  minecraft:grindstone                     1
+top 10
+  minecraft:dirt                   1293
+  minecraft:grass_block             105
+  minecraft:spruce_stairs            99
+  minecraft:cobblestone              93
+  minecraft:dark_oak_log             70
+  minecraft:dark_oak_stairs          62
+  minecraft:dark_oak_slab            55
+  minecraft:cobbled_deepslate        49
+  minecraft:stone_bricks             49
+  minecraft:spruce_planks            43
+oriented    8 of 41 materials, 22 states
+  minecraft:spruce_stairs[facing=north,half=bottom]            33
+  minecraft:spruce_stairs[facing=south,half=bottom]            30
+  minecraft:spruce_stairs[facing=west,half=bottom]             22
+  minecraft:spruce_stairs[facing=east,half=bottom]             14
+  minecraft:dark_oak_log[axis=y]                               52
+  minecraft:dark_oak_log[axis=x]                                9
+  minecraft:dark_oak_log[axis=z]                                9
+  minecraft:dark_oak_stairs[facing=west,half=bottom]           19
+  minecraft:dark_oak_stairs[facing=south,half=bottom]          18
+  minecraft:dark_oak_stairs[facing=north,half=bottom]          15
+  minecraft:dark_oak_stairs[facing=east,half=bottom]           10
+  minecraft:dark_oak_slab[type=bottom]                         29
+  minecraft:dark_oak_slab[type=top]                            26
+  minecraft:stripped_dark_oak_log[axis=z]                      20
+  minecraft:stripped_dark_oak_log[axis=x]                      14
+  minecraft:dark_oak_trapdoor[facing=north,half=bottom]         8
+  minecraft:dark_oak_trapdoor[facing=west,half=bottom]          6
+  minecraft:dark_oak_trapdoor[facing=east,half=bottom]          4
+  minecraft:barrel[facing=east]                                 3
+  minecraft:barrel[facing=up]                                   3
+  minecraft:wall_torch[facing=north]                            2
+  minecraft:wall_torch[facing=south]                            1
+~/sealed/2026-09-24-p4-baseline/well-house/work/runs/20260924-171656-well-house
+level 1 of 1, plan_y06
+floor course plan_y05
+plan_y06  25 x 13  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  .......n.................
+01  .tgbbbtsbbbmtm...........
+02  .gsnmmrmhmmssg...........
+03  .tr........dhm...........
+04  .bhq..snsu..ab...imasi.i.
+05  .bsq..sls...ab...mc.kap..
+06  .bmq..ssne..hb..bmc.khp..
+07  dgh.........mt..bac..hp..
+08  .gs..i...i..ng..brf..gp..
+09  .mtgg.....tggg...gf.jgp..
+10  .................iioii.i.
+11  .........................
+12  .........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 05: none open
+  a  minecraft:andesite                                       5
+  b  minecraft:andesite_slab[type=top]                       15
+  c  minecraft:barrel[facing=east]                            3
+  d  minecraft:barrel[facing=up]                              2
+  e  minecraft:cauldron                                       1
+  f  minecraft:chest[facing=east]                             2
+  g  minecraft:cobbled_deepslate                             14
+  h  minecraft:cobblestone                                    7
+  i  minecraft:dark_oak_log[axis=y]                          10
+  j  minecraft:grindstone[face=floor,facing=north]            1
+  k  minecraft:hay_block[axis=y]                              2
+  l  minecraft:iron_chain[axis=y]                             1
+  m  minecraft:mossy_cobblestone                             14
+  n  minecraft:mossy_stone_bricks                             5
+  o  minecraft:spruce_door[facing=south]                      1
+  p  minecraft:spruce_log[axis=x]                             5
+  q  minecraft:spruce_stairs[facing=west,half=bottom]         3
+  r  minecraft:stone                                          3
+  s  minecraft:stone_bricks                                  13
+  t  minecraft:tuff                                           7
+  u  minecraft:water_cauldron                                 1
+~/sealed/2026-09-24-p4-baseline/well-house/work/runs/20260924-171656-well-house
+lint: 0 of 9 checks with findings, 9 clean
+  floating_blocks     clean
+  floor_gaps          clean
+  unsupported_doors   clean
+  unreachable_levels  clean
+  unlit_rooms         clean
+  sealed_rooms        clean
+  off_palette_blocks  clean
+  roof_coverage       clean
+  flat_walls          clean
+raw: 2 of 2296 cells (0.1%), under the 5% ceiling
+  minecraft:iron_chain 2
+  blueprint (5, 0, 3)  build (7, 5, 5)  minecraft:iron_chain
+  blueprint (5, 1, 3)  build (7, 6, 5)  minecraft:iron_chain

@@ -1,0 +1,200 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p3-protocol",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "session_prompt": "Build a stone cottage with a mossy roof as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T16:43:33-05:00",
+  "finished_at": "2026-10-01T16:48:48-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p3-protocol/stone-cottage",
+  "arm": {
+    "name": "p3-protocol",
+    "sha256": "174bb55eda6ac118c9b2dc7ac854b6989e9be182e4bf65bcd99b35272e4268f6",
+    "protocol": "reference",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "Build a stone cottage with a mossy roof as a Minecraft Java Edition structure with the `baumeister` command-line tool.\n\n`reference.md` in this directory documents the building API, the techniques and the commands. `rubric.md` is how the build will be judged.\n\nWrite the blueprint under `blueprints/`, build it with `baumeister build`, look at the renders, use `baumeister query` and `baumeister lint`, and iterate until you are satisfied.\n\nWhen you are done, write `blueprints/<name>.notes.md` with a `## Delivered` heading that names the delivered run, and end your last message with that run's `runs/<name>/final.schem` path.",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 1.6350080000000002,
+    "wall_clock_seconds": 314.326,
+    "build_count": 12
+  },
+  "delivered": {
+    "run": "20261001-164828-stone-cottage",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.0
+  },
+  "notes": [
+    "blueprints/stone_cottage.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-164421-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164514-t-7-1-0",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 8,
+      "lint_clean": 6,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164516-t-9-1-0",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 12,
+      "lint_clean": 6,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164518-t-9-1-1",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 6,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164519-t-9-2-0",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 6,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164545-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 10,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164613-z9",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 11,
+      "lint_clean": 6,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164624-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 6,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164709-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164722-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164815-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-164828-stone-cottage",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    }
+  ]
+}

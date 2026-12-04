@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "stone-cottage",
+    "run": "20260924-131958-stone-cottage",
+    "schematic_sha256": "c3d7ec47bd714d17b1830941001ac214d9933077667d2b27022783abc066c8ce"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "cf07e869377d1fac284ead29513ec9a3cf49b67d9717f442548381ef30272dee"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "c1f55978862778a19ef93b99f69ea4531fca0ce942991456f7ca51fcc148f679"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "8fcb8146ada45b32acfb11a919d12aee41ca63f1d31b84ba863a6fa430f29f4a"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "e79ad6579fd1f57200918a25ea11f5f02a1cd65f27b21e1eeb1d37649436a994"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "3a3e2d8104a8731d1cfc74a2670d9be164ad38ccb869682f5158870bd7f89082"
+    },
+    {
+      "file": "renders/cut_y10.png",
+      "sha256": "047516c906419d0e82b4f8ec0e227b8e432c3961e9e183521f705d7028376cf6"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "2eae73ff48a3beade147d75477acb30e2c47d4777ec5fd6178297553bf0d5ccb"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "f658580cc3413ac6e8419c5c2f6dd65a4a4435b32e5b36b461b4bac2e747a0da"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "9bbb263174a980500dd5f61293aea92dc1466dc222be528eb6e74823ca735534"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "b8647ed3128ab4486e6b3c7c786c725ec6a7dc35c7a7395608897b4cac3d5753"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "d65de0489707b64baadb45687baf23b2c94c7b18fcff8b23f7ea70875468aba5"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "26783c45153a27a56fedadb2167596f07ce6cd1ceea6e73a841bb4c4548a7c4f"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "c67b17357f00af18211940756c9d0e66000ed3b1e48ef2ed34085c2cbd5d529a"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "977021765dc4fa65f4cceb6d26f3d5f9d5f1dc619850119cfe6ff5e084ed3179"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "81dda4ceafa0af8db2d1ec0568a2920d988da7c28ebaf8c8a10dec0c07c66c07"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "In iso_045 and iso_225 a gabled main body carries a front porch gable over the door, a west lean-to with a catslide roof and a stone north chimney stack that clears the ridge, and each one has a clear job."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "Dark oak corner posts, a cobbled deepslate plinth and andesite-slab sills give some relief, but in iso_090 and sec_x10_e the wall itself is a patchy scatter of cobble, stone bricks, andesite, stone and tuff, not one block with a few relatives."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Stone walls, a spruce roof and dark oak frames read apart, but the stats give cobblestone 130, stone_bricks 79, andesite 64 and stone 62 in near-equal shares, so no one block reads as the wall."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "A pitched gable with a dark oak ridge line is the right family, but top and iso_315 show moss blocks set into the slopes as raw steps and an uneven, broken south slope where the porch gable meets it."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_000 shows two windows placed symmetrically either side of a door with log jambs, each with trapdoor shutters, a dark oak lintel and an andesite-slab sill, and the door has a stone step in front."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "Plan level 1 has a campfire hearth at the chimney (row 02), a fence-and-stair table set at x5-7, z7-8 and a crafting table, and plan level 2 has a red bed, barrels and a railed stair opening, so both rooms read for their use."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_045 and iso_135 read as a small stone cottage with a chimney, with moss_block (46) spread over both roof slopes, not as a single patch."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Taken as a whole it is a competent cottage, but the patchy roof with moss blocks stepping out of the slope in iso_315 and the noisy wall mix in iso_090 are among the first things seen."
+    }
+  },
+  "cost_usd": 0.216609,
+  "started_at": "2026-10-03T14:27:09-05:00",
+  "finished_at": "2026-10-03T14:27:38-05:00"
+}

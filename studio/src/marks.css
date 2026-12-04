@@ -1,0 +1,87 @@
+.card-shell { position: relative; min-width: 0; }
+
+.favorite-mark {
+  border: 1px solid var(--control-border);
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: var(--text);
+}
+
+.favorite-mark[aria-pressed="true"], .mark-favorite[aria-pressed="true"] { color: var(--favorite); }
+
+.favorite-icon {
+  font-family: system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .favorite-mark[aria-pressed="false"] { opacity: 0; }
+  .card-shell:hover .favorite-mark, .card-shell:focus-within .favorite-mark { opacity: 1; }
+}
+
+.card-mark-error { display: block; margin-top: 4px; }
+
+.run-marks {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.mark-tags, .mark-tags ul, .mark-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mark-tags ul { padding: 0; margin: 0; list-style: none; }
+.mark-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  padding-inline: 8px 2px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--secondary);
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+
+.mark-tags li button {
+  flex: 0 0 24px;
+  min-height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  font-size: 16px;
+}
+
+.mark-tags li button:hover { background: var(--raised); color: var(--text); }
+
+.mark-form input, .mark-form textarea, .pick-note textarea {
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  color: var(--text);
+  background: var(--surface);
+  font: inherit;
+}
+
+.mark-form input { width: 140px; min-height: 34px; }
+.mark-form label, .pick-note label { display: grid; gap: 4px; width: 100%; color: var(--secondary); }
+.mark-form textarea, .pick-note textarea { width: 100%; resize: vertical; }
+.mark-note p { margin-bottom: 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.mark-status:empty { display: none; }
+.mark-status { font-size: 12px; }
+.run-marks [aria-disabled="true"], .favorite-mark[aria-disabled="true"], .mark-favorite[aria-disabled="true"] {
+  cursor: default;
+  opacity: .65;
+}

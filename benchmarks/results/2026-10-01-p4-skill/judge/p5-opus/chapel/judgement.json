@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 3,
+  "id": "chapel",
+  "prompt": "a small chapel with a bell tower",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "chapel",
+    "run": "20261001-182904-chapel",
+    "schematic_sha256": "9b0595073625e257afc1e1b88d613dca9d4e41ea1162471aa63e32da24aa7b63"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "b28e1913254bc273059edaa167ed1f545cef8c70779446144529dd3b2653dd0a"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "ac9945f605bb51976be80bed919640e8dc74c66419b53a0f5a9b23d0a04ea4f6"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "e894d18d9f49ca8a05de6ff370c9a013861a16f2ca4cc4463f68abccb7359286"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "433463b4b3ac95f7b8b9a528121bd8a86efb154c1cde9f9f89be3059ba268f16"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "aea5b9046eed68c67627c800f16820f4d66152ec54c130848506a4165c6582da"
+    },
+    {
+      "file": "renders/cut_y13.png",
+      "sha256": "0e6724d8873c7425daaf6c719e10061276290da5fff39d0b07fd42d6e6dca10f"
+    },
+    {
+      "file": "renders/cut_y21.png",
+      "sha256": "b0d739ade3f90402fbb440efbb2b91def2ad4b20550aba2d99f196112bbc0860"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "7b4216e3c823725f84b5bb47a590c58a5da07cc5422cdf6e1feb56aca9383292"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "e38723ee8a6a8bd2ab2def94a141564668f9aa4cefe0f3f5306b1b9adc756f93"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "1733fc2d10355933a578c8172ccac61d552121b4847ff07d022bb2636adb08d0"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "84de152b845c24e6c2f605009b644596bd893f92d0d08327e9825968f7ff8620"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "1412cca031ff9bbfdfb23b593830714fb4f34364adc030c94bdd09a70bed62c5"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "ac6620c4d1a1a5379074fb35908a7396754233a3518bd769791bd84d22b5f2c3"
+    },
+    {
+      "file": "renders/iso_270.png",
+      "sha256": "1315b4b54daca460c2ffdb9b301d9e05adbac65ef5b0962faea8f43f7d6a3ad7"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "d7e683bf09aa6ee58d57aa8af9a408594b771bf34d08667941d8ae7ddbdf8477"
+    },
+    {
+      "file": "renders/sec_z12_s.png",
+      "sha256": "106f70a7636826feebd7b7a387ae133d311be02b5fd51f59b3598a70d4287017"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "0a6e1ab5033758baf496d091596c55cfebb932210cddb5a129a5bffeb0e9086b"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "The corner views show a gabled nave, a lower gabled projection at the south end and a tall tower that rises well above the ridge, so the bell tower, porch and nave each have an evident reason to be where they are within a 17x23 footprint that stands 34 high."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "There is real relief, with stone pilasters between the east windows in iso_090, a cobbled-deepslate plinth and a string course on the tower, but iso_180 shows the gable as a patchwork of cobblestone (290) and stone bricks (207) that reads as noise, and lint flags six flat 15-long east faces."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "The stone wall, spruce roof and dark oak frames read apart, and moss sits at the foot, but the wall is split between cobblestone 290 and stone_bricks 207, with tuff, andesite and cobbled deepslate at near-comparable shares, so no single block reads as the wall."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The gable is the right family and has an overhang, and `top` shows a dark oak ridge line, but iso_000 and sec_z12_s show the nave gable lopsided against the tower with raw stepped verges, so the edges look careless."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_090 shows three tall dark-oak-framed windows with stone sills spaced evenly between pilasters, the tower openings in iso_270 stack in line, and the plan's spruce door at row 19 faces south under a porch roof with a step."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan has 20 pews facing a lectern at row 8 with a clear aisle at column 10, and the room has 8 lights, so it reads as a nave; a ladder at column 3 climbs the tower to a room on level 2 that is lit but holds almost nothing."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Every corner view shows a small stone chapel with a nave, plus a bell tower whose belfry holds a bell (bell 1 in the stats) under a hipped cap and cross, at the scale the prompt implies."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The belfry with its bell and cross is a clear focal point in iso_045, but the lopsided nave gable in iso_000 and the patchwork gable face in iso_180 are among the first things seen, so the build is competent but would not be shown off."
+    }
+  },
+  "cost_usd": 0.21333799999999997,
+  "started_at": "2026-10-03T14:28:01-05:00",
+  "finished_at": "2026-10-03T14:28:28-05:00"
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 7,
+  "id": "tavern",
+  "prompt": "a tavern with a ground-floor common room and rooms above",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "tavern",
+    "run": "20261001-201753-tavern",
+    "schematic_sha256": "b90b01ab656eebf29f5a705b907315bc1ac15d7558fdfbed2e74822d1e087de3"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "f9488cc467666b139d08773193684f8b1248aa01dd9988be8ed767ab0349f5b1"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "99031d2b6869ec61ee0cc89bccc8f2ea5b62e3ede7d594cdf640efd4f9885c9b"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "4554add11a79765e5f35c8bb2ca3c956630511bdeb346bcfbf54365ec9340482"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "b374816a4d8d71d860d0f9116bb4ce64c80bacb0243f35cb6636f7d81969ed20"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "6e5f27c45e916d6f1d7ca791b253153ca62ed819c79728d3d4445ba61835d7e5"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "f85ce6295790ede999a6c3a65cf7380d961f0af5c004d2691a8ada24696b1fd1"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "a39dc5709718a8d263fa05b281006117daddaf46c31412058e668d9f092fca54"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "5462493365613f571d503b596fe3353537ed53e1b82350552423fc5e9b1e9962"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "59adaf93a1cfc1df3c90dd0423f7761a349fa22281b5876a2f8257d2c208fc8f"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "b88fd6fe93d93d7e155e97768f233333285d449b581b84b35e7b2ce2a621903e"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "5b15b846d2dc11df18b02ef5ee1e3aad114369bee1d8a803a444fdaed9a851bc"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "9042f721f89ae791e96395713d65d0eb0c9890a2af1fe166c57c1eec4ec5a647"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "924df19bdfeb6d0cf08ae527cba7ab990868cbcf92f8730174f5e97b718c8d72"
+    },
+    {
+      "file": "renders/sec_x10_e.png",
+      "sha256": "f7ebb6c81d939b880fa068201bfcb7b08ab1a620744a9020fb3fe42b77247c1f"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "6a25425e0db19ec273dc6fcf0740b63d27ceaf8750507249ee80d3285d35c138"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 3,
+      "reason": "iso_045 and iso_225 show one gabled box whose only extra volume is the west chimney stack, and its oversized cap is top-heavy against a body 19 wide by 13 long."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "In iso_000 and iso_180, stone piers stand proud of the ground storey, and above them are a dark oak band between storeys, andesite-slab sills, trapdoor shutters and timber posts over calcite infill; the calcite gable in iso_090 is flatter."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Wall, frame and roof read apart, but the roof in top and iso_180 is spruce with random dark oak blotches and loose moss_block squares, and the base mixes seven stone types (cobblestone, stone_bricks, andesite, stone, tuff, cobbled_deepslate and mossy variants) in near-scattered shares."
+    },
+    "roof": {
+      "score": 4,
+      "reason": "In iso_090 and top, the gable overhangs the walls by about a block, has dark oak verges and a dark oak log ridge line, and the chimney meets the slope cleanly with no hole in sec_x10_e."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "In iso_000 and iso_180, three upper windows sit at even spacing above the ground windows with shutters and sills, and the south door (plan level 1, cell 10,10) is marked with a lantern above and a stone step."
+    },
+    "interior": {
+      "score": 4,
+      "reason": "The level 1 plan shows a common room with a campfire hearth, a smoker, barrels and two fence-and-stair table sets; level 2 has a railed stairwell at (12-13,3) and three small rooms, each with a bed, a barrel and a lantern, though the 35-cell landing is mostly empty."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "query stats gives 2 storeys: a ground-floor room with hearth and tables, plus 3 bed-furnished rooms upstairs off a corridor (doors k on the level 2 plan), which is a tavern with rooms above at village-inn scale."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "A competent timber-framed inn, but the blotchy roof with stray moss blocks and the oversized chimney cap in iso_225 and iso_315 are among the first things seen, and no single feature draws the eye."
+    }
+  },
+  "cost_usd": 0.208946,
+  "started_at": "2026-10-03T14:29:48-05:00",
+  "finished_at": "2026-10-03T14:30:14-05:00"
+}

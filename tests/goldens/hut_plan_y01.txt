@@ -1,0 +1,22 @@
+plan_y01  9 x 10  x east, z south
+
+    000000000
+    012345678
+00  .ddd.ddd.
+01  .........
+02  .aaacaaa.
+03  .a.....a.
+04  .a.....a.
+05  .b.....a.
+06  .a.....a.
+07  .a.....b.
+08  .aabaaba.
+09  .........
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 00: none open
+  a  minecraft:cobblestone                   19
+  b  minecraft:mossy_cobblestone              4
+  c  minecraft:oak_door[facing=south]         1
+  d  minecraft:oak_fence                      6

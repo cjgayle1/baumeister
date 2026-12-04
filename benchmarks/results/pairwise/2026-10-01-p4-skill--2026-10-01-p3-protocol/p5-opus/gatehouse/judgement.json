@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "kind": "pairwise",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "sets": {
+    "first": "2026-10-01-p4-skill",
+    "second": "2026-10-01-p3-protocol"
+  },
+  "index": 10,
+  "id": "gatehouse",
+  "prompt": "a gatehouse with a walkway",
+  "status": "judged",
+  "error": null,
+  "winner": "second",
+  "builds": {
+    "first": {
+      "set": "2026-10-01-p4-skill",
+      "result_dir": "gatehouse",
+      "run": "20261001-214227-gatehouse",
+      "schematic_sha256": "e9a71dab7c3ceb141e97ffa4d71f01566509affffcd98fc6d3f3b8a5829b95e2"
+    },
+    "second": {
+      "set": "2026-10-01-p3-protocol",
+      "result_dir": "gatehouse",
+      "run": "20261001-175230-gatehouse",
+      "schematic_sha256": "17ece0d87393b6c084c72c5fcb5b7006201635c007823e969357aff247f72af0"
+    }
+  },
+  "orders": [
+    {
+      "order": 1,
+      "a": "first",
+      "b": "second",
+      "status": "judged",
+      "preferred": "B",
+      "build": "second",
+      "reason": "Build B reads at a glance as a gatehouse: twin roofed towers flank a gravel passage through the middle, a covered walkway joins them over the gate, and crenellated wall-walks run out to each side. Build A looks like a pitched-roof house with a chimney stack and odd bits of battlement, with no clear gate passage and a muddy palette of 44 materials.",
+      "error": null
+    },
+    {
+      "order": 2,
+      "a": "second",
+      "b": "first",
+      "status": "judged",
+      "preferred": "A",
+      "build": "second",
+      "reason": "Build A reads at once as a gatehouse: two towers stand either side of a cobbled gate passage, a covered bridge room spans it, and crenellated wall-walks run off both ends, all in a disciplined palette of stone brick, deepslate and spruce. Build B looks like a gabled house inside ruined walls, with a noisy mix of 44 materials.",
+      "error": null
+    }
+  ],
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-pairwise.md",
+      "sha256": "868298880a48da016590b17b3499e0eeb5044b308b86e4ed0ef71ddf9afde0b1"
+    },
+    "schema_sha256": "32eab7c52ca5955769ce1b9ccf13cb0c34ba27f2032880ceb26f40dbdbaa558b",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "63da5561448137308dcec16eb6e239e15d175c4d53406a1da500cc2a2c398c03"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "first/stats.txt",
+      "sha256": "7931e66a81837cb8736b0e52fc214273d38528e544ac7f8546d247b780a4b6cd"
+    },
+    {
+      "file": "first/plan-level-1.txt",
+      "sha256": "d822e61fd8d3f9dcac6878d4b1764fec45c6ba1f0005e059ad1c96a50f16d22a"
+    },
+    {
+      "file": "first/plan-level-2.txt",
+      "sha256": "313241801b054f8ae90281b7bf1358ca5577d39555eb08ba0ac852fae4874585"
+    },
+    {
+      "file": "first/plan-level-3.txt",
+      "sha256": "d3ce1f139cec87db9bc7196156e896b0a4d84b5775ec24aef6abb339cf77a38e"
+    },
+    {
+      "file": "first/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "first/renders/cut_y06.png",
+      "sha256": "ce6b3e76d5d92b277687a5a2423bf7d9422058faeefb8368f95c81d364b9738b"
+    },
+    {
+      "file": "first/renders/cut_y11.png",
+      "sha256": "42142689a02f30e7c3cbab66da06eb5f2498187a6d326220a91037d9e23f877f"
+    },
+    {
+      "file": "first/renders/cut_y16.png",
+      "sha256": "743e6d3f2aa3b2b79be959eaac1302a920cd80312744fe9d036885c990eb43b6"
+    },
+    {
+      "file": "first/renders/iso_045.png",
+      "sha256": "2e5e3b112f4a76583782e59628099987841ebed26d386338f1f70fa40fb0b178"
+    },
+    {
+      "file": "first/renders/iso_090.png",
+      "sha256": "995fbe4baec594428ec042988050e159f0248c9373427ecb606e5983848d81ee"
+    },
+    {
+      "file": "first/renders/iso_135.png",
+      "sha256": "ed7e36af8d989dae2e2d023ab9c9b25ae7e384efa314a839bf176632d5595abe"
+    },
+    {
+      "file": "first/renders/iso_180.png",
+      "sha256": "7429995a545861310726a66becf90983b19bdacaff31c2e059d7a502e016a643"
+    },
+    {
+      "file": "first/renders/iso_225.png",
+      "sha256": "28de4b8a886cbee1b9a860b16aed7a1af8fb28c2a79afd3308556cdc63cbb7e5"
+    },
+    {
+      "file": "first/renders/iso_315.png",
+      "sha256": "ca551897d6502445127c841fb317a3bd46cd29730454c93a3bbbfaa19bee5b08"
+    },
+    {
+      "file": "first/renders/sec_x16_e.png",
+      "sha256": "6ecc0148f817d66d0b2cfd92d86221dbeb0dccc10a10dd39fc892d9d4732a72f"
+    },
+    {
+      "file": "first/renders/top.png",
+      "sha256": "a7413348ad41e17f2da0a94f7a31eb8e37daa9ec29390dec920d0799206437d1"
+    },
+    {
+      "file": "second/stats.txt",
+      "sha256": "0bda0a6c751171582458b39eb6b99d38d7bbc691281683c18b663cc90f75abfb"
+    },
+    {
+      "file": "second/plan-level-1.txt",
+      "sha256": "00c6caf765c2272fa01a682b045c84fd07a543d88db2cfe600dd7c24ece4772d"
+    },
+    {
+      "file": "second/plan-level-2.txt",
+      "sha256": "3b857767bd44e7a2cdbc5ac41bf6322481a9f355c81ba0a0ed5b4c9ed7a82930"
+    },
+    {
+      "file": "second/plan-level-3.txt",
+      "sha256": "bae982a4abc2d66ebba00d9e8470b30267aec86ac13f5957bef8e6125e924c99"
+    },
+    {
+      "file": "second/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "second/renders/cut_y06.png",
+      "sha256": "0d13c1dd9d08c24bb5a7cd1a725c14b13ab609429d9086419826d6d5e78eb15f"
+    },
+    {
+      "file": "second/renders/cut_y11.png",
+      "sha256": "9497b35e32f8c60a2afc2e5dc559c479ae904a23752437f1ce1b4faba8c83450"
+    },
+    {
+      "file": "second/renders/cut_y16.png",
+      "sha256": "6d876feb2064b0073522574f1b269d0b17f84fd0f3bc58bd0373368bd4213df6"
+    },
+    {
+      "file": "second/renders/iso_045.png",
+      "sha256": "71032ed8785e048b0d3291e6e08cff734fdca0345902d00e4dbf20e3fadec2e4"
+    },
+    {
+      "file": "second/renders/iso_135.png",
+      "sha256": "1a0a8cd87b526e6b37e0126095c336499d01d4403dbbdf3f56e270542428b487"
+    },
+    {
+      "file": "second/renders/iso_225.png",
+      "sha256": "2210be4130c25df25dc88f9423624ca8a408f701840a8cb52f2261953b36a7d0"
+    },
+    {
+      "file": "second/renders/iso_315.png",
+      "sha256": "121f054e1985701262cac06cb891b585e618ff246e2266a01f2a44c63faf485f"
+    },
+    {
+      "file": "second/renders/sec_x22_e.png",
+      "sha256": "c663e87a148d3ee76481ad4c2684e3104c86fedf8b52a2b1072906a77a3a86d4"
+    },
+    {
+      "file": "second/renders/top.png",
+      "sha256": "671321d633fe534fa972bcbc2f4d02ce1019784a7a658d8f941f3fa22b877696"
+    }
+  ],
+  "cost_usd": 0.44782239999999995,
+  "started_at": "2026-10-03T14:30:05-05:00",
+  "finished_at": "2026-10-03T14:30:20-05:00"
+}

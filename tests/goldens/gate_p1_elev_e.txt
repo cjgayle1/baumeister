@@ -1,0 +1,17 @@
+elev_e  18 x 2  z north, y down
+
+    111111110000000000
+    765432109876543210
+01  b............h....
+00  b..eg.df..a..a..cc
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  a  minecraft:cobblestone_wall                             2
+  b  minecraft:oak_door[facing=south]                       2
+  c  minecraft:oak_fence                                    2
+  d  minecraft:oak_stairs[facing=east,half=bottom]          1
+  e  minecraft:oak_stairs[facing=east,half=top]             1
+  f  minecraft:oak_stairs[facing=north,half=bottom]         1
+  g  minecraft:oak_stairs[facing=north,half=top]            1
+  h  minecraft:stone                                        1

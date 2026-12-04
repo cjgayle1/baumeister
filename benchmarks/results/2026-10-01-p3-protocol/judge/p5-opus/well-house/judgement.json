@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p3-protocol",
+  "index": 8,
+  "id": "well-house",
+  "prompt": "a well house and a small storage shed",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p3-protocol",
+    "result_dir": "well-house",
+    "run": "20261001-173538-well-house",
+    "schematic_sha256": "c015b8e8aba6fc23e784f85448bf8aa374d2718c232eaaeb357b3e9d1f6ae34b"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "d6afd088c7ee788c9bdf7f2c12a65ef2f91c37de53a0e35a2ef69814c1a460a0"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "e7b5ced02860f7efd33ef0734df664addc483ded9ebfd04c7764f60dfbf263ff"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "924a99e0dc7405414c7c6f87f4a4a80866e49409138da1ab14946330643b90a3"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "e19d6e6d2cf53a8a8dfbf0767edc67597edefbabe2b0f62bf4ce96ed33a82558"
+    },
+    {
+      "file": "renders/cut_y09.png",
+      "sha256": "f39d97d3e04ab83da3f91fca6dab50a508634f972352b729af13de82daf1030c"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "4f0256e67886d7d3aa5f7e1b26cbed4eb8f844778274c918a23d7af88762a1ea"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "15e7aa766c1301f1441b54a6d8aed1ad1c9e76ff05066b4e32d4f4179be12a3a"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "afb7d7be07683996e011e0846354f6ee9272852281f158005df06b1f6bf0cf3f"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "3ec5809d98a99a3f06a1a0cb58ea0163365db1dc3ebdee025e50b9ce1106e7c4"
+    },
+    {
+      "file": "renders/sec_x11_e.png",
+      "sha256": "d1d4357b5cb3c608bfa43f0f2fb3ab739d519dc17639d1992753ea5a265a531d"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "5993beb207c0de6c64226f5a9e760dfddb94b15962ad949c520dc383ba7d1f92"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 3,
+      "reason": "In iso_045 and iso_225 the two volumes are a well house on timber posts and a shed with a lean-to outshot on its east side; nothing breaks either roofline, and the well house roof looks heavy for its 7x7 stone ring in plan rows 02–08."
+    },
+    "depth": {
+      "score": 3,
+      "reason": "Spruce posts stand proud of the stone-brick ring in sec_x11_e and the shed has log corners, but the cobblestone gable is a single plane and lint flags a 9-long west roof face at one depth."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Stone bricks, spruce, deepslate tile and dark oak trim read apart in iso_135, but the moss patches sit at the top of the gable in iso_045, where damp would not put them, and lint marks the well water at build (5,0,5) as off-palette."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "Both are proper gables with stair verges and some overhang in iso_315, and top shows a ridge strip, but cut_y09 shows an open hole in the cobble gable and lint finds the west roof face flat at one depth."
+    },
+    "openings": {
+      "score": 3,
+      "reason": "The shed has one west-facing spruce door at plan cell (13,5) and only two glass panes punched into the plank wall in iso_135, with no sills or lintels and no rhythm."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The single 6-cell room in stats has one light, and the plan fills it with barrels at cells (16,4)–(16,6), which reads as storage but leaves little floor clear; the well house's interior is just the open shaft '*' at (5,5)."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "iso_045 shows a stone-ringed well under a gabled timber canopy, with a cauldron beside it, next to a small plank shed holding barrels, and both nouns read at a glance at a believable scale."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The pair is competent and coherent in iso_225, but the hole in the gable, the moss misplaced at the peak and the punched shed openings add up, leaving no focal detail."
+    }
+  },
+  "cost_usd": 0.13359600000000002,
+  "started_at": "2026-10-03T14:30:07-05:00",
+  "finished_at": "2026-10-03T14:30:29-05:00"
+}

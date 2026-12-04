@@ -1,0 +1,20 @@
+elev_w  10 x 5  z south, y down
+
+    0000000000
+    0123456789
+04  .hfffffffg
+03  ..aaaaaaa.
+02  ..accbaaa.
+01  d.aaacaaa.
+00  eeeeeeeee.
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  a  minecraft:cobblestone                                 17
+  b  minecraft:glass_pane                                   1
+  c  minecraft:mossy_cobblestone                            3
+  d  minecraft:oak_fence                                    1
+  e  minecraft:oak_planks                                   9
+  f  minecraft:oak_stairs[facing=east,half=bottom]          7
+  g  minecraft:oak_stairs[facing=north,half=bottom]         1
+  h  minecraft:oak_stairs[facing=south,half=bottom]         1

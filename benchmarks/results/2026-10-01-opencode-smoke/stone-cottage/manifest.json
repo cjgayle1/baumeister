@@ -1,0 +1,102 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-opencode-smoke",
+  "index": 1,
+  "id": "stone-cottage",
+  "prompt": "a stone cottage with a mossy roof",
+  "session_prompt": "a stone cottage with a mossy roof",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T17:57:45-05:00",
+  "finished_at": "2026-10-01T18:56:41-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-opencode-smoke/stone-cottage",
+  "arm": {
+    "name": "opencode-smoke",
+    "sha256": null,
+    "protocol": "skill",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "note": "Hand-run smoke of P5 step 10, not a runner arm: baumeister init --opencode on the p4-skill set's wheel."
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "2026-10-01-p4-skill set's dist",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "opencode",
+    "opencode_version": "1.18.33",
+    "model": "zai-coding-plan/glm-5.3-flash",
+    "argv": [
+      "opencode",
+      "run",
+      "a stone cottage with a mossy roof",
+      "--model",
+      "zai-coding-plan/glm-5.3-flash"
+    ],
+    "env": {
+      "OPENCODE_DISABLE_CLAUDE_CODE": "1",
+      "OPENCODE_EXPERIMENTAL_OUTPUT_TOKEN_MAX": "131072"
+    },
+    "timeout_seconds": 10800.0
+  },
+  "seal": {
+    "name": "opencode-hand",
+    "note": "Sealed directory under /var/tmp, OpenCode's Claude Code compatibility off; no probe. The global opencode.json holds only local provider definitions."
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "cost_usd": null,
+    "billing": "subscription",
+    "wall_clock_seconds": 3536.0,
+    "build_count": 3,
+    "attempt": 3,
+    "earlier_attempts": "attempts/: two attempts at OpenCode's default 32000-token output cap ended with no build, each after about 32000 reasoning tokens on one turn (finish reason length)."
+  },
+  "delivered": {
+    "run": "20261001-185459-mossy-stone-cottage",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.005339435545385202
+  },
+  "notes": [
+    "blueprints/mossy-stone-cottage.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-183225-mossy-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 7,
+      "lint_clean": 7,
+      "raw_share": 0.0,
+      "carve_share": 0.0015698587127158557
+    },
+    {
+      "run": "20261001-185020-mossy-stone-cottage",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.005311077389984826
+    },
+    {
+      "run": "20261001-185459-mossy-stone-cottage",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.005339435545385202
+    }
+  ]
+}

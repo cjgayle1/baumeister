@@ -1,0 +1,114 @@
+~/sealed/2026-09-24-p4-baseline/chapel/work/runs/20260924-144237-chapel
+level 1 of 3, plan_y02
+floor course plan_y01
+plan_y02  25 x 14  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  .........................
+01  ........o...mo..o........
+02  ......ccipcpddpcohc......
+03  ......coomaaddadoipbbbpc.
+04  ......ch.l.l.l..geoodoop.
+05  ......pp.l.l.l......nodb.
+06  .hcchpph............nodb.
+07  .cohhiip.l.l.l......nphb.
+08  .baf...j.l.l.l...ehekeih.
+09  .ba...doodaapdooihc...pc.
+10  .bd...ohihchchccccc......
+11  .coekeoho...h...i........
+12  .cp...hp.................
+13  .........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 01: none open
+  a  minecraft:andesite                                       7
+  b  minecraft:andesite_slab[type=top]                        9
+  c  minecraft:cobbled_deepslate                             22
+  d  minecraft:cobblestone                                   12
+  e  minecraft:dark_oak_log[axis=y]                           6
+  f  minecraft:ladder[facing=east]                            1
+  g  minecraft:lectern[facing=west]                           1
+  h  minecraft:mossy_cobblestone                             18
+  i  minecraft:mossy_stone_bricks                             8
+  j  minecraft:spruce_door[facing=east]                       1
+  k  minecraft:spruce_door[facing=south]                      2
+  l  minecraft:spruce_stairs[facing=west,half=bottom]        12
+  m  minecraft:stone                                          2
+  n  minecraft:stone_brick_slab[type=bottom]                  3
+  o  minecraft:stone_bricks                                  22
+  p  minecraft:tuff                                          16
+~/sealed/2026-09-24-p4-baseline/chapel/work/runs/20260924-144237-chapel
+level 2 of 3, plan_y08
+floor course plan_y07
+plan_y08  25 x 14  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  .........................
+01  ............cc...........
+02  ........i...ic..i........
+03  .......iidddcdddiigggggg.
+04  .......c*********cc...c..
+05  .......c*********cc***c..
+06  ...bbb.c*********ch***a..
+07  ..iiciia*********cc***c..
+08  ..ce*.aa*********cc...a..
+09  ..c...ciidddcdddiigggggg.
+10  ..c..fa.i...i...i........
+11  ..iicii..................
+12  ...bbb...................
+13  .........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 07: 55 cells open
+  a  minecraft:andesite                        6
+  b  minecraft:andesite_slab[type=top]         6
+  c  minecraft:cobblestone                    26
+  d  minecraft:dark_oak_log[axis=x]           12
+  e  minecraft:ladder[facing=east]             1
+  f  minecraft:lantern                         1
+  g  minecraft:spruce_planks                  12
+  h  minecraft:stone                           1
+  i  minecraft:stone_bricks                   22
+~/sealed/2026-09-24-p4-baseline/chapel/work/runs/20260924-144237-chapel
+level 3 of 3, plan_y14
+floor course plan_y13
+plan_y14  25 x 14  x east, z south
+
+    0000000000111111111122222
+    0123456789012345678901234
+00  .........................
+01  ............nc...........
+02  ............ca...........
+03  ......glllllllllllg......
+04  .......c*********c.......
+05  .......m*********d.......
+06  .......c*********heeeeee.
+07  ..nncnnc*********d.......
+08  .bci*.mb*********c.......
+09  .bc...cbkkkkkkkkkkf......
+10  .bn..jcb.................
+11  ..nnann..................
+12  .........................
+13  .........................
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 13: 46 cells open
+  a  minecraft:andesite                                          2
+  b  minecraft:andesite_slab[type=top]                           6
+  c  minecraft:cobblestone                                      12
+  d  minecraft:dark_oak_log[axis=y]                              2
+  e  minecraft:dark_oak_slab[type=bottom]                        6
+  f  minecraft:dark_oak_stairs[facing=north,half=bottom]         1
+  g  minecraft:dark_oak_stairs[facing=south,half=bottom]         2
+  h  minecraft:glass_pane                                        1
+  i  minecraft:ladder[facing=east]                               1
+  j  minecraft:lantern                                           1
+  k  minecraft:spruce_stairs[facing=north,half=bottom]          10
+  l  minecraft:spruce_stairs[facing=south,half=bottom]          11
+  m  minecraft:stone                                             2
+  n  minecraft:stone_bricks                                     10

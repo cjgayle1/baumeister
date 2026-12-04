@@ -1,0 +1,164 @@
+{
+  "schema": 2,
+  "set": "2026-10-01-p4-skill",
+  "index": 4,
+  "id": "blacksmith",
+  "prompt": "a blacksmith's workshop with a chimney",
+  "session_prompt": "a blacksmith's workshop with a chimney",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-10-01T18:32:34-05:00",
+  "finished_at": "2026-10-01T18:58:39-05:00",
+  "sealed_dir": "/var/tmp/baumeister-sealed/2026-10-01-p4-skill/blacksmith",
+  "arm": {
+    "name": "p4-skill",
+    "sha256": "0ef3490e2fbbe4e84f8dcc27baeb379bc051db29dce1afee105ca3cbb69b4733",
+    "protocol": "skill",
+    "ref": "HEAD",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c"
+  },
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "a7ef61d086766c04731a76bf309b74b1d80f3840995c204078fd63eeaa16716f",
+    "wheel_source": "built",
+    "commit": "be4bdf48626af22e558f111a06f15bf573269c8c",
+    "dirty": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "claude_version": "2.1.287 (Claude Code)",
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "argv": [
+      "claude",
+      "-p",
+      "a blacksmith's workshop with a chimney",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json",
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "extra_args": [],
+    "timeout_seconds": 10800.0,
+    "session_id": null,
+    "transcript": null
+  },
+  "seal": {
+    "name": "project-settings-only",
+    "flags": [
+      "--setting-sources",
+      "project",
+      "--strict-mcp-config",
+      "--settings",
+      "{\"autoMemoryEnabled\":false}"
+    ],
+    "probe": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "cost_usd": 7.925744000000001,
+    "wall_clock_seconds": 1564.838,
+    "build_count": 8
+  },
+  "delivered": {
+    "run": "20261001-185607-blacksmith",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0,
+    "carve_share": 0.0
+  },
+  "notes": [
+    "blueprints/blacksmith.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20261001-183534-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 20,
+      "lint_clean": 5,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-184108-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 3,
+      "lint_clean": 8,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-184449-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-184719-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-184738-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-185018-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-185321-blacksmith",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    },
+    {
+      "run": "20261001-185607-blacksmith",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0,
+      "carve_share": 0.0
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "kind": "pairwise",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "sets": {
+    "first": "2026-10-01-p4-skill",
+    "second": "2026-10-01-p3-protocol"
+  },
+  "index": 7,
+  "id": "tavern",
+  "prompt": "a tavern with a ground-floor common room and rooms above",
+  "status": "judged",
+  "error": null,
+  "winner": "second",
+  "builds": {
+    "first": {
+      "set": "2026-10-01-p4-skill",
+      "result_dir": "tavern",
+      "run": "20261001-201753-tavern",
+      "schematic_sha256": "b90b01ab656eebf29f5a705b907315bc1ac15d7558fdfbed2e74822d1e087de3"
+    },
+    "second": {
+      "set": "2026-10-01-p3-protocol",
+      "result_dir": "tavern",
+      "run": "20261001-173024-tavern",
+      "schematic_sha256": "331b81059b72affbd5469495d7b9ef03fc02eb9f1ce9ac5dd3bc407e86119abb"
+    }
+  },
+  "orders": [
+    {
+      "order": 1,
+      "a": "first",
+      "b": "second",
+      "status": "judged",
+      "preferred": "B",
+      "build": "second",
+      "reason": "B's cross-gabled roof with dormers and a brick-capped chimney gives a ranked composition, and its six bedrooms upstairs above a common room set with tables make the tavern read better than A's plain single gable over three rooms.",
+      "error": null
+    },
+    {
+      "order": 2,
+      "a": "second",
+      "b": "first",
+      "status": "judged",
+      "preferred": "A",
+      "build": "second",
+      "reason": "A's cross-gabled roof with dormers and its six furnished bedrooms off a central corridor (level 2 plan) read more clearly as a tavern with rooms above than B's single gable box with three small rooms above.",
+      "error": null
+    }
+  ],
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-pairwise.md",
+      "sha256": "868298880a48da016590b17b3499e0eeb5044b308b86e4ed0ef71ddf9afde0b1"
+    },
+    "schema_sha256": "32eab7c52ca5955769ce1b9ccf13cb0c34ba27f2032880ceb26f40dbdbaa558b",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "f9488cc467666b139d08773193684f8b1248aa01dd9988be8ed767ab0349f5b1"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "first/stats.txt",
+      "sha256": "99031d2b6869ec61ee0cc89bccc8f2ea5b62e3ede7d594cdf640efd4f9885c9b"
+    },
+    {
+      "file": "first/plan-level-1.txt",
+      "sha256": "4554add11a79765e5f35c8bb2ca3c956630511bdeb346bcfbf54365ec9340482"
+    },
+    {
+      "file": "first/plan-level-2.txt",
+      "sha256": "b374816a4d8d71d860d0f9116bb4ce64c80bacb0243f35cb6636f7d81969ed20"
+    },
+    {
+      "file": "first/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "first/renders/cut_y06.png",
+      "sha256": "6e5f27c45e916d6f1d7ca791b253153ca62ed819c79728d3d4445ba61835d7e5"
+    },
+    {
+      "file": "first/renders/cut_y11.png",
+      "sha256": "f85ce6295790ede999a6c3a65cf7380d961f0af5c004d2691a8ada24696b1fd1"
+    },
+    {
+      "file": "first/renders/iso_000.png",
+      "sha256": "a39dc5709718a8d263fa05b281006117daddaf46c31412058e668d9f092fca54"
+    },
+    {
+      "file": "first/renders/iso_045.png",
+      "sha256": "5462493365613f571d503b596fe3353537ed53e1b82350552423fc5e9b1e9962"
+    },
+    {
+      "file": "first/renders/iso_090.png",
+      "sha256": "59adaf93a1cfc1df3c90dd0423f7761a349fa22281b5876a2f8257d2c208fc8f"
+    },
+    {
+      "file": "first/renders/iso_135.png",
+      "sha256": "b88fd6fe93d93d7e155e97768f233333285d449b581b84b35e7b2ce2a621903e"
+    },
+    {
+      "file": "first/renders/iso_180.png",
+      "sha256": "5b15b846d2dc11df18b02ef5ee1e3aad114369bee1d8a803a444fdaed9a851bc"
+    },
+    {
+      "file": "first/renders/iso_225.png",
+      "sha256": "9042f721f89ae791e96395713d65d0eb0c9890a2af1fe166c57c1eec4ec5a647"
+    },
+    {
+      "file": "first/renders/iso_315.png",
+      "sha256": "924df19bdfeb6d0cf08ae527cba7ab990868cbcf92f8730174f5e97b718c8d72"
+    },
+    {
+      "file": "first/renders/sec_x10_e.png",
+      "sha256": "f7ebb6c81d939b880fa068201bfcb7b08ab1a620744a9020fb3fe42b77247c1f"
+    },
+    {
+      "file": "first/renders/top.png",
+      "sha256": "6a25425e0db19ec273dc6fcf0740b63d27ceaf8750507249ee80d3285d35c138"
+    },
+    {
+      "file": "second/stats.txt",
+      "sha256": "6d98b7e6d3bfb0fd02d95eafc95e3ec92e6f4874e1239310bceb1e37b225efcc"
+    },
+    {
+      "file": "second/plan-level-1.txt",
+      "sha256": "bf5f3ef1adeaea4bc53d9607a7391246c1dd4cb094de1b6e8d45baa3d6f3eb31"
+    },
+    {
+      "file": "second/plan-level-2.txt",
+      "sha256": "8d683be34c9c372df91897763cdc9443630206f12da202d35edfa3d162e90f60"
+    },
+    {
+      "file": "second/plan-level-3.txt",
+      "sha256": "f593cdab80ad7c9802c90e7777256263b59a76de01a1b40d1afda78dce33e4a2"
+    },
+    {
+      "file": "second/lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "second/renders/cut_y06.png",
+      "sha256": "1ecaa82504262e9597e9b53d4c5ac231ded9154ed21a1ec9552aa0c775e55fba"
+    },
+    {
+      "file": "second/renders/cut_y10.png",
+      "sha256": "186c9a042b1c9f4bc637f2b3a97e40be65c9c905f8a5162f4e59c64291f7ccda"
+    },
+    {
+      "file": "second/renders/cut_y16.png",
+      "sha256": "0ca6331d5217baac6ff3b1da5b4fbd453c9adbdbef73fbccb7ef893edbd20062"
+    },
+    {
+      "file": "second/renders/iso_045.png",
+      "sha256": "93730eec71af285d0d600fb21b5696c440262a67d892945ec8c97fd939cd70b7"
+    },
+    {
+      "file": "second/renders/iso_135.png",
+      "sha256": "70b7ce665e32b782d73bef27398c4b4ab366cfe645032951827b7ae434be373b"
+    },
+    {
+      "file": "second/renders/iso_225.png",
+      "sha256": "dfe8f39a39bd5b171f6789e349fafb320f06e15f2a7bf33941eac154c485128b"
+    },
+    {
+      "file": "second/renders/iso_315.png",
+      "sha256": "277882816d012e10ae2e20881c4131ebf015a64c0a47ea6a0b4c1237ef17ecde"
+    },
+    {
+      "file": "second/renders/sec_x11_e.png",
+      "sha256": "ae364f162e8b05bfe7bf53a064c432c30e7a59d27a4dcc9dfd8faf4be1d5aa1f"
+    },
+    {
+      "file": "second/renders/top.png",
+      "sha256": "16db51c6b5c7403565bf4e2f1974151919b3404026c36ce668c44b3373829691"
+    }
+  ],
+  "cost_usd": 0.5241864,
+  "started_at": "2026-10-03T14:29:11-05:00",
+  "finished_at": "2026-10-03T14:29:28-05:00"
+}

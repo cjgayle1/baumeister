@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "clean": 9,
+  "findings": 0,
+  "checks": {
+    "floating_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "floor_gaps": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "unsupported_doors": {
+      "count": 0,
+      "unit": "doors",
+      "first": []
+    },
+    "unreachable_levels": {
+      "count": 0,
+      "unit": "storeys",
+      "first": []
+    },
+    "unlit_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "sealed_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "off_palette_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "roof_coverage": {
+      "count": 0,
+      "unit": "columns",
+      "first": []
+    },
+    "flat_walls": {
+      "count": 0,
+      "unit": "faces",
+      "first": []
+    }
+  },
+  "raw": {
+    "cells": 2296,
+    "raw": 2,
+    "stray": 0,
+    "share": 0.0008710801393728223,
+    "ceiling": 0.05,
+    "over": false,
+    "by_block": [
+      {
+        "name": "minecraft:iron_chain",
+        "count": 2
+      }
+    ],
+    "first": [
+      {
+        "x": 7,
+        "y": 5,
+        "z": 5,
+        "blueprint": {
+          "x": 5,
+          "y": 0,
+          "z": 3
+        },
+        "detail": "minecraft:iron_chain"
+      },
+      {
+        "x": 7,
+        "y": 6,
+        "z": 5,
+        "blueprint": {
+          "x": 5,
+          "y": 1,
+          "z": 3
+        },
+        "detail": "minecraft:iron_chain"
+      }
+    ]
+  }
+}

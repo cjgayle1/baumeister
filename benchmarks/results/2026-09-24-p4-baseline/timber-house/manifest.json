@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 2,
+  "id": "timber-house",
+  "prompt": "a two-story timber-framed house with an attic",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T13:32:29-05:00",
+  "finished_at": "2026-09-24T14:10:21-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/timber-house",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a two-story timber-framed house with an attic",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 76,
+    "cost_usd": 8.2127234,
+    "duration_ms": 2267055
+  },
+  "delivered": {
+    "run": "20260924-140516-timber-house",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 0,
+    "lint_clean": 9,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/timber-house.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-133700-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 9,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-134259-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-134825-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 2,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-134915-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-135456-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 3,
+      "lint_clean": 6,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-135512-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-140036-timber-house",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-140516-timber-house",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 0,
+      "lint_clean": 9,
+      "raw_share": 0.0
+    }
+  ]
+}

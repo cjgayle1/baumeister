@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "set": "2026-09-24-p4-baseline",
+  "index": 4,
+  "id": "blacksmith",
+  "prompt": "a blacksmith's workshop with a chimney",
+  "status": "delivered",
+  "error": null,
+  "started_at": "2026-09-24T14:45:42-05:00",
+  "finished_at": "2026-09-24T15:18:45-05:00",
+  "sealed_dir": "~/sealed/2026-09-24-p4-baseline/blacksmith",
+  "baumeister": {
+    "wheel": "baumeister-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "e39a6f88c6138264046b71969138c88a54e40cc2f1f021c5561dc1d47b1d09e6",
+    "commit": "4344f3cf3327624cec783cdeac6512e3bbc7d08c",
+    "dirty": true
+  },
+  "harness": {
+    "claude_version": "2.1.281 (Claude Code)",
+    "model": "opus",
+    "argv": [
+      "claude",
+      "-p",
+      "a blacksmith's workshop with a chimney",
+      "--model",
+      "opus",
+      "--permission-mode",
+      "bypassPermissions",
+      "--output-format",
+      "json"
+    ],
+    "session_id": null,
+    "transcript": null
+  },
+  "session": {
+    "exit_code": 0,
+    "timed_out": false,
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 142,
+    "cost_usd": 9.3088698,
+    "duration_ms": 1979311
+  },
+  "delivered": {
+    "run": "20260924-150805-smithy",
+    "chosen_by": "session",
+    "schematic": "run/final.schem",
+    "lint": "run/iter_01/lint.json",
+    "blueprint": "run/iter_01/blueprint.py",
+    "lint_findings": 4,
+    "lint_clean": 8,
+    "raw_share": 0.0
+  },
+  "notes": [
+    "blueprints/smithy.notes.md"
+  ],
+  "builds": [
+    {
+      "run": "20260924-144820-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 11,
+      "lint_clean": 7,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-145339-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-145705-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 5,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-150004-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-150432-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-150805-smithy",
+      "collected": true,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-151140-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    },
+    {
+      "run": "20260924-151525-smithy",
+      "collected": false,
+      "final_schem": true,
+      "lint_findings": 4,
+      "lint_clean": 8,
+      "raw_share": 0.0
+    }
+  ]
+}

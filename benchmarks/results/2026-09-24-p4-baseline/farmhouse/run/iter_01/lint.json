@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "clean": 8,
+  "findings": 18,
+  "checks": {
+    "floating_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "floor_gaps": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "unsupported_doors": {
+      "count": 0,
+      "unit": "doors",
+      "first": []
+    },
+    "unreachable_levels": {
+      "count": 0,
+      "unit": "storeys",
+      "first": []
+    },
+    "unlit_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "sealed_rooms": {
+      "count": 0,
+      "unit": "rooms",
+      "first": []
+    },
+    "off_palette_blocks": {
+      "count": 0,
+      "unit": "cells",
+      "first": []
+    },
+    "roof_coverage": {
+      "count": 0,
+      "unit": "columns",
+      "first": []
+    },
+    "flat_walls": {
+      "count": 18,
+      "unit": "faces",
+      "first": [
+        {
+          "x": 14,
+          "y": 2,
+          "z": 1,
+          "blueprint": {
+            "x": 11,
+            "y": 1,
+            "z": -3
+          },
+          "detail": "north roof face, 13 long at depth 1"
+        },
+        {
+          "x": 26,
+          "y": 2,
+          "z": 1,
+          "blueprint": {
+            "x": 23,
+            "y": 1,
+            "z": -3
+          },
+          "detail": "east roof face, 15 long at depth 1"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 3,
+          "blueprint": {
+            "x": -1,
+            "y": 1,
+            "z": -1
+          },
+          "detail": "north roof face, 12 long at depth 3"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "z": 1,
+          "blueprint": {
+            "x": 12,
+            "y": 4,
+            "z": -3
+          },
+          "detail": "north fill face, 11 long at depth 1"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "z": 1,
+          "blueprint": {
+            "x": 12,
+            "y": 8,
+            "z": -3
+          },
+          "detail": "north fill face, 12 long at depth 1"
+        },
+        {
+          "x": 26,
+          "y": 9,
+          "z": 1,
+          "blueprint": {
+            "x": 23,
+            "y": 8,
+            "z": -3
+          },
+          "detail": "east roof face, 15 long at depth 1"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "z": 15,
+          "blueprint": {
+            "x": 12,
+            "y": 8,
+            "z": 11
+          },
+          "detail": "south fill face, 12 long at depth 1"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "z": 3,
+          "blueprint": {
+            "x": -1,
+            "y": 9,
+            "z": -1
+          },
+          "detail": "north roof face, 12 long at depth 3"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "z": 13,
+          "blueprint": {
+            "x": -1,
+            "y": 9,
+            "z": 9
+          },
+          "detail": "south roof face, 12 long at depth 3"
+        },
+        {
+          "x": 25,
+          "y": 11,
+          "z": 1,
+          "blueprint": {
+            "x": 22,
+            "y": 10,
+            "z": -3
+          },
+          "detail": "east roof face, 15 long at depth 2"
+        }
+      ]
+    }
+  },
+  "raw": {
+    "cells": 2569,
+    "raw": 0,
+    "stray": 0,
+    "share": 0.0,
+    "ceiling": 0.05,
+    "over": false,
+    "by_block": [],
+    "first": []
+  }
+}

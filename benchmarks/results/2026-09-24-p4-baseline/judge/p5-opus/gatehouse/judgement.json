@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-09-24-p4-baseline",
+  "index": 10,
+  "id": "gatehouse",
+  "prompt": "a gatehouse with a walkway",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-09-24-p4-baseline",
+    "result_dir": "gatehouse",
+    "run": "20260924-181431-gatehouse",
+    "schematic_sha256": "be8426b4b717aa60173198af8dea0831f1f30bd9db2a21dfd7ac68b6239d1986"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "63da5561448137308dcec16eb6e239e15d175c4d53406a1da500cc2a2c398c03"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "b7017e6803ffd21ec7431ada7c516a0c8c145dc916747fb2b2ddcbc030d62b22"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "93e7af7d88d9396ece0cf0b29b8d83017b52d44ea49e8d6dba65dc3f38d5b782"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "252b1756f9c7bd3523338d99cd2fb54127cb504d88c539fcf5d08b8188953535"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "50360a1e071e74b8273b589dbd40a566c005fb9e0c5841274f6957a8c1a128e5"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "c688240c49bb1b8bc9214d24dc4582c8ddacdfa58227184d658c0d5e05c73113"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "db81a6c11398d942474b8aedcddcdfeb8cafe25360fa96b19a4764f14fc017fc"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "19b9f1508433403c12b8bab23f07afd460128c802b6f9f69eb0162d07b3e1fd5"
+    },
+    {
+      "file": "renders/cut_y20.png",
+      "sha256": "49ad07da2acbb64a95a1ce0e00a1ddb0e4be23c435571055317eac5c29e0ae86"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "266a636e2383e249c7c24013b411471a0013e416be5379cf73e70d7e0ba5d2f5"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "b06873f7e29b3b37acc2d71976b430d157eed4a1eb449a1cad469bd9e07b35c7"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "0c5e7b9ad90a44fc588907791beff38b0d0bb6086d363ab7fdbee386ad75bdb2"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "73f5b56f10df8902eb1da627fd12263049f73ea263c8e2c435eaa77dbf68421d"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "37a8e71c6aad11a5c17ef3bbb0c7096c2f537322554927e542904104e119a969"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "c6e625b10dc8623b409a28a9f5d9648a73187dae9f46bd2fd5425b993c3caee2"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "644dbbb4f2b8e33dd3829b1400b8785746a3b8737f8496958b5d3269f04ffc51"
+    },
+    {
+      "file": "renders/sec_x14_e.png",
+      "sha256": "f8217272a841ec5e295caa757a9e831e8df574b1d082b80ba0429545592314fd"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "950020ef2fc052b0bc621be94d44de8240d4fa96ab7130a2b8ca5e04dfe66b2e"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 3,
+      "reason": "In iso_000 and iso_180, two gabled blocks of unequal height flank a lower central link over the passage, but the two stone end stacks in iso_045 and iso_135 tower over everything at the 28-block height, so the outline reads more as two houses with chimneys than as a gatehouse."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "iso_000 shows a cobbled_deepslate plinth, stone sills under each window, a dark oak jetty band between storeys and timber posts framing the terracotta gables, and lint flat_walls is clean."
+    },
+    "palette": {
+      "score": 3,
+      "reason": "Wall, frame and roof read apart (stone base, dark_oak_log frame, white_terracotta infill, spruce roof), but the stone base mixes cobblestone 257, stone_bricks 148, mossy_cobblestone 111, andesite 102 and stone 83 in near-equal shares, and the moss is scattered over the stacks rather than placed where damp would gather."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "The gables in iso_000 are the right family and have some overhang, but they are steep enough to read as tents, the slopes in iso_045 have noisy two-tone stepped edges, and the central link roof in top is a flat patterned lid."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "In iso_000 the windows are centred in each bay, stacked between storeys, and framed with trapdoor shutters, stone sills and timber lintels, and the passage is marked by a door on the path, with south, east and west doors listed in oriented."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "The level 2 plan has beds, barrels, a chest, a crafting table and a grindstone, and ladders join the levels with lint clean, but the level 1 rooms hold little beyond a campfire and a barrel, and level 3 room 6 is 39 open cells with only a cartography table."
+    },
+    "fidelity": {
+      "score": 3,
+      "reason": "A gated passage runs through the middle in iso_000 with iron bars behind it in iso_180, but the walkway reads only as a roofed link room over the gate (level 2 cols 10-16), not as an open walkway, and the flanking blocks read as houses."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "Taken as a whole across iso_045 to iso_315, it is competent half-timbering on a stone base, but the oversized end stacks, the noisy roof slopes and the house-like gables leave the gate without enough presence to be the focal point."
+    }
+  },
+  "cost_usd": 0.220967,
+  "started_at": "2026-10-03T14:31:10-05:00",
+  "finished_at": "2026-10-03T14:31:33-05:00"
+}

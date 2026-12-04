@@ -1,0 +1,23 @@
+plan_y04  9 x 10  x east, z south
+
+    000000000
+    012345678
+00  .........
+01  ddddddddd
+02  baaaaaaae
+03  baaaaaaae
+04  baaaaaaae
+05  baaaaaaae
+06  baaaaaaae
+07  baaaaaaae
+08  baaaaaaae
+09  ccccccccc
+
+legend  orientation: facing, axis, face, half, type
+  .  air
+  *  floor at y 03: none open
+  a  minecraft:oak_planks                                  49
+  b  minecraft:oak_stairs[facing=east,half=bottom]          7
+  c  minecraft:oak_stairs[facing=north,half=bottom]         9
+  d  minecraft:oak_stairs[facing=south,half=bottom]         9
+  e  minecraft:oak_stairs[facing=west,half=bottom]          7

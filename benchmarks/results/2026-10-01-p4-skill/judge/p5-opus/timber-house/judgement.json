@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "kind": "score",
+  "label": "p5-opus",
+  "repeat_of": null,
+  "set": "2026-10-01-p4-skill",
+  "index": 2,
+  "id": "timber-house",
+  "prompt": "a two-story timber-framed house with an attic",
+  "status": "scored",
+  "error": null,
+  "build": {
+    "set": "2026-10-01-p4-skill",
+    "result_dir": "timber-house",
+    "run": "20261001-175049-timber-house",
+    "schematic_sha256": "860325faa154b32ef8bb0d4a14239e22ce9727e2b6f8e42cc3cd5feed9230ced"
+  },
+  "judge": {
+    "model": "opus",
+    "models_used": [
+      "claude-haiku-4-5-20251001",
+      "claude-opus-5-5"
+    ],
+    "claude_version": "2.1.288 (Claude Code)",
+    "seal": {
+      "name": "project-settings-only",
+      "flags": [
+        "--setting-sources",
+        "project",
+        "--strict-mcp-config",
+        "--settings",
+        "{\"autoMemoryEnabled\":false}"
+      ]
+    },
+    "own_flags": [
+      "--tools",
+      "",
+      "--permission-mode",
+      "dontAsk",
+      "--no-session-persistence"
+    ],
+    "budget_usd": 3.0,
+    "timeout_seconds": 1200.0,
+    "instructions": {
+      "file": "benchmarks/judge-score.md",
+      "sha256": "895912cc8014f4d2c8e0a29fe3baa8ce2f62de42cc923b9ea1d1be9608c1b4e5"
+    },
+    "schema_sha256": "2c179cf975168140cf3074290863355b5d47453cc3326f6278a9ff7ff584b85d",
+    "commit": "685577b4ad66759d7dd70c5e3ee983569ae5116f",
+    "dirty": false
+  },
+  "anchors": {
+    "source": "docs/09-evaluation.md",
+    "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53",
+    "end": "### Worked examples"
+  },
+  "evidence": [
+    {
+      "file": "prompt.txt",
+      "sha256": "099e0a96c3d5b0cd1475f696b8176cd5b3ad12cc75cda5290066140b2f8b25e8"
+    },
+    {
+      "file": "anchors.md",
+      "sha256": "0af5eaab339ea186b980a202c03e13adeff8187d7494f278bf9012896152bf53"
+    },
+    {
+      "file": "stats.txt",
+      "sha256": "20e52000e9289e73e0fd8ea5140eb5e04f812d64e5632236334cb915cfe5b1d9"
+    },
+    {
+      "file": "plan-level-1.txt",
+      "sha256": "951bc5e88b032915af42798e72946502aa1844a22a577e48b0c35ba7327eaaf2"
+    },
+    {
+      "file": "plan-level-2.txt",
+      "sha256": "85c7d2e46bbed0e0b29e084df029466ab1d6fa6961001cfaeddb8d0ea5b1b3ef"
+    },
+    {
+      "file": "plan-level-3.txt",
+      "sha256": "16bc6b3f7a0dc05f071704f0f7c8070c737ee2d5e0a0f8e4de45a1930506aa49"
+    },
+    {
+      "file": "lint.txt",
+      "sha256": "32986da319f9003ba83085e33b9a8d98f79a88f173d809369a8e1b6429ed517f"
+    },
+    {
+      "file": "renders/cut_y06.png",
+      "sha256": "00fbdb7686aed45b8a4c332798260cbcad011e2460179a2c6b455e743d233f02"
+    },
+    {
+      "file": "renders/cut_y11.png",
+      "sha256": "5c7a9e78cd0f02b6e68bcd8137a60a997a14094799aab839016c7cff596c4979"
+    },
+    {
+      "file": "renders/cut_y18.png",
+      "sha256": "1650ec33c32beb5026c55e68e50c9f09218ce93bc4cd28196c05626f5ab4c994"
+    },
+    {
+      "file": "renders/iso_000.png",
+      "sha256": "250383fba1034c7550d7ad6f570ded6047987b7025251808fc299c5ddb309f05"
+    },
+    {
+      "file": "renders/iso_045.png",
+      "sha256": "94f3686df8a7713c69801b03861f1b937e0d7c8971bfddeec33d8999c6f36c6d"
+    },
+    {
+      "file": "renders/iso_090.png",
+      "sha256": "8a46e08cee6f7c87b785ff721c9cc1ede9aa5dd5c2027d78a8fa13f55e27f1f3"
+    },
+    {
+      "file": "renders/iso_135.png",
+      "sha256": "d14b23ea94e8b7d98d8de1ee03aad5a0c959c91876439ebaa5d6ad435ef300a4"
+    },
+    {
+      "file": "renders/iso_180.png",
+      "sha256": "aba4e61b2622869f82c00bf3bc9b8c2c70e915dda917c92a82707da3f542f469"
+    },
+    {
+      "file": "renders/iso_225.png",
+      "sha256": "fa0c97b1aa12c49db2441be2a86e6c1913d1ac549e4e5477306a1305eeacb045"
+    },
+    {
+      "file": "renders/iso_270.png",
+      "sha256": "24f7ce531e43f4c06d0b453a79f9e87220ae7d87a854d5fdae4bc764692029cd"
+    },
+    {
+      "file": "renders/iso_315.png",
+      "sha256": "cbd9c5eb13997a114939e81b1bbd9a009bd7cde6d0a66ab1ebc2824a8767f521"
+    },
+    {
+      "file": "renders/sec_x12_e.png",
+      "sha256": "46e35d4a26724228e35ee8426d35f2b25047ac1c4c961d741e3faf2eed2bc77e"
+    },
+    {
+      "file": "renders/top.png",
+      "sha256": "68298f40a7da7c4a01f08c80024f6909734c7b81b04f6b9991ccb785e40a6e6d"
+    }
+  ],
+  "scores": {
+    "massing": {
+      "score": 4,
+      "reason": "iso_045 and iso_225 show a jettied timber upper storey over a stone ground floor, a tall stone chimney stack on the east gable and a lean-to outshot on the west, while top shows cross-gable dormers breaking the main ridge."
+    },
+    "depth": {
+      "score": 4,
+      "reason": "In iso_000 and iso_180, dark oak posts and rails stand proud of the calcite infill, the upper floor is jettied over a stone plinth, and andesite-slab sills sit under the windows, so every face has some relief."
+    },
+    "palette": {
+      "score": 4,
+      "reason": "The stats show spruce planks and stairs on the roof, dark oak logs for the frame, 237 calcite for the infill and cobble or stone brick at the base, and the parts read apart in iso_135, though the grass_block patches on the roof eaves in top are an odd ageing choice."
+    },
+    "roof": {
+      "score": 3,
+      "reason": "It is the right family, a pitched gable with a dark oak ridge and cross gables, but iso_000 shows the cross gable rising above the main ridge, top shows grass patches on the slopes, and sec_x12_e shows an irregular stepped ridge profile with only a token overhang."
+    },
+    "openings": {
+      "score": 4,
+      "reason": "iso_180 shows four upper-storey windows evenly spaced between posts, each with a slab sill, and ground-floor windows below them; the south door at plan level 1 cell (10,11) is marked by a lantern and has a stair step at (11,13)."
+    },
+    "interior": {
+      "score": 3,
+      "reason": "Level 1 is a working kitchen with smokers, barrels and a campfire hearth, but level 2 is one 108-cell room holding just two beds, a carpet and a barrel, and level 3 has 2 lights with one bed and a few barrels, so most of the floor area is empty."
+    },
+    "fidelity": {
+      "score": 4,
+      "reason": "Stats report 3 storeys: two framed floors under a pitched attic lit by gable windows, and iso_045 reads at a glance as a timber-framed house."
+    },
+    "claim": {
+      "score": 3,
+      "reason": "The jetty and chimney give it a focal point, but the roof grass patches, the cross gable poking above the ridge in iso_000 and the sparse upper rooms in cut_y11 are visible on first look."
+    }
+  },
+  "cost_usd": 0.22483699999999998,
+  "started_at": "2026-10-03T14:27:37-05:00",
+  "finished_at": "2026-10-03T14:28:01-05:00"
+}
