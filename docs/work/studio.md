@@ -21,7 +21,7 @@ Ledger at the bottom.
 | 4 | The review desk | landed | t3/studio-recheck-fixes (Sol) | 89432d3 |
 | 5 | The 3D viewer | landed | t3/studio-recheck-fixes (Sol) | 89432d3 |
 | 6 | Remix | landed (engine 8d06ea2, page 89432d3) | t3/studio-recheck-fixes (Sol) | 89432d3 |
-| 7 | Gate record | set up, awaiting the owner's click-through | | |
+| 7 | Gate record | passed 2026-12-04, the owner's click-through | t3/studio-makeover-fixes (Sol) | 885990c |
 
 Status is one of todo, running, landed, blocked.
 
@@ -178,4 +178,29 @@ Recorded as the steps land.
   parent, all shown under it after a rebuild; the session delivered build
   6, lint-clean, critic 29 of 40. CI on `9af60f5` passed every job,
   including the new Studio browser job.
+
+- **The makeover** (`6278308` and `885990c`, GPT 6.2 Sol: a build, a
+  review, a fix round). After his first click-through the owner asked for a
+  complete UI and UX makeover, researched on Mobbin; the plan is
+  `docs/plans/2026-12-04-studio-makeover.md`. A sidebar shell with the
+  collections, a date-grouped gallery with three densities, a run page with
+  a dark stage, a floating view bar and an inspector, a floating floor
+  panel in 3D, compare with a floating verdict bar, picks grouped by day,
+  keyboard paging and picks, Inter bundled for offline use. Frontend only;
+  the browser lane grew to 26 tests and passed three times in a row, the
+  fast suite 5573.
+
+**Passed 2026-12-04 by the owner's click-through (D11).** He looked
+through the made-over Studio on `http://buildbox:8765/` and ruled it:
+"looks great approved". Every registered run is in the gallery with the
+benchmark sets as collections, any run opens to its renders, blueprint,
+lint and schematic and turns in 3D with a floor slider, the remix from the
+P4 stone cottage shows its eight children under it, and marks survive an
+index rebuild (the browser lane's rebuild test).
+
+Left open, none of it blocking: a preference to switch off the one-key
+shortcuts for voice input (review F3); the gallery's remix badge counts
+raw parent paths, so it can miss a child whose parent moved, while the run
+page resolves lineage (review F7); the renderer's npm audit lists nine
+install-time advisories in `tar` through `gl`.
 

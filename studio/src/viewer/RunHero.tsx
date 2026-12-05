@@ -11,7 +11,7 @@ type Status =
   | { kind: "ready"; maxY: number; cut: number };
 
 export function RunHero({
-  title, shown, loading, renders, onView, tools, gridUrl, drop, view3d, on3D,
+  title, shown, loading, renders, onView, tools, strip, gridUrl, drop, view3d, on3D,
 }: {
   title: string;
   shown?: Render;
@@ -19,6 +19,7 @@ export function RunHero({
   renders: Render[];
   onView: (render: Render) => void;
   tools: ReactNode;
+  strip?: ReactNode;
   gridUrl: string | null;
   drop: string;
   view3d: boolean;
@@ -29,6 +30,7 @@ export function RunHero({
   const [status, setStatus] = useState<Status>({ kind: "loading" });
   const [attempt, setAttempt] = useState(0);
   const showing = view3d && status.kind === "ready";
+  const viewerFailed = view3d && status.kind !== "ready" && status.kind !== "loading";
 
   useLayoutEffect(() => {
     setStatus({ kind: "loading" });
@@ -73,32 +75,52 @@ export function RunHero({
   }
 
   return (
-    <div className="hero">
-      <div className={shown || showing ? "hero-well" : "hero-well hero-empty"}>
-        {shown ? (
-          <img className="hero-frame" src={shown.url} alt={`${viewLabel(shown)} render of ${title}`} hidden={showing} />
-        ) : !showing && (
-          <span>{loading ? "Loading render…" : "Render unavailable"}</span>
-        )}
-        {view3d && (
-          <canvas
-            key={JSON.stringify([gridUrl, drop, attempt])}
-            ref={canvas}
-            className="viewer-canvas"
-            data-ready={showing}
-            aria-label="3D view of the finalized build"
-            aria-describedby="viewer-controls"
-            aria-hidden={!showing}
-            tabIndex={showing ? 0 : -1}
-          />
-        )}
+    <div className={`hero${strip ? " with-iterations" : ""}${showing ? " viewer-active" : ""}`}>
+      <div className="hero-content">
+        <div className={shown || showing ? "hero-well" : "hero-well hero-empty"}>
+          {shown ? (
+            <img className="hero-frame" src={shown.url} alt={`${viewLabel(shown)} render of ${title}`} hidden={showing} />
+          ) : !showing && (
+            <span>{loading ? "Loading render…" : "Render unavailable"}</span>
+          )}
+          {view3d && (
+            <canvas
+              key={JSON.stringify([gridUrl, drop, attempt])}
+              ref={canvas}
+              className="viewer-canvas"
+              data-ready={showing}
+              aria-label="3D view of the finalized build"
+              aria-describedby="viewer-controls"
+              aria-hidden={!showing}
+              tabIndex={showing ? 0 : -1}
+            />
+          )}
+          {view3d && status.kind === "loading" && (
+            <div className="viewer-loading" role="status"><span className="spinner" /> Loading 3D view…</div>
+          )}
+        </div>
       </div>
+      {strip}
+      {(tools || viewerFailed) && (
+        <div className="hero-status floating">
+          {tools}
+          {viewerFailed && (
+            <div className="muted" role="status">
+              {status.kind === "no-assets" && (status.fetchable
+                ? <span>Run <code>baumeister assets fetch</code> on the Studio host to load textures.</span>
+                : <span>This run was built for drop {drop}. Studio can only show 3D for cached drops.</span>)}
+              {status.kind === "no-webgl" && "This browser couldn’t start WebGL."}
+              {status.kind === "error" && "Couldn’t load 3D view."}
+              <button className="text-button" onClick={() => setAttempt((value) => value + 1)}>Retry</button>
+            </div>
+          )}
+        </div>
+      )}
       <ViewControls renders={renders} active={view3d ? undefined : shown} onView={onView}>
-        {tools}
         {gridUrl && <button className="control viewer-toggle" aria-pressed={view3d} onClick={on3D}>3D</button>}
       </ViewControls>
       {view3d && status.kind === "ready" && (
-        <div className="viewer-controls">
+        <div className="viewer-controls floating">
           <label className="viewer-floor">
             <span>Floor</span>
             <input
@@ -109,7 +131,7 @@ export function RunHero({
               aria-valuetext={`Y ${status.cut}`}
               onChange={(event) => setFloor(event.currentTarget.valueAsNumber)}
             />
-            <output>Y {status.cut}</output>
+            <output className="numeric">Y {status.cut}</output>
           </label>
           <button className="control" onClick={() => setFloor(status.maxY)} disabled={status.cut === status.maxY}>
             Full build
@@ -119,17 +141,6 @@ export function RunHero({
             Drag or use arrow keys to orbit. Shift-drag or right-drag to pan.
             Scroll, pinch or use plus and minus to zoom.
           </span>
-        </div>
-      )}
-      {view3d && status.kind !== "ready" && (
-        <div className="viewer-controls muted" role="status">
-          {status.kind === "loading" && "Loading 3D view…"}
-          {status.kind === "no-assets" && (status.fetchable
-            ? <span>Run <code>baumeister assets fetch</code> on the Studio host to load textures.</span>
-            : <span>This run was built for drop {drop}. Studio can only show 3D for cached drops.</span>)}
-          {status.kind === "no-webgl" && "This browser couldn’t start WebGL."}
-          {status.kind === "error" && "Couldn’t load 3D view."}
-          {status.kind !== "loading" && <button className="text-button" onClick={() => setAttempt((value) => value + 1)}>Retry</button>}
         </div>
       )}
     </div>

@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState, type RefObject } from "react";
+import { Icon } from "./Icon";
 
 async function copyText(source: string): Promise<boolean> {
   if (navigator.clipboard) {
@@ -27,10 +28,11 @@ async function copyText(source: string): Promise<boolean> {
   }
 }
 
-export function CopyButton({ source, code, label }: {
+export function CopyButton({ source, code, label, quiet = false }: {
   source: string;
   code: RefObject<HTMLElement | null>;
   label: string;
+  quiet?: boolean;
 }) {
   const [copy, setCopy] = useState<"" | "copied" | "manual">("");
   const resetCopy = useRef<number>(undefined);
@@ -45,13 +47,25 @@ export function CopyButton({ source, code, label }: {
       resetCopy.current = window.setTimeout(() => setCopy(""), 1800);
       return;
     }
-    code.current.parentElement?.focus({ preventScroll: true });
+    if (!quiet) code.current.parentElement?.focus({ preventScroll: true });
     const range = document.createRange();
     range.selectNodeContents(code.current);
     const selection = window.getSelection();
     selection?.removeAllRanges();
     selection?.addRange(range);
     setCopy("manual");
+  }
+
+  if (quiet) {
+    const name = copy === "copied" ? "Prompt copied" : label;
+    return (
+      <div className="quiet-copy">
+        <button className="icon-button" aria-label={name} title={name} onClick={copySource}>
+          <Icon name={copy === "copied" ? "picks" : "copy"} />
+        </button>
+        {copy === "manual" && <span className="warning" role="status">Press Cmd+C to copy</span>}
+      </div>
+    );
   }
 
   return (

@@ -168,11 +168,11 @@ export function ViewControls({
   }, []);
 
   return (
-    <div className="view-tools">
+    <div className="view-tools floating" role="group" aria-label="Render views">
       {primary.map((view) => (
         <button
           key={view.id}
-          className="control"
+          className={view.id === "top" ? "control" : "control numeric"}
           aria-pressed={view.url === active?.url}
           onClick={() => onView(view)}
         >
@@ -182,9 +182,9 @@ export function ViewControls({
       {extra.length > 0 && (
         <details className="more" ref={disclosure}>
           <summary className={activeExtra ? "control selected" : "control"} ref={moreToggle}>
-            {activeExtra?.label ?? "More views"}
+            <span className="view-label">{activeExtra?.label ?? "More views"}</span>
           </summary>
-          <div className="more-list">
+          <div className="more-list floating">
             {extra.map(({ group, views: options }) => (
               <div key={group} role="group" aria-label={group}>
                 <p className="more-heading">{group}</p>
@@ -198,7 +198,7 @@ export function ViewControls({
                       onView(view);
                     }}
                   >
-                    {view.label} <code>{view.id}</code>
+                    <span className={group === "Other" ? undefined : "numeric"}>{view.label}</span> <code>{view.id}</code>
                   </button>
                 ))}
               </div>

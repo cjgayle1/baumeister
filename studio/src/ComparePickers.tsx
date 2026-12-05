@@ -52,9 +52,10 @@ export function PromptPicker({ prompts, prompt, onPrompt }: {
   );
 }
 
-export function RunPicker({ side, rows, selected, other, onRun }: {
+export function RunPicker({ side, rows, selected, other, onRun, loading }: {
   side: Side;
   rows: Run[];
+  loading: boolean;
   selected: string;
   other: string;
   onRun: (id: string) => void;
@@ -78,7 +79,7 @@ export function RunPicker({ side, rows, selected, other, onRun }: {
       Run
       <select aria-label={`${label} run`} value={selected} onChange={(event) => onRun(event.target.value)}>
         <option value="">Choose a run</option>
-        {selected && !rows.some((run) => run.id === selected) && <option value={selected}>Run unavailable</option>}
+        {selected && !rows.some((run) => run.id === selected) && <option value={selected}>{loading ? "Loading run choices…" : "Run unavailable"}</option>}
         {options.map(({ run, name, location }) => (
           <option key={run.id} value={run.id} disabled={run.id === other} title={run.path}>
             {collisions.has(name) ? `${name} · ${run.path}`

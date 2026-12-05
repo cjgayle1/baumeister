@@ -6,6 +6,7 @@ import {
   CollectionPicker, matchCollections, PromptPicker, RunPicker,
   selectCollection, SIDE_LABEL, SIDES, type Side,
 } from "./ComparePickers";
+import { Icon } from "./Icon";
 import { decodeImage, ViewControls, viewId, viewLabel } from "./Images";
 import { Link, type Navigate, readFilters, runHref, withQuery } from "./navigation";
 import { PickForm } from "./Picks";
@@ -16,9 +17,8 @@ export function compareHref(filters: URLSearchParams, left?: string) {
   return withQuery("/compare", query);
 }
 
-export function Compare({ url, galleryHref, all, collections: catalogSets, go }: {
+export function Compare({ url, all, collections: catalogSets, go }: {
   url: URL;
-  galleryHref: string;
   all: Resource<Run[]>;
   collections: Resource<{ collections: Collection[] }>;
   go: Navigate;
@@ -54,7 +54,8 @@ export function Compare({ url, galleryHref, all, collections: catalogSets, go }:
     go(withQuery("/compare", next), true);
   }
 
-  function changeMode() {
+  function changeMode(setsMode: boolean) {
+    if (setsMode === collections) return;
     change((next) => {
       if (collections) {
         next.delete("mode");
@@ -99,44 +100,38 @@ export function Compare({ url, galleryHref, all, collections: catalogSets, go }:
           matches={matched.matches[side]} selected={ids[side]}
           onSet={(value) => change((next) => selectCollection(next, side, value))} onRun={onRun}
         />
-      : <RunPicker side={side} rows={rows} selected={ids[side]} other={ids[other]} onRun={onRun} />;
+      : <RunPicker side={side} rows={rows} selected={ids[side]} other={ids[other]} onRun={onRun}
+          loading={!all.data && all.error === undefined} />;
   }
 
   return (
-    <>
-      <header className="run-nav">
-        <nav className="detail-wrap" aria-label="Compare navigation">
-          <Link className="back" href={galleryHref} go={go}>← Gallery</Link>
-          <Link className="control" href={withQuery("/picks", query)} go={go}>Picks history</Link>
-        </nav>
-      </header>
-      <main className="detail-wrap compare-page" ref={main} tabIndex={-1}>
-        <div className="compare-heading">
-          <h1>Compare</h1>
-          <button className="control" onClick={changeMode}>
-            {collections ? "Compare individual runs" : "Compare collections"}
-          </button>
+    <main className="detail-wrap compare-page" ref={main} tabIndex={-1}>
+      <header className="compare-heading">
+        <h1>Compare</h1>
+        <div className="segmented" role="group" aria-label="Comparison mode">
+          <button className="control" aria-pressed={!collections} onClick={() => changeMode(false)}>Runs</button>
+          <button className="control" aria-pressed={collections} onClick={() => changeMode(true)}>Collections</button>
         </div>
-        {(all.error !== undefined || (collections && catalogSets.error !== undefined)) && (
-          <p className="warning" role="alert">
-            Couldn’t load run choices. <button className="text-button" onClick={reloadCatalog}>Retry</button>
-          </p>
-        )}
-        {collections && matched.prompts.length > 0 && (
-          <PromptPicker
-            prompts={matched.prompts} prompt={matched.prompt}
-            onPrompt={(value) => change((next) => next.set("comparePrompt", value))}
-          />
-        )}
-        {collections && all.data && matched.sets.left && matched.sets.right && !matched.prompts.length && (
-          <p className="muted" role="status">These sets have no shared prompt IDs.</p>
-        )}
-        <Pair
-          ids={ids} picker={picker} url={url} go={go} reloadCatalog={reloadCatalog}
-          view={query.get("view")} onView={(render) => change((next) => next.set("view", viewId(render)))}
+      </header>
+      {(all.error !== undefined || (collections && catalogSets.error !== undefined)) && (
+        <p className="warning" role="alert">
+          Couldn’t load run choices. <button className="text-button" onClick={reloadCatalog}>Retry</button>
+        </p>
+      )}
+      {collections && matched.prompts.length > 0 && (
+        <PromptPicker
+          prompts={matched.prompts} prompt={matched.prompt}
+          onPrompt={(value) => change((next) => next.set("comparePrompt", value))}
         />
-      </main>
-    </>
+      )}
+      {collections && all.data && matched.sets.left && matched.sets.right && !matched.prompts.length && (
+        <p className="muted" role="status">These sets have no shared prompt IDs.</p>
+      )}
+      <Pair
+        ids={ids} picker={picker} url={url} go={go} reloadCatalog={reloadCatalog}
+        view={query.get("view")} onView={(render) => change((next) => next.set("view", viewId(render)))}
+      />
+    </main>
   );
 }
 
@@ -211,13 +206,13 @@ function Pair({ ids, picker, url, go, view, onView, reloadCatalog }: {
   }
 
   return (
-    <>
+    <div className="compare-desk">
       <div className="compare-grid">
         {SIDES.map((side) => {
           const resource = side === "left" ? left : right;
           const run = resource.data;
           return (
-            <section className="compare-side" key={side} aria-label={SIDE_LABEL[side]}>
+            <section className="compare-side" key={side} data-side={side} aria-label={SIDE_LABEL[side]}>
               <div className="compare-picker">
                 <h2>{SIDE_LABEL[side]}</h2>
                 {picker(side)}
@@ -263,7 +258,7 @@ function Pair({ ids, picker, url, go, view, onView, reloadCatalog }: {
         key={pair} left={displayed(left.data, stills.left)} right={displayed(right.data, stills.right)}
         available={ready} reload={reload}
       />
-    </>
+    </div>
   );
 }
 
@@ -294,7 +289,7 @@ function ComparePicture({ id, resource, render, onLoad }: {
   }
   return (
     <div className="compare-well hero-empty">
-      {!id ? "Choose a run" : error === 404 ? "Run unavailable" : error !== undefined ? (
+      {!id ? <span className="compare-placeholder"><Icon name="cube" size={30} />Choose a run</span> : error === 404 ? "Run unavailable" : error !== undefined ? (
         <div className="compare-file-error" role="status">
           Couldn’t load run
           <button className="text-button" onClick={retry}>Retry</button>

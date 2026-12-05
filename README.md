@@ -21,7 +21,7 @@ Baumeister is alpha and installs from a checkout. The CLI, renderer, building
 API, agent skill, and benchmark tools are available. The offline core (P1)
 passed its gate. P2 through P5 closed by record without passing their gates.
 Studio, the local web app for browsing, reviewing, viewing in 3D and
-remixing builds, is built and waiting on its gate. See the
+remixing builds, passed its gate on 2026-12-04. See the
 [roadmap](docs/07-roadmap.md).
 
 ## History
@@ -41,7 +41,7 @@ evaluation logs, but the dated records it produced are all here:
 | P3, the building API | 2026-09-20 to 2026-09-22 | [docs/work/p3.md](docs/work/p3.md) |
 | P4, the agent skill | 2026-09-23 to 2026-10-07 | [docs/work/p4.md](docs/work/p4.md) |
 | P5, evaluation | 2026-09-26 to 2026-10-07 | [docs/work/p5.md](docs/work/p5.md) |
-| Studio | 2026-11-29 to now | [docs/work/studio.md](docs/work/studio.md) |
+| Studio | 2026-11-29 to 2026-12-04 | [docs/work/studio.md](docs/work/studio.md) |
 
 Each decision record in [docs/decisions/](docs/decisions/) and each plan in
 [docs/plans/](docs/plans/) carries the date it was written.
@@ -89,11 +89,12 @@ want the structure and run `//paste`.
 
 ## Studio
 
-Run `baumeister ui` and open the URL it prints. The current Studio lets you
-browse runs, filter benchmark collections, inspect renders, view the blueprint
-and lint report, and download the schematic. New builds appear automatically.
-To add an older runs folder, use `baumeister ui import <dir>`.
-The review desk, interactive 3D viewer, and Studio remix flow are in progress.
+Run `baumeister ui` and open the URL it prints. Studio lets you browse runs
+and benchmark collections, inspect each build's renders, iterations,
+blueprint and lint report, turn it in 3D with a floor cut, favorite, tag and
+note builds, compare two builds or two collections and record which is
+better, and copy a remix command for your agent. New builds appear
+automatically. To add an older runs folder, use `baumeister ui import <dir>`.
 
 ## More information
 

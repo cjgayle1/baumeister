@@ -154,6 +154,10 @@ lint and schematic and turns in 3D with textures and a floor slider, a
 copied remix command produces a child run shown under its parent, and the
 owner's marks survive an index rebuild. Work order in `work/studio.md`.
 
+**Passed 2026-12-04** by the owner's click-through, after a UI and UX
+makeover he asked for. `work/studio.md` holds the record and what is left
+open.
+
 ## Live mode (depends on P1 and P4)
 
 GDMC-HTTP delivery implementation, world read-back as context, the live

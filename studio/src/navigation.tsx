@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useState, type ComponentPropsWithoutRef } from "react";
 
+import type { Run } from "./api";
+
 export const FILTER_KEYS = ["set", "arm", "prompt", "tag", "favorite"] as const;
 export type FilterKey = (typeof FILTER_KEYS)[number];
 export type Filters = Record<FilterKey, string>;
@@ -27,6 +29,26 @@ export function filterQuery(filters: Filters, api = false): URLSearchParams {
 
 export function withQuery(path: string, query: URLSearchParams): string {
   return query.size ? `${path}?${query}` : path;
+}
+
+export function filterHref(filters: Filters, rows: Run[], key: FilterKey, value: string): string {
+  const next = { ...filters, [key]: value };
+  if (key === "set") {
+    const scope = value ? rows.filter((run) => run.set === value) : rows;
+    if (!scope.some((run) => run.arm === next.arm)) next.arm = "";
+    if (!scope.some((run) => run.prompt_id === next.prompt)) next.prompt = "";
+  }
+  return withQuery("/", filterQuery(next));
+}
+
+export function isShortcut(event: KeyboardEvent): boolean {
+  if (
+    event.defaultPrevented || event.isComposing || event.keyCode === 229 ||
+    event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+  ) return false;
+  const focused = document.activeElement;
+  return !(focused instanceof HTMLElement &&
+    (focused.isContentEditable || focused.closest("input, select, textarea, canvas")));
 }
 
 export function runHref(id: string, filters: Filters): string {
@@ -84,12 +106,13 @@ type LinkProps = ComponentPropsWithoutRef<"a"> & {
   cardId?: string;
 };
 
-export function Link({ href, go, cardId, ...props }: LinkProps) {
+export function Link({ href, go, cardId, onClick, ...props }: LinkProps) {
   return (
     <a
       {...props}
       href={href}
       onClick={(event) => {
+        onClick?.(event);
         if (
           event.defaultPrevented || event.button !== 0 || event.metaKey ||
           event.ctrlKey || event.shiftKey || event.altKey

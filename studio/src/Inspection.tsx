@@ -109,12 +109,13 @@ class PanelBoundary extends Component<{ name: string; children: ReactNode }, { f
   }
 }
 
-function Iterations({
-  rows, active, onSelect,
+export function Iterations({
+  rows, active, onSelect, vertical = false,
 }: {
   rows: Iteration[];
   active?: Iteration;
   onSelect: (next: Iteration) => void;
+  vertical?: boolean;
 }) {
   const strip = useRef<HTMLDivElement>(null);
   const current = useRef<HTMLButtonElement>(null);
@@ -125,24 +126,32 @@ function Iterations({
     if (!button || !track) return;
     const buttonBox = button.getBoundingClientRect();
     const trackBox = track.getBoundingClientRect();
+    if (vertical) {
+      if (buttonBox.top < trackBox.top) track.scrollTop += buttonBox.top - trackBox.top - 4;
+      if (buttonBox.bottom > trackBox.bottom) track.scrollTop += buttonBox.bottom - trackBox.bottom + 4;
+      return;
+    }
     if (buttonBox.left < trackBox.left) track.scrollLeft += buttonBox.left - trackBox.left - 4;
     if (buttonBox.right > trackBox.right) track.scrollLeft += buttonBox.right - trackBox.right + 4;
-  }, [active]);
+  }, [active, vertical]);
 
   if (!rows.length) return <p className="muted">No iterations recorded</p>;
 
   return (
-    <div className="iteration-strip" ref={strip}>
+    <div className={vertical ? "iteration-strip stage-iterations" : "iteration-strip"} ref={strip}
+      role={vertical ? "group" : undefined} aria-label={vertical ? "Stage iterations" : undefined}>
       {rows.map((row) => (
         <button
-          className="iteration-item"
+          className="iteration-item numeric"
           key={row.index}
           ref={row === active ? current : null}
           aria-pressed={row === active}
+          aria-label={vertical ? `Show step ${String(row.index).padStart(2, "0")}` : undefined}
+          title={vertical ? `Iteration ${String(row.index).padStart(2, "0")}` : undefined}
           onClick={() => onSelect(row)}
         >
           <Picture src={row.cover} loading="lazy" />
-          <span>Iteration {String(row.index).padStart(2, "0")}</span>
+          <span>{vertical ? "" : "Iteration "}{String(row.index).padStart(2, "0")}</span>
         </button>
       ))}
     </div>
@@ -252,7 +261,7 @@ function Lint({ report, available }: { report: Resource<LintReport | null>; avai
         <details className="check" key={name}>
           <summary>
             {checkName(name)}
-            <b>{check.count} {check.unit}</b>
+            <b className="numeric">{check.count} {check.unit}</b>
           </summary>
           {check.first.length ? (
             <>
@@ -272,12 +281,12 @@ function Lint({ report, available }: { report: Resource<LintReport | null>; avai
       ))}
       {clean.length > 0 && (
         <details className="clean">
-          <summary>Clean checks ({clean.length})</summary>
+          <summary className="numeric">Clean checks ({clean.length})</summary>
           <ul>{clean.map(([name]) => <li key={name}>{checkName(name)}</li>)}</ul>
         </details>
       )}
       {(raw || carve) && (
-        <p className="lint-totals">
+        <p className="lint-totals numeric">
           {raw && <>Raw placement {percent.format(raw.share)} · ceiling {percent.format(raw.ceiling)}</>}
           {raw?.over && <span className="warning"> · Over limit</span>}
           {raw && carve && " · "}

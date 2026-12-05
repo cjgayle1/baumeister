@@ -6,7 +6,9 @@ import { Gallery } from "./Gallery";
 import { MarkProvider } from "./Marks";
 import { filterQuery, Link, readFilters, runHref, useNavigation, withQuery } from "./navigation";
 import { PickProvider, PicksHistory } from "./Picks";
+import { Shell } from "./Shell";
 import { neighborsFor, RunPage } from "./RunPage";
+import "@fontsource-variable/inter/index.css";
 import "./studio.css";
 import "./marks.css";
 import "./compare.css";
@@ -33,32 +35,28 @@ function Studio({ revision }: { revision: number }) {
   const all = useResource("/api/runs", readRuns, revision);
   const filtered = useResource(query.size ? withQuery("/api/runs", filterQuery(filters, true)) : null, readRuns, revision);
   const results = query.size ? filtered : all;
-  const collections = useResource<{ collections: Collection[] }>(url.pathname === "/" || url.pathname === "/compare" ? "/api/collections" : null);
+  const collections = useResource<{ collections: Collection[] }>("/api/collections");
   const restore = gallery?.href === galleryHref ? gallery : undefined;
 
   useLayoutEffect(() => {
     if (url.pathname === "/" && !restore) window.scrollTo(0, 0);
   }, [url.pathname, galleryHref, restore]);
 
+  const id = /^\/runs\/([A-Za-z0-9_-]+)\/?$/.exec(url.pathname)?.[1];
+  let page;
   if (url.pathname === "/") {
-    return (
+    page = (
       <Gallery
         filters={filters} all={all} results={results}
         collections={collections.data?.collections ?? []} restore={restore} go={go}
       />
     );
-  }
-
-  if (url.pathname === "/compare") {
-    return <Compare url={url} galleryHref={galleryHref} all={all} collections={collections} go={go} />;
-  }
-  if (url.pathname === "/picks") {
-    return <PicksHistory comparisonHref={withQuery("/compare", url.searchParams)} go={go} />;
-  }
-
-  const id = /^\/runs\/([A-Za-z0-9_-]+)\/?$/.exec(url.pathname)?.[1];
-  if (id) {
-    return (
+  } else if (url.pathname === "/compare") {
+    page = <Compare url={url} all={all} collections={collections} go={go} />;
+  } else if (url.pathname === "/picks") {
+    page = <PicksHistory comparisonHref={withQuery("/compare", url.searchParams)} rows={all.data ?? []} go={go} />;
+  } else if (id) {
+    page = (
       <RunPage
         key={id} id={id} url={url} galleryHref={galleryHref}
         neighbors={neighborsFor(results.data, id, (next) => runHref(next, filters))}
@@ -67,13 +65,19 @@ function Studio({ revision }: { revision: number }) {
         go={go}
       />
     );
+  } else {
+    page = (
+      <main className="message wrap">
+        <h1>Page unavailable</h1>
+        <Link href={galleryHref} go={go} className="control">← Gallery</Link>
+      </main>
+    );
   }
 
   return (
-    <main className="message wrap">
-      <h1>Page unavailable</h1>
-      <Link href={galleryHref} go={go} className="control">← Gallery</Link>
-    </main>
+    <Shell url={url} filters={filters} rows={all.data} collections={collections.data?.collections ?? []} go={go}>
+      {page}
+    </Shell>
   );
 }
 

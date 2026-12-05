@@ -58,3 +58,9 @@ exemplar renders from community builds. Rules this project holds itself to:
   any content made about this project.
 
 See `docs/05-data-strategy.md` for the full policy.
+
+## Inter typeface
+
+Studio bundles Inter Variable from Fontsource. Copyright 2020 The Inter
+Project Authors (https://github.com/rsms/inter). Inter is licensed under
+the SIL Open Font License 1.1. See the [Studio bundle notices](src/baumeister/studio/web/licenses.md).

@@ -1,7 +1,8 @@
 import {
-  createContext, useContext, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode,
+  createContext, useContext, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode, type RefObject,
 } from "react";
 import { type Marks, type Run, title, writeJson } from "./api";
+import { Icon } from "./Icon";
 
 interface MarkWrite {
   saving: boolean;
@@ -67,23 +68,26 @@ function useMarks(run: Run, refreshing = false) {
 }
 
 export function Favorite({
-  run, compact = false, refreshing,
+  run, compact = false, refreshing, buttonRef,
 }: {
   run: Run;
   compact?: boolean;
+  buttonRef?: RefObject<HTMLButtonElement | null>;
   refreshing: boolean;
 }) {
   const { busy, marks, save } = useMarks(run, refreshing);
   return (
     <button
+      ref={buttonRef}
       type="button"
       className={compact ? "favorite-mark" : "control mark-favorite"}
       aria-label={compact ? `Favorite ${title(run)}` : "Favorite"}
+      aria-keyshortcuts={compact ? undefined : "F"}
       aria-pressed={marks.favorite}
       aria-disabled={busy || undefined}
       onClick={() => void save({ favorite: !marks.favorite })}
     >
-      <span className="favorite-icon" aria-hidden="true">{marks.favorite ? "★" : "☆"}</span>
+      <Icon name="star" filled={marks.favorite} />
       {!compact && "Favorite"}
     </button>
   );
@@ -140,6 +144,7 @@ export function RunMarks({ run, existingTags, refreshing }: {
   return (
     <section className="run-marks" aria-label="Marks">
       <div className="mark-tags">
+        <h2 className="section-heading">Tags</h2>
         {marks.tags.length > 0 && (
           <ul aria-label="Tags">
             {marks.tags.map((value) => (
@@ -154,7 +159,7 @@ export function RunMarks({ run, existingTags, refreshing }: {
           </ul>
         )}
         {tagEdit === null ? (
-          <button className="text-button" ref={tagButton} onClick={() => setTagEdit("")}>Add tag</button>
+          <button className="text-button" ref={tagButton} onClick={() => setTagEdit("")}><Icon name="plus" size={14} /> Add tag</button>
         ) : (
           <form className="mark-form" onSubmit={addTag} onKeyDown={(event) => cancelWithEscape(event, closeTag)}>
             <input
@@ -175,6 +180,7 @@ export function RunMarks({ run, existingTags, refreshing }: {
       </div>
       {noteEdit === null ? (
         <div className="mark-note">
+          <h2 className="section-heading">Note</h2>
           {marks.note && <p>{marks.note}</p>}
           <button className="text-button" ref={noteButton} onClick={() => setNoteEdit(marks.note)}>
             {marks.note ? "Edit note" : "Add note"}

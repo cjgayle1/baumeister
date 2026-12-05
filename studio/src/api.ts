@@ -9,6 +9,9 @@ export interface Marks {
 export interface Run extends Marks {
   id: string;
   path: string;
+  root: string;
+  parent: string | null;
+  lint_findings: number | null;
   fingerprint: string;
   name: string;
   prompt: string;
@@ -62,6 +65,7 @@ export interface RunDetail extends Run {
 }
 
 export interface Collection {
+  run_count: number;
   name: string;
   path: string;
   root: string;

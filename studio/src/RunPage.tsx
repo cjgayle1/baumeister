@@ -1,13 +1,16 @@
-import { useEffect, useEffectEvent, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import {
   type Iteration, type Render, type Run, type RunDetail, type Score,
   provenance, readLint, title, useResource,
 } from "./api";
 import { compareHref } from "./Compare";
+import { CopyButton } from "./CopyButton";
+import { Icon } from "./Icon";
 import { decodeImage, viewId, viewLabel } from "./Images";
-import { FileError, Inspect, readable, TABS, type Tab } from "./Inspection";
+import { FileError, Inspect, Iterations, readable, TABS, type Tab } from "./Inspection";
 import { Favorite, RunMarks } from "./Marks";
-import { filterQuery, Link, type Navigate, readFilters } from "./navigation";
+import { filterHref, filterQuery, isShortcut, Link, type Navigate, readFilters } from "./navigation";
+import { formatBuildTime } from "./presentation";
 import { Remix } from "./Remix";
 import { RunHero } from "./viewer/RunHero";
 
@@ -30,6 +33,7 @@ export function RunPage({
 }) {
   const resource = useResource<RunDetail>(`/api/runs/${encodeURIComponent(id)}`, undefined, revision);
   const main = useRef<HTMLElement>(null);
+  const favorite = useRef<HTMLButtonElement>(null);
   const { previous, next, position } = neighbors;
 
   useLayoutEffect(() => {
@@ -39,9 +43,13 @@ export function RunPage({
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
-      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (!isShortcut(event) || document.querySelector("dialog[open]")) return;
       const element = event.target instanceof Element ? event.target : null;
-      if (element?.closest("input, select, textarea, canvas, [contenteditable]")) return;
+      if (event.key.toLowerCase() === "f" && favorite.current) {
+        event.preventDefault();
+        if (!event.repeat) favorite.current.click();
+        return;
+      }
       const control = element?.closest("a, button, pre, [role=tab], .iteration-strip");
       if (event.key === "Escape") {
         const open = main.current?.querySelectorAll<HTMLDetailsElement>("details[open]");
@@ -67,21 +75,37 @@ export function RunPage({
     return () => window.removeEventListener("keydown", onKey);
   }, [previous, next, galleryHref, go]);
 
+  const run = resource.data;
+  const filters = readFilters(url.searchParams);
+  const shortId = run?.prompt_id ?? run?.path.split(/[\\/]/).at(-1) ?? id.slice(-8);
+
   return (
     <>
       <header className="run-nav">
         <nav className="detail-wrap" aria-label="Run navigation">
-          <Link href={galleryHref} go={go} className="back">← Gallery</Link>
+          <div className="breadcrumbs">
+            <Link href={galleryHref} go={go} className="back" aria-label="← Gallery">
+              <Icon name="left" /> Gallery
+            </Link>
+            {run?.set && (
+              <>
+                <Icon name="chevron" size={12} />
+                <Link href={filterHref(filters, catalog, "set", run.set)} go={go}>{run.set}</Link>
+              </>
+            )}
+            <Icon name="chevron" size={12} />
+            <code title={shortId}>{shortId}</code>
+          </div>
           <div className="pager">
-            <Neighbor href={previous} go={go}>← Previous</Neighbor>
-            {position && <span className="position">{position}</span>}
-            <Neighbor href={next} go={go}>Next →</Neighbor>
+            <Neighbor href={previous} go={go} direction="left" />
+            {position && <span className="position numeric">{position}</span>}
+            <Neighbor href={next} go={go} direction="right" />
           </div>
         </nav>
       </header>
-      <main className="run-body detail-wrap" aria-label="Run details" tabIndex={-1} ref={main}>
+      <main className="run-body" aria-label="Run details" tabIndex={-1} ref={main}>
         {resource.data ? (
-          <RunContent run={resource.data} url={url} go={go} catalog={catalog} refreshing={resource.refreshing} />
+          <RunContent run={resource.data} url={url} go={go} catalog={catalog} refreshing={resource.refreshing} favorite={favorite} />
         ) :
           resource.error === 404 ? (
             <div className="message"><h1>Run unavailable</h1></div>
@@ -96,10 +120,13 @@ export function RunPage({
   );
 }
 
-function Neighbor({ href, go, children }: { href?: string; go: Navigate; children: string }) {
+function Neighbor({ href, go, direction }: { href?: string; go: Navigate; direction: "left" | "right" }) {
+  const label = direction === "left" ? "Previous" : "Next";
+  const accessible = direction === "left" ? "← Previous" : "Next →";
+  const content = <><Icon name={direction} /><span>{label}</span></>;
   return href
-    ? <Link className="control" href={href} go={go}>{children}</Link>
-    : <span className="control neighbor-disabled" role="link" aria-disabled="true">{children}</span>;
+    ? <Link className={`control pager-${direction}`} href={href} go={go} aria-label={accessible} title={label}>{content}</Link>
+    : <span className={`control pager-${direction} neighbor-disabled`} role="link" aria-label={accessible} aria-disabled="true">{content}</span>;
 }
 
 interface Frame {
@@ -112,13 +139,15 @@ function renderFor(iteration?: Iteration, id?: string | null): Render | undefine
     iteration?.renders.find((render) => render.url === iteration.cover);
 }
 
-function RunContent({ run, url, go, catalog, refreshing }: {
+function RunContent({ run, url, go, catalog, refreshing, favorite }: {
   run: RunDetail;
   url: URL;
   go: Navigate;
   catalog: Run[];
   refreshing: boolean;
+  favorite: RefObject<HTMLButtonElement | null>;
 }) {
+  const prompt = useRef<HTMLHeadingElement>(null);
   const [visible, setVisible] = useState<Frame>();
   const [failed, setFailed] = useState<Frame>();
   const [attempt, setAttempt] = useState(0);
@@ -193,6 +222,7 @@ function RunContent({ run, url, go, catalog, refreshing }: {
   const shown = render ? visible?.render : undefined;
   const loading = render && render.url !== shown?.url && !failed;
   const summary = lint.data;
+  const onIteration = (next: Iteration) => selectFrame(next, renderFor(next, viewParam));
   return (
     <>
       <div className="upper">
@@ -208,32 +238,38 @@ function RunContent({ run, url, go, catalog, refreshing }: {
             <span className="file-state muted" role="status">Loading {viewLabel(render)}…</span>
           ) : null)}
           gridUrl={run.schematic ? `/api/runs/${encodeURIComponent(run.id)}/grid?v=${run.fingerprint}` : null}
+          strip={run.iterations.length > 1 ?
+            <Iterations rows={run.iterations} active={iteration} onSelect={onIteration} vertical /> : undefined}
           drop={run.drop_name}
           view3d={view3d}
           on3D={() => replaceSelection(iteration, render, tab, !view3d)}
         />
-        <div className="run-info">
+        <aside className="run-info" aria-label="Run inspector">
           {run.set && <p className="provenance">{provenance(run)}</p>}
-          <h1>{title(run)}</h1>
+          <div className="prompt-heading">
+            <h1 ref={prompt}>{title(run)}</h1>
+            <CopyButton source={title(run)} code={prompt} label="Copy prompt" quiet />
+          </div>
           <div className="actions">
             {run.schematic ? (
               <>
                 <a className="control download" href={run.schematic} download aria-describedby="schematic-filename">
-                  Download .schem
+                  <Icon name="download" /> Download .schem
                 </a>
                 <span className="sr-only" id="schematic-filename">
                   {decodeURIComponent(new URL(run.schematic, url).pathname.split("/").at(-1) ?? "final.schem")}
                 </span>
               </>
             ) : <span className="muted">No schematic</span>}
-            <Favorite run={run} refreshing={refreshing} />
-            <Link className="control" href={compareHref(filterQuery(filters), run.id)} go={go}>Compare</Link>
+            <Favorite run={run} refreshing={refreshing} buttonRef={favorite} />
+            <Link className="control" href={compareHref(filterQuery(filters), run.id)} go={go}><Icon name="compare" /> Compare</Link>
           </div>
+          <h2 className="section-heading facts-heading">Details</h2>
           <Facts run={run} />
           {iteration?.lint ? (
-            <button className="lint-short text-button" onClick={() => selectTab("lint", true)}>
+            <button className="lint-short text-button numeric" onClick={() => selectTab("lint", true)}>
               {summary ? (
-                <><span className="lint-label">Lint</span> · {summary.clean} checks clean · <span className={summary.findings ? "warning" : ""}>
+                <><span className={summary.findings ? "lint-dot has-findings" : "lint-dot"} aria-hidden="true" /><span className="lint-label">Lint</span> · {summary.clean} checks clean · <span className={summary.findings ? "warning" : ""}>
                   {summary.findings} {summary.findings === 1 ? "finding" : "findings"}
                 </span></>
               ) : lint.data === undefined && lint.error === undefined ? "Loading lint…" : "Lint unavailable"}
@@ -242,38 +278,32 @@ function RunContent({ run, url, go, catalog, refreshing }: {
           {run.set && <JudgeScores scores={run.judge_scores} />}
           <RunMarks run={run} existingTags={existingTags} refreshing={refreshing} />
           <Remix run={run} catalog={catalog} filters={filters} go={go} />
-        </div>
+        </aside>
       </div>
-      <Inspect
-        tab={tab} onTab={selectTab} iterations={run.iterations} iteration={iteration} lint={lint}
-        onIteration={(next) => selectFrame(next, renderFor(next, viewParam))}
-      />
+      <div className="inspection detail-wrap">
+        <Inspect tab={tab} onTab={selectTab} iterations={run.iterations} iteration={iteration} lint={lint}
+          onIteration={onIteration} />
+      </div>
     </>
   );
 }
 
-const dateTime = new Intl.DateTimeFormat(undefined, {
-  year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
-  timeZoneName: "short",
-});
-
 function Facts({ run }: { run: RunDetail }) {
-  const built = new Date(run.created_at);
   return (
     <dl className="facts">
       <div><dt>Style</dt><dd>{run.style ?? "Unspecified"}</dd></div>
-      <div><dt>Seed</dt><dd>{run.seed_text}</dd></div>
+      <div><dt>Seed</dt><dd className="numeric">{run.seed_text}</dd></div>
       <div><dt>Drop</dt><dd>{run.drop_name}</dd></div>
       <div><dt>Harness</dt><dd>{run.harness}</dd></div>
       <div>
         <dt>Built</dt>
         <dd>
           <time dateTime={run.created_at}>
-            {Number.isNaN(built.getTime()) ? run.created_at : dateTime.format(built)}
+            {formatBuildTime(run.created_at)}
           </time>
         </dd>
       </div>
-      <div><dt>Iterations</dt><dd>{run.iteration_count}</dd></div>
+      <div><dt>Iterations</dt><dd className="numeric">{run.iteration_count}</dd></div>
     </dl>
   );
 }
@@ -296,7 +326,7 @@ function JudgeScores({ scores }: { scores: Score[] }) {
             {groups.get(label)?.map((score) => (
               <li key={score.line}>
                 <div className="readout">
-                  <span>{readable(score.line)}</span><span>{score.score} / 5</span>
+                  <span>{readable(score.line)}</span><span className="numeric">{score.score} / 5</span>
                 </div>
                 <p>{score.reason}</p>
               </li>

@@ -214,7 +214,8 @@ def test_review_marks_and_pick_survive_rebuild(
     expect(card).to_have_accessible_name(re.compile("Favorite"))
     expect(page.locator(".card")).to_have_count(1)
     card.click()
-    page.get_by_role("link", name="Compare", exact=True).click()
+    inspector = page.get_by_role("complementary", name="Run inspector")
+    inspector.get_by_role("link", name="Compare", exact=True).click()
     expect(page.get_by_role("combobox", name="Left run")).to_have_value(left)
     page.get_by_role("combobox", name="Right run").focus()
     page.get_by_role("combobox", name="Right run").select_option(right)
@@ -224,6 +225,13 @@ def test_review_marks_and_pick_survive_rebuild(
         expect(page.get_by_role("region", name=side).get_by_role("img")).to_have_attribute(
             "src", re.compile(r"/iso_135\.png\?v=[a-f0-9]{64}$")
         )
+    comparison_url = page.url
+    nav = page.get_by_role("navigation", name="Studio navigation")
+    nav.get_by_role("link", name="Picks history").click()
+    nav.get_by_role("link", name="Compare", exact=True).click()
+    expect(page).to_have_url(comparison_url)
+    expect(page.get_by_role("combobox", name="Left run")).to_have_value(left)
+    expect(page.get_by_role("combobox", name="Right run")).to_have_value(right)
     page.get_by_text("Add note", exact=True).click()
     page.get_by_role("textbox", name="Note").fill("The cottage roof suits the prompt.")
     winner = page.get_by_role("button", name="Left better")
@@ -345,7 +353,7 @@ def test_compare_collections_steps_through_shared_prompts(
     rebuild(roots=None, path=studio_data / INDEX_NAME)
 
     page.goto(f"{studio_url}/compare")
-    page.get_by_role("button", name="Compare collections").click()
+    page.get_by_role("button", name="Collections").click()
     page.get_by_role("combobox", name="Left set").select_option(label=ALPHA)
     page.get_by_role("combobox", name="Right set").select_option(label=BETA)
     expect(page.get_by_role("combobox", name="Prompt", exact=True)).to_have_value(JUDGED_ID)
@@ -360,6 +368,22 @@ def test_compare_collections_steps_through_shared_prompts(
     expect(page.get_by_role("region", name="Right").get_by_role("img")).to_have_attribute(
         "src", re.compile(run_id(str(studio_tree.beta / ALPHA_IDS[1] / "run")))
     )
+    angle = page.get_by_role("button", name="135°", exact=True)
+    angle.click()
+    comparison_url = page.url
+    comparison_href = f"/compare?{urlsplit(comparison_url).query}"
+    nav = page.get_by_role("navigation", name="Studio navigation")
+    sidebar_compare = nav.get_by_role("link", name="Compare", exact=True)
+    sidebar_compare.click()
+    expect(page).to_have_url(comparison_url)
+    nav.get_by_role("link", name="Picks history").click()
+    expect(sidebar_compare).to_have_attribute("href", comparison_href)
+    expect(page.get_by_role("link", name="← Compare")).to_have_attribute("href", comparison_href)
+    nav.get_by_role("link", name="Picks history").click()
+    sidebar_compare.click()
+    expect(page).to_have_url(comparison_url)
+    expect(page.get_by_role("button", name="Collections")).to_have_attribute("aria-pressed", "true")
+    expect(angle).to_have_attribute("aria-pressed", "true")
 
 
 def test_run_views_tabs_scores_clipboard_and_download(
@@ -404,7 +428,7 @@ def test_run_views_tabs_scores_clipboard_and_download(
     source = (studio_tree.judged / "iter_01/blueprint.py").read_text()
     expect(page.get_by_text("blueprint.py", exact=True)).to_be_visible()
     expect(page.locator(".blueprint-code")).to_contain_text("def build")
-    page.get_by_role("button", name="Copy").click()
+    page.get_by_role("tabpanel", name="Blueprint").get_by_role("button", name="Copy").click()
     expect(page.get_by_role("button", name="Copied")).to_be_visible()
     assert page.evaluate("navigator.clipboard.readText()") == source
 
@@ -495,12 +519,19 @@ def test_remix_command_and_lineage_on_plain_http(
     target.evaluate("(element) => element.remove()")
 
     expect(page.get_by_role("heading", name="Children")).to_be_visible()
-    page.get_by_role("link", name="cottage.py", exact=True).click()
+    child_link = page.get_by_role("link", name="cottage.py", exact=True)
+    expect(child_link.locator("time")).to_have_attribute(
+        "datetime", re.compile(r"\d{4}-\d{2}-\d{2}T")
+    )
+    expect(child_link).to_have_accessible_description(re.compile("1 iteration"))
+    child_link.click()
     expect(page).to_have_url(re.compile(rf"/runs/{child}\?"))
     remix.click()
     expect(page.get_by_role("heading", name="Parent")).to_be_visible()
     parent_link = page.get_by_role("link", name="hut.py", exact=True)
     expect(parent_link).to_have_attribute("href", f"/runs/{parent}")
+    expect(parent_link.locator("time")).to_be_visible()
+    expect(parent_link).to_have_accessible_description(re.compile("1 iteration"))
     page.keyboard.press("Escape")
     expect(parent_link).to_be_hidden()
     expect(remix).to_be_focused()
@@ -588,7 +619,9 @@ def test_run_history_filters_deep_links_and_reduced_motion(
             }, { once: true });
             const observer = new MutationObserver(() => {
                 if (location.pathname !== neighbor) return;
-                const selected = document.querySelector('.iteration-strip [aria-pressed=true]');
+                const selected = document.querySelector(
+                    '#panel-iterations .iteration-strip [aria-pressed=true]'
+                );
                 if (!selected?.textContent.includes('Iteration 02')) return;
                 observer.disconnect();
                 history.back();
@@ -645,6 +678,50 @@ def test_gallery_retry_and_failed_view_keeps_the_picture(studio_url: str, page: 
     page.unroute(broken)
     page.get_by_role("button", name="Retry").click()
     expect(image).to_have_attribute("src", re.compile(r"/iso_135\.png\?v=[a-f0-9]{64}$"))
+
+
+def test_mobile_menu_closes_before_destination_focus(studio_url: str, page: Page) -> None:
+    from playwright.sync_api import expect
+
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.goto(f"{studio_url}/?set={ALPHA}")
+    card = page.get_by_role("link", name=re.compile(JUDGED_ID)).first
+    card.click()
+    expect(page.get_by_role("main", name="Run details")).to_be_focused()
+    menu_button = page.get_by_role("button", name="Open menu")
+    menu_button.click()
+    menu = page.get_by_role("dialog", name="Studio menu")
+    expect(menu).to_be_visible()
+    page.go_back()
+    expect(menu).to_be_hidden()
+    expect(menu_button).to_have_attribute("aria-expanded", "false")
+    expect(card).to_be_focused()
+
+    menu_button.click()
+    menu.get_by_role("link", name="Compare", exact=True).click()
+    expect(menu).to_be_hidden()
+    expect(page.get_by_role("main")).to_be_focused()
+
+
+def test_shortcuts_ignore_ime_key_events(
+    studio_url: str, page: Page, studio_tree: StudioTree
+) -> None:
+    from playwright.sync_api import expect
+
+    run_id_value = run_id(str(studio_tree.hut))
+    page.goto(f"{studio_url}/runs/{run_id_value}")
+    expect(page).to_have_url(re.compile(r"tab=iterations"))
+    expect(page.get_by_role("main")).to_be_focused()
+    for ignored in ({"isComposing": True}, {"keyCode": 229}):
+        assert page.evaluate(
+            """options => document.activeElement.dispatchEvent(new KeyboardEvent('keydown', {
+                key: 'Escape', bubbles: true, cancelable: true, ...options,
+            }))""",
+            ignored,
+        )
+    expect(page.get_by_role("main", name="Run details")).to_be_focused()
+    page.keyboard.press("Escape")
+    expect(page).to_have_url(f"{studio_url}/")
 
 
 @pytest.fixture
@@ -774,6 +851,30 @@ def test_viewer_missing_cache_keeps_static_render(
     expect(page.get_by_label("3D view of the finalized build")).to_be_hidden()
 
 
+def test_still_and_viewer_failures_share_the_stage_status(
+    studio_url: str, page: Page, studio_tree: StudioTree, viewer_cache: None
+) -> None:
+    from playwright.sync_api import expect
+
+    page.set_viewport_size({"width": 390, "height": 844})
+    broken = "**/renders/*.png?*"
+    page.route(broken, lambda request: request.abort())
+    page.goto(f"{studio_url}/runs/{run_id(str(studio_tree.hut))}?view=3d")
+
+    stage_status = page.locator(".hero-status")
+    expect(stage_status).to_have_count(1)
+    expect(stage_status.get_by_text("baumeister assets fetch", exact=True)).to_be_visible()
+    expect(
+        stage_status.get_by_text(re.compile("Couldn\N{RIGHT SINGLE QUOTATION MARK}t load .*°"))
+    ).to_be_visible()
+    retries = stage_status.get_by_role("button", name="Retry", exact=True)
+    expect(retries).to_have_count(2)
+    retries.nth(1).click(trial=True)
+    page.unroute(broken)
+    retries.first.click()
+    expect(page.locator(".hero-frame")).to_be_visible()
+
+
 def test_two_tabs_merge_marks_and_show_the_saved_result(
     studio_url: str, page: Page, studio_tree: StudioTree
 ) -> None:
@@ -848,6 +949,9 @@ def test_compare_reloads_a_moved_result_in_same_named_collections(
     register_root(other)
     rebuild(roots=None, path=studio_data / INDEX_NAME)
     page.goto(f"{studio_url}/compare?mode=sets")
+    collection = page.locator("aside").get_by_title(ALPHA, exact=True)
+    expect(collection).to_have_count(1)
+    expect(collection).to_have_text(f"{ALPHA}{2 * len(studio_tree.alpha_runs)}")
     left = page.get_by_role("combobox", name="Left set")
     right = page.get_by_role("combobox", name="Right set")
     left.select_option(str(studio_tree.alpha))

@@ -20,9 +20,10 @@ and `docs/work/p4.md` holds the verdict. P5 (evaluation) closed by record
 on 2026-10-07 with the reproducibility half of its gate met and the
 resolution half and the judge's line-score calibration unproven: the gate is
 not asserted, and `docs/work/p5.md` holds the owner's verdict. After P5 the
-roadmap's open phases are P6, the studio and live mode. The studio is under
-way: `docs/work/studio.md` is its work order and
-`docs/decisions/2026-11-29-studio.md` its record.
+roadmap's open phases were P6, the studio and live mode. The studio passed
+its gate on 2026-12-04 by the owner's click-through: `docs/work/studio.md`
+holds the record and `docs/decisions/2026-11-29-studio.md` its decisions.
+P6 and live mode remain open.
 
 ## Where to look first
 

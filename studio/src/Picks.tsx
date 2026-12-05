@@ -1,16 +1,21 @@
-import { createContext, useContext, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { WriteError, useResource, writeJson } from "./api";
-import { Link, type Navigate } from "./navigation";
+import { createContext, useContext, useEffect, useEffectEvent, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { type Run, WriteError, useResource, writeJson } from "./api";
+import { Icon } from "./Icon";
+import { Picture } from "./Images";
+import { isShortcut, Link, type Navigate } from "./navigation";
+import { groupByDay } from "./presentation";
 
 const VERDICTS = ["left", "tie", "right"] as const;
 type Verdict = (typeof VERDICTS)[number];
 const LABELS = { left: "Left better", tie: "Tie", right: "Right better" };
+const SHORTCUTS = new Map<string, Verdict>(VERDICTS.map((verdict, index) => [String(index + 1), verdict]));
 
 interface PickIdentity {
   path?: string;
   set?: string | null;
   arm?: string | null;
   prompt_id?: string | null;
+  fingerprint?: string;
   status: "ok" | "gone" | "replaced";
 }
 
@@ -106,22 +111,37 @@ export function PickForm({ left, right, available, reload }: {
     }
   }
 
+  const shortcutPick = useEffectEvent((verdict: Verdict) => { void pick(verdict); });
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.repeat || !isShortcut(event) || document.querySelector("dialog[open]")) return;
+      const verdict = SHORTCUTS.get(event.key);
+      if (!verdict) return;
+      event.preventDefault();
+      shortcutPick(verdict);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
-    <div className="pick-form">
+    <div className="pick-form floating">
+      <p className="pick-question">Which build is better?</p>
       <div className="pick-actions" role="group" aria-label="Pick a winner">
-        {VERDICTS.map((verdict) => (
+        {VERDICTS.map((verdict, index) => (
           <button
             type="button"
             className={`control pick-action verdict-${verdict}`}
             key={verdict}
             aria-pressed={saved === verdict}
             aria-disabled={!available || !!submitting || needsReload || saved === verdict || undefined}
+            aria-keyshortcuts={String(index + 1)}
             onClick={() => void pick(verdict)}
           >{LABELS[verdict]}</button>
         ))}
       </div>
       <details className="pick-note">
-        <summary>{note ? "Edit note" : "Add note"}</summary>
+        <summary className="control"><Icon name="note" size={14} />{note ? "Edit note" : "Add note"}</summary>
         <label>
           Note
           <textarea value={note} readOnly={!!submitting} rows={3} onChange={(event) => setNote(event.target.value)} />
@@ -147,69 +167,85 @@ export function PickForm({ left, right, available, reload }: {
   );
 }
 
-const dateTime = new Intl.DateTimeFormat(undefined, { dateStyle: "medium", timeStyle: "short" });
+const time = new Intl.DateTimeFormat(undefined, { timeStyle: "short" });
 
-export function PicksHistory({ comparisonHref, go }: { comparisonHref: string; go: Navigate }) {
+export function PicksHistory({ comparisonHref, rows, go }: { comparisonHref: string; rows: Run[]; go: Navigate }) {
   const history = useResource<{ picks: Pick[] }>("/api/picks");
   const main = useRef<HTMLElement>(null);
+  const catalog = new Map(rows.map((run) => [run.path, run]));
+  const days = groupByDay([...(history.data?.picks ?? [])].reverse(), (pick) => pick.created_at);
   useLayoutEffect(() => {
     window.scrollTo(0, 0);
     main.current?.focus({ preventScroll: true });
   }, []);
 
   return (
-    <>
-      <header className="run-nav">
-        <nav className="detail-wrap" aria-label="Picks navigation">
-          <Link className="back" href={comparisonHref} go={go}>← Compare</Link>
-        </nav>
+    <main className="detail-wrap picks-page" ref={main} tabIndex={-1}>
+      <header className="picks-heading">
+        <Link className="back" href={comparisonHref} go={go} aria-label="← Compare">
+          <Icon name="left" /> Compare
+        </Link>
+        <div className="compare-heading">
+          <h1>Picks history</h1>
+          <button className="control" onClick={history.retry}><Icon name="reload" /> Reload</button>
+        </div>
       </header>
-      <main className="detail-wrap compare-page" ref={main} tabIndex={-1}>
-        <h1>Picks history</h1>
-        {history.error !== undefined ? (
-          <p className="warning" role="alert">
-            Couldn’t load picks. <button className="text-button" onClick={history.retry}>Retry</button>
-          </p>
-        ) : !history.data ? (
-          <p className="muted" role="status">Loading picks…</p>
-        ) : !history.data.picks.length ? (
-          <p className="muted">No picks recorded</p>
-        ) : (
+      {history.error !== undefined ? (
+        <p className="warning" role="alert">
+          Couldn’t load picks. <button className="text-button" onClick={history.retry}>Retry</button>
+        </p>
+      ) : !history.data ? (
+        <p className="muted" role="status">Loading picks…</p>
+      ) : !days.length ? (
+        <div className="picks-empty">
+          <Icon name="picks" size={26} />
+          <p>No picks recorded</p>
+          <Link className="control" href={comparisonHref} go={go}><Icon name="compare" /> Compare builds</Link>
+        </div>
+      ) : days.map(([day, picks]) => (
+        <section className="history-day" key={day}>
+          <h2>{day}</h2>
           <ul className="pick-history">
-            {[...history.data.picks].reverse().map((pick, index) => {
+            {picks.map((pick, index) => {
               const date = new Date(pick.created_at);
-              const readableDate = Number.isNaN(date.getTime()) ? pick.created_at : dateTime.format(date);
+              const readableTime = Number.isNaN(date.getTime()) ? pick.created_at : time.format(date);
               return (
                 <li key={index}>
-                  <div className="pick-history-title">
-                    <strong className={`verdict-${pick.verdict}`}>{LABELS[pick.verdict] ?? "Pick"}</strong>
-                    <time dateTime={pick.created_at}>{readableDate}</time>
-                  </div>
-                  <dl>
-                    <HistorySide label="Left" run={pick.left} />
-                    <HistorySide label="Right" run={pick.right} />
+                  <dl className="history-builds">
+                    <HistorySide label="Left" run={pick.left} match={catalog.get(pick.left.path ?? "")} />
+                    <HistorySide label="Right" run={pick.right} match={catalog.get(pick.right.path ?? "")} />
                   </dl>
-                  {pick.note && <p>{pick.note}</p>}
+                  <div className="pick-history-title">
+                    <strong className={`verdict-pill verdict-${pick.verdict}`}>{LABELS[pick.verdict] ?? "Pick"}</strong>
+                    <time dateTime={pick.created_at}>{readableTime}</time>
+                  </div>
+                  {pick.note && <p className="history-note">{pick.note}</p>}
                 </li>
               );
             })}
           </ul>
-        )}
-      </main>
-    </>
+        </section>
+      ))}
+    </main>
   );
 }
 
-function HistorySide({ label, run }: { label: string; run: PickIdentity }) {
+function HistorySide({ label, run, match }: { label: string; run: PickIdentity; match?: Run }) {
   const context = [run.set, run.arm, run.prompt_id].filter(Boolean).join(" · ");
   const statuses = { ok: "OK", gone: "Gone", replaced: "Replaced" };
+  const cover = run.status === "ok" && match?.fingerprint === run.fingerprint ? match?.cover : null;
+  const path = run.path ?? "Unknown run";
   return (
     <div>
       <dt>{label}</dt>
       <dd>
-        {context && <span>{context}</span>}
-        <code>{run.path ?? "Unknown run"}</code>
-        <span className={run.status === "ok" ? "muted" : "warning"}>{statuses[run.status]}</span>
+        {cover ? <Picture src={cover} loading="lazy" /> :
+          <span className="history-placeholder"><Icon name="cube" size={20} /></span>}
+        <div className="history-build-info">
+          {context && <span title={context}>{context}</span>}
+          <code title={path}>{path.split(/[\\/]/).slice(-2).join("/") || path}</code>
+          <span className="build-status">{statuses[run.status]}</span>
+        </div>
       </dd>
     </div>
   );
